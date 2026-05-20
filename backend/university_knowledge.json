@@ -1,0 +1,127 @@
+{
+  "university_overview": {
+    "name": "JECRC University",
+    "location": "Vidhan Sabha Nagar, Sitapura, Jaipur, Rajasthan",
+    "campus_size": "32-acre campus",
+    "accreditation": "UGC approved, NAAC Accredited",
+    "motto": "Build Your World",
+    "contact": {
+      "toll_free": "1800-120-5616",
+      "email": "admissions@jecrcu.edu.in",
+      "website": "https://jecrcuniversity.edu.in"
+    }
+  },
+  "admissions_2026": {
+    "status": "Open",
+    "btech_cse": {
+      "eligibility": "Minimum 60% in 12th Board (PCM).",
+      "scholarships": "Available based on 12th Board % and JEE Mains percentile (Above 75 percentile gets 15-20% fee waiver).",
+      "counseling_date": "Phase 2 counseling begins May 15th, 2026.",
+      "annual_fee": "INR 1,65,000 per year"
+    },
+    "bca_and_mca": {
+      "eligibility": "Minimum 50% in 12th Board.",
+      "annual_fee": "INR 1,10,000 per year"
+    },
+    "mba": {
+      "eligibility": "Graduation with 50%. CAT/MAT/XAT scores accepted.",
+      "annual_fee": "INR 1,75,000 per year"
+    }
+  },
+  "hostels": {
+    "boys_hostel": {
+      "name": "Unique Green Meadows",
+      "capacity": "800+ Students",
+      "distance": "1.2km from academic block",
+      "amenities": "Gymnasium, TV Room, Wi-Fi, Laundry Service",
+      "fees_ac": "INR 1,60,000/year (including mess)",
+      "fees_non_ac": "INR 1,20,000/year (including mess)"
+    },
+    "girls_hostel": {
+      "name": "Serene Residences",
+      "location": "On-campus for high security",
+      "security": "Biometric access, 24/7 CCTV, Female Guards",
+      "fees_ac": "INR 1,65,000/year (including mess)",
+      "fees_non_ac": "INR 1,25,000/year (including mess)"
+    },
+    "mess_menu_highlights": "North Indian thali, South Indian breakfast options, evening snacks, and special dinner on Sundays."
+  },
+  "placements_and_careers": {
+    "highest_package": "INR 44 LPA (Amazon)",
+    "average_package": "INR 7.5 LPA",
+    "top_recruiters": ["Amazon", "TCS", "Wipro", "Accenture", "Capgemini", "Hewlett Packard", "Infosys"],
+    "placement_percentage": "90%+ for CSE branches"
+  },
+  "campus_facilities": {
+    "library": "Central Library with over 50,000 volumes, digital IEEE journals, and reading halls open till 8 PM.",
+    "sports": "FIFA standard football ground, basketball courts, badminton courts, and indoor table tennis.",
+    "cafeteria": "Multi-cuisine food court covering 4000 sq ft, serving subsidized student meals."
+  },
+  "student_clubs": {
+    "tech_clubs": "X-Enigma (Coding Club), GDSC JECRC (Google Developer Student Club), Robotics Club",
+    "cultural_clubs": "Zarurat (Social Service), Catchy Cultural Club, Panache (Fashion Club)",
+    "annual_fest": "JU Rhythm - Central India's largest techno-cultural fest usually held in February."
+  },
+  "holiday_calendar_2026": [
+    { "date": "14.01.2026", "day": "Wednesday", "event": "Makar Sankranti" },
+    { "date": "26.01.2026", "day": "Monday", "event": "Republic Day" },
+    { "date": "15.02.2026", "day": "Sunday", "event": "Maha Shivratri" },
+    { "date": "02.03.2026", "day": "Monday", "event": "Holi Break" },
+    { "date": "03.03.2026", "day": "Tuesday", "event": "Holika Dahan" },
+    { "date": "04.03.2026", "day": "Wednesday", "event": "Dhulandi" },
+    { "date": "21.03.2026", "day": "Saturday", "event": "Eid-Ul-Fitr" },
+    { "date": "26.03.2026", "day": "Thursday", "event": "Ram Navami" },
+    { "date": "15.08.2026", "day": "Saturday", "event": "Independence Day" },
+    { "date": "28.08.2026", "day": "Friday", "event": "Raksha Bandhan" },
+    { "date": "08.11.2026", "day": "Sunday", "event": "Deepawali" },
+    { "date": "25.12.2026", "day": "Friday", "event": "Christmas Day" }
+  ],
+  "subjects": {
+    "Compiler_Construction": {
+      "code": "BCO 028A",
+      "unit_1": "Lexical Analysis: role of analyzer, LEX",
+      "unit_2": "Syntax Analysis: Role of parser, Top-down parsing, LR-parsing, YACC",
+      "unit_3": "Syntax-directed definitions: SDDs, LR-parsers",
+      "unit_4": "Semantic analysis: Symbol tables, scope, expressions",
+      "textbook": "Compilers: Principles, Techniques, and Tools by Aho, Lam, Sethi, Ullman"
+    },
+    "Advance_Java": {
+      "code": "BCO 037A",
+      "unit_1": "JDBC: Architecture, Drivers, CRUD operations",
+      "unit_2": "Networking: TCP/IP Sockets, URLConnection, Cookies",
+      "unit_3": "RMI: Architecture, Designing and Executing RMI applications",
+      "unit_4": "Servlets: Life cycle, Deployment Descriptor, Session Tracking",
+      "textbook": "J2EE: The complete Reference by James Keogh"
+    },
+    "Artificial_Intelligence": {
+      "code": "BCO 045A",
+      "unit_1": "Introduction to AI, Turing Test, Search Algorithms (BFS, DFS, A*)",
+      "unit_2": "Knowledge Representation: Propositional Logic, First Order Logic",
+      "unit_3": "Machine Learning basics: Supervised vs Unsupervised, Decision Trees",
+      "textbook": "Artificial Intelligence: A Modern Approach by Stuart Russell and Peter Norvig"
+    },
+    "Cloud_Computing": {
+      "code": "BCO 060A",
+      "unit_1": "Cloud Models: IaaS, PaaS, SaaS, Public, Private, Hybrid clouds",
+      "unit_2": "Virtualization: Hypervisors, VMware, Docker containers",
+      "textbook": "Cloud Computing Principles and Paradigms by Rajkumar Buyya"
+    }
+  },
+  "lab_experiments": {
+    "Compiler_Design_Lab": [
+      "Familiarization with LEX specifications",
+      "LEX analyzer for small languages",
+      "YACC specifications for desk calculator"
+    ],
+    "Advance_Java_Lab": [
+      "Registration page using HTML",
+      "JDBC CURD operations with PreparedStatement",
+      "Servlet lifecycle and input handling"
+    ],
+    "AI_Lab": [
+      "Implementation of DFS and BFS in Python",
+      "Solving 8-Puzzle problem using A* algorithm",
+      "Building a basic Decision Tree classifier"
+    ]
+  }
+}

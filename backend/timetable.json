@@ -1,0 +1,90 @@
+[
+    {
+        "day": "Wednesday",
+        "slot": "Lecture 2",
+        "time": "8:50-9:40",
+        "room": "KAB 301",
+        "subject": "Adv. JAVA",
+        "status": "Occupied"
+    },
+    {
+        "day": "Saturday",
+        "slot": "Lecture 4",
+        "time": "10:30-11:20",
+        "room": "KAB 301",
+        "subject": "Ms. Ramindar Kaur",
+        "status": "Occupied"
+    },
+    {
+        "day": "Saturday",
+        "slot": "Lecture 4",
+        "time": "10:30-11:20",
+        "room": "KAB 301",
+        "subject": "Ms. Shalini Sharma",
+        "status": "Occupied"
+    },
+    {
+        "day": "Wednesday",
+        "slot": "Lecture 4",
+        "time": "10:30-11:20",
+        "room": "KAB 301",
+        "subject": "CC Tut",
+        "status": "Occupied"
+    },
+    {
+        "day": "Saturday",
+        "slot": "Lecture 4",
+        "time": "10:30-11:20",
+        "room": "KAB 301",
+        "subject": "Faculty Name",
+        "status": "Occupied"
+    },
+    {
+        "day": "Saturday",
+        "slot": "Lecture 1",
+        "time": "8:00-8:50",
+        "room": "KAB 301",
+        "subject": "Subject Name",
+        "status": "Occupied"
+    },
+    {
+        "day": "Saturday",
+        "slot": "Lecture 1",
+        "time": "8:00-8:50",
+        "room": "KAB 301",
+        "subject": "Compiler Construction",
+        "status": "Occupied"
+    },
+    {
+        "day": "Saturday",
+        "slot": "Lecture 1",
+        "time": "8:00-8:50",
+        "room": "KAB 301",
+        "subject": "Advance Java",
+        "status": "Occupied"
+    },
+    {
+        "day": "Thursday",
+        "slot": "Lecture 3",
+        "time": "9:40-10:30",
+        "room": "KAB 301",
+        "subject": "Adv. JAVA",
+        "status": "Occupied"
+    },
+    {
+        "day": "Saturday",
+        "slot": "Lecture 4",
+        "time": "10:30-11:20",
+        "room": "KAB 301",
+        "subject": "Ms. Nidhi Gour",
+        "status": "Occupied"
+    },
+    {
+        "day": "Tuesday",
+        "slot": "Lecture 5",
+        "time": "11:20-12:05",
+        "room": "KAB 301",
+        "subject": "ADV. JAVA LAB VIB 313",
+        "status": "Occupied"
+    }
+]

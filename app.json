@@ -1,13 +1,12 @@
 {
   "expo": {
-    "name": "qampus-app",
+    "name": "Qampus - JECRC",
     "slug": "qampus-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "qampusapp",
     "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
     "ios": {
       "supportsTablet": true
     },
@@ -19,7 +18,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.khushi2804.qampusapp"
     },
     "web": {
       "output": "static",
@@ -42,7 +42,13 @@
     ],
     "experiments": {
       "typedRoutes": true,
-      "reactCompiler": true
+      "reactCompiler": false
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "d9fa9050-c011-4709-97a5-536791a7b5a5"
+      }
     }
   }
 }
