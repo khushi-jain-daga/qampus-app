@@ -1,80 +1,125 @@
 # Qampus
 
-> A mobile campus-intelligence prototype for JECRC University students.
+Qampus is an independent campus-intelligence prototype built with Expo and
+FastAPI. It combines a mobile campus dashboard, classroom availability,
+panoramic exploration, hostel discovery, and a grounded campus assistant.
 
-[![Expo](https://img.shields.io/badge/Expo-54-000020?style=for-the-badge&logo=expo&logoColor=white)](https://expo.dev/)
-[![React Native](https://img.shields.io/badge/React_Native-0.81-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactnative.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+## Secure AI architecture
 
-Qampus explores how a university's fragmented information can become one student-friendly mobile experience. The current prototype combines campus navigation, panoramic location discovery, hostel exploration and a campus-focused AI assistant.
+```text
+Expo application
+      |
+      | POST /api/chat (student question only)
+      v
+FastAPI backend
+      |
+      +--> Local university knowledge and timetable rules
+      |
+      +--> Optional Gemini enhancement using a server-only key
+```
 
-![Qampus campus map](assets/images/drone_map.jpg)
+The mobile application never contains the Gemini key. If Gemini is unavailable
+or not configured, known campus questions still receive deterministic answers
+from the local knowledge files.
 
-## Core experiences
+## 1. Start the backend
 
-- Campus dashboard with announcements and quick actions
-- Automatically moving aerial campus hero
-- Interactive, zoomable campus map with fixed location pins
-- Panoramic views for academic blocks, library, cafeteria and common areas
-- Hostel discovery with search and boys/girls filters
-- Hostel detail views with fees, facilities and prototype availability data
-- Qampus AI assistant for campus-related questions
-- Expo Router navigation with Android, iOS and web support
+From the project directory in PowerShell:
 
-## Prototype status
+```powershell
+cd backend
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+Copy-Item .env.example .env
+python -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+```
 
-Qampus is an active product prototype, not an official university application. Timetable, room availability, hostel vacancies, admission actions and some announcements currently use demonstration data. The AI screen also depends on a development knowledge endpoint.
+Open these URLs to verify it:
 
-## Tech stack
+- `http://127.0.0.1:8000/`
+- `http://127.0.0.1:8000/api/health`
+- `http://127.0.0.1:8000/docs`
 
-| Area | Technology |
-|---|---|
-| Application | React Native, Expo 54, TypeScript |
-| Routing | Expo Router |
-| Navigation | React Navigation |
-| Interface | Expo Image, Linear Gradient, Vector Icons, Reanimated |
-| AI prototype | Google Gemini SDK with a campus knowledge source |
-| Targets | Android, iOS and static web export |
+### Enable Gemini
 
-## Run locally
+Create a **new** Gemini API key after revoking any previously exposed key. Put
+the new key only in `backend/.env`:
 
-### Prerequisites
+```env
+GEMINI_API_KEY=your_new_server_side_key
+```
 
-- Node.js 20 or later
-- npm
-- Expo Go, Android Studio or Xcode for native testing
+Do not place this key in the Expo application or any `EXPO_PUBLIC_*` variable.
 
-```bash
-git clone https://github.com/khushi-jain-daga/qampus-app.git
-cd qampus-app
+## 2. Configure the Expo application
+
+At the project root:
+
+```powershell
+Copy-Item .env.example .env
 npm install
-npx expo start
+npx expo start -c
 ```
 
-Use the terminal options to launch Android, iOS or web.
+The included `.env.example` currently points to the existing LocalTunnel URL.
+For a different tunnel or deployed backend, update:
 
-```bash
-npm run android
-npm run ios
-npm run web
+```env
+EXPO_PUBLIC_QAMPUS_API_URL=https://your-backend.example.com
 ```
 
-## Development configuration
+The value is a public backend URL, not a secret.
 
-The AI prototype expects access to a campus knowledge endpoint. Replace local development addresses with an accessible backend URL when testing on a physical device.
+## Local device testing
 
-API credentials must never be shipped inside a mobile client. Route Gemini requests through a protected backend or serverless function and load secrets only from server-side environment variables.
+Expo Go on a physical phone cannot reach the computer through
+`127.0.0.1`. Use one of these options:
 
-## Roadmap
+1. Use the computer's LAN IP, such as `http://192.168.1.10:8000`, while both
+   devices are on the same Wi-Fi network.
+2. Start LocalTunnel:
 
-- Secure backend proxy for AI requests
-- Authenticated student profiles
-- University-managed announcements and timetable data
-- Searchable syllabus and campus knowledge retrieval
-- Live room and hostel availability integrations
-- Accessibility and device-level QA
-- Production Android and iOS release pipeline
+   ```powershell
+   npx localtunnel --port 8000 --subdomain qampus-ai-hub
+   ```
 
-## Disclaimer
+3. Put the resulting HTTPS URL in the root `.env`, then restart Expo with
+   `npx expo start -c`.
 
-This repository is an independent educational prototype. It is not an official JECRC University product, and displayed operational information should not be treated as authoritative.
+## API contract
+
+Request:
+
+```json
+{
+  "query": "Which classrooms are free right now?"
+}
+```
+
+Response:
+
+```json
+{
+  "status": "success",
+  "intent": "academic",
+  "response": {
+    "text": "...",
+    "verified": true,
+    "provider": "local-knowledge"
+  }
+}
+```
+
+## Validation
+
+```powershell
+npm run lint
+npx tsc --noEmit
+python -m unittest backend.test_api
+```
+
+## Important
+
+Qampus is an independent campus prototype. Operational information should be
+confirmed directly with the university before being treated as authoritative.

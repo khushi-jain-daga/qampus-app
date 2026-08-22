@@ -6,9 +6,9 @@ import {
   ScrollView, 
   TouchableOpacity, 
   ImageBackground, 
+  Image,
   Alert, 
-  Dimensions, 
-  Platform 
+  Dimensions 
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -18,9 +18,9 @@ const { width } = Dimensions.get('window');
 
 export default function HostelDetails() {
   const router = useRouter();
-  const { name } = useLocalSearchParams(); // This catches the name from the previous page!
+  const { name } = useLocalSearchParams(); 
 
-  // 1. DATA REPOSITORY (Matches your Airbnb List)
+  // 1. DATA REPOSITORY (Now with gallery arrays!)
   const allHostelsData = {
     "Season’s Park": {
       type: "Luxury Girls/Co-living",
@@ -28,16 +28,26 @@ export default function HostelDetails() {
       vacancy: 8,
       total: 150,
       fee: "1.8 Lakhs/yr",
-      img: require('@/assets/images/seasons-park.jpg'),
+      img: require('@/assets/images/seasons-park.jpeg'),
+      gallery: [
+        require('@/assets/images/season-park-room.jpg'),
+        require('@/assets/images/season-park (1).jpg'),
+        require('@/assets/images/season.jpg')
+      ],
       amenities: ["Swimming Pool", "Premium Mess", "Single AC Rooms", "24/7 Power"]
     },
     "Unique Green Meadows": {
-      type: "Official Boys Hostel",
+      type: "Boys Hostel",
       dist: "Tonk Road (1.2km)",
       vacancy: 42,
       total: 800,
       fee: "1.2 Lakhs/yr",
-      img: require('@/assets/images/unique-green-meadows.jpg'),
+      img: require('@/assets/images/unique-green-meadows.jpeg'),
+      gallery: [
+        require('@/assets/images/unique-green-meadows1.jpg'),
+        require('@/assets/images/unique-green-meadows2.jpg'),
+        require('@/assets/images/unique-green-meadows3.jpg')
+      ],
       amenities: ["Free Shuttle", "GYM", "Sports Ground", "Laundry"]
     },
     "Dreamer’s Nest": {
@@ -46,22 +56,46 @@ export default function HostelDetails() {
       vacancy: 15,
       total: 200,
       fee: "1.1 Lakhs/yr",
-      img: require('@/assets/images/dreamers-nest.jpg'),
+      img: require('@/assets/images/dreamers-nest.jpeg'),
+      gallery: [
+        require('@/assets/images/dreamers-nest1.jpg'),
+        require('@/assets/images/dreamers-nest2.jpg'),
+        require('@/assets/images/dreamers-nest3.jpg')
+      ],
       amenities: ["Quiet Study Zone", "Veg Mess", "Wi-Fi", "Attached Washroom"]
     },
-    "Shree Ram Hostel": {
+    "The Oasis": {
       type: "Budget Boys",
       dist: "Near Season Park (1km)",
       vacancy: 5,
       total: 100,
       fee: "1.0 Lakhs/yr",
-      img: require('@/assets/images/shree-ram-hostel.jpg'),
+      img: require('@/assets/images/oasis.jpeg'),
+      gallery: [
+        require('@/assets/images/oasis1.jpg'),
+        require('@/assets/images/oasis2.jpg'),
+        require('@/assets/images/oasis3.jpg')
+      ],
       amenities: ["Affordable", "Homely Food", "Security", "RO Water"]
     }
   };
 
-  // Fallback if name is not found
-  const data = allHostelsData[name as keyof typeof allHostelsData] || allHostelsData["Unique Green Meadows"];
+  // 2. THE SAFETY NET: Match the name, or default to The Oasis.
+  // We use String() to ensure 'name' is definitely text before matching.
+  const matchedKey = String(name).trim();
+  const data = allHostelsData[matchedKey as keyof typeof allHostelsData] || allHostelsData["The Oasis"];
+
+  // Ultimate Crash Prevention: If data is STILL somehow undefined, show a loading/error state instead of a red screen
+  if (!data) {
+    return (
+      <View style={[styles.container, { justifyContent: 'center', alignItems: 'center' }]}>
+        <Text style={{ color: '#D4AF37', fontSize: 18, fontWeight: 'bold' }}>Loading details...</Text>
+        <TouchableOpacity style={{ marginTop: 20 }} onPress={() => router.back()}>
+          <Text style={{ color: '#FFF' }}>Go Back</Text>
+        </TouchableOpacity>
+      </View>
+    );
+  }
 
   return (
     <View style={styles.container}>
@@ -73,20 +107,20 @@ export default function HostelDetails() {
 
       <ScrollView showsVerticalScrollIndicator={false} bounces={false}>
         
-        {/* 2. DYNAMIC 360 PREVIEW HEADER */}
+        {/* DYNAMIC 360 PREVIEW HEADER */}
         <ImageBackground source={data.img} style={styles.heroImage}>
           <LinearGradient colors={['rgba(0,0,0,0.8)', 'transparent', '#0A0A0A']} style={styles.overlay}>
             <View style={styles.badge}>
               <Text style={styles.badgeText}>360° INTERACTIVE PREVIEW</Text>
             </View>
             <View>
-                <Text style={styles.title}>{name}</Text>
+                <Text style={styles.title}>{name || 'Hostel Details'}</Text>
                 <Text style={styles.subTitle}>{data.type} • {data.dist}</Text>
             </View>
           </LinearGradient>
         </ImageBackground>
 
-        {/* 3. LIVE AVAILABILITY CARD */}
+        {/* LIVE AVAILABILITY CARD */}
         <View style={styles.card}>
           <View style={styles.cardHeader}>
             <Text style={styles.cardTitle}>Real-time Vacancy</Text>
@@ -96,9 +130,8 @@ export default function HostelDetails() {
             </View>
           </View>
           
-          {/* Progress Bar for Occupancy */}
           <View style={styles.meterBg}>
-            <View style={[styles.meterFill, { width: `${(data.vacancy / data.total) * 100 * 5}%` }]} />
+            <View style={[styles.meterFill, { width: `${(data.vacancy / data.total) * 100 * 5}%`, maxWidth: '100%' }]} />
           </View>
           
           <View style={styles.statsRow}>
@@ -107,7 +140,7 @@ export default function HostelDetails() {
           </View>
         </View>
 
-        {/* 4. PRICING & AMENITIES */}
+        {/* PRICING & AMENITIES */}
         <View style={styles.infoGrid}>
           <View style={styles.infoBox}>
             <Ionicons name="cash-outline" size={28} color="#D4AF37" />
@@ -121,7 +154,17 @@ export default function HostelDetails() {
           </View>
         </View>
 
-        {/* 5. FACILITIES LIST */}
+        {/* NEW PHOTO GALLERY SECTION */}
+        <View style={styles.section}>
+            <Text style={styles.sectionTitle}>Inside the Property</Text>
+            <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 15 }}>
+              {data.gallery?.map((photo: any, index: number) => (
+                <Image key={index} source={photo} style={styles.galleryImage} />
+              ))}
+            </ScrollView>
+        </View>
+
+        {/* FACILITIES LIST */}
         <View style={styles.section}>
             <Text style={styles.sectionTitle}>What this place offers</Text>
             <View style={styles.amenityGrid}>
@@ -134,7 +177,7 @@ export default function HostelDetails() {
             </View>
         </View>
 
-        {/* 6. ACTION BUTTON */}
+        {/* ACTION BUTTON */}
         <TouchableOpacity 
           style={styles.bookBtn}
           onPress={() => Alert.alert("Booking Request", `Your request for ${name} has been sent. The warden will contact you shortly.`)}
@@ -175,6 +218,7 @@ const styles = StyleSheet.create({
   infoLab: { color: '#666', fontSize: 10, marginTop: 4 },
   section: { padding: 20 },
   sectionTitle: { color: '#FFF', fontSize: 18, fontWeight: 'bold', marginBottom: 15 },
+  galleryImage: { width: 160, height: 110, borderRadius: 15 },
   amenityGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
   amenityItem: { backgroundColor: '#161616', padding: 12, borderRadius: 12, flexDirection: 'row', alignItems: 'center', borderWidth: 1, borderColor: '#222' },
   amenityText: { color: '#AAA', fontSize: 12, marginLeft: 8 },
