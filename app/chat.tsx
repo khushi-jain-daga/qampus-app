@@ -1,4 +1,4 @@
-import React, { useRef, useState, useEffect } from "react";
+import React, { useRef, useState } from "react";
 import {
   ActivityIndicator,
   KeyboardAvoidingView,
@@ -11,26 +11,13 @@ import {
   View
 } from "react-native";
 import { Ionicons } from '@expo/vector-icons';
-import { GoogleGenerativeAI } from "@google/generative-ai";
 import { useRouter, Stack } from "expo-router";
 
-// Keep the AI initialization outside so it doesn't re-initialize on every render
-const genAI = new GoogleGenerativeAI("AIzaSyAGNErxVD3W8j8hPO7qVv0f6oiSDq4Bhps");
+const AI_API_URL = process.env.EXPO_PUBLIC_QAMPUS_AI_URL?.trim();
 
 export default function ChatScreen() {
   const router = useRouter(); 
   
-  // FIX: Moved useState and useEffect INSIDE the ChatScreen component
-  const [knowledge, setKnowledge] = useState(null);
-
-  useEffect(() => {
-    // Point this to your FastAPI backend
-    fetch('http://127.0.0.1:8000/api/chat') 
-      .then(response => response.json())
-      .then(data => setKnowledge(data))
-      .catch(error => console.error("Error fetching knowledge:", error));
-  }, []);
-
   const [messages, setMessages] = useState([
     {
       text: "Hi! I'm Qampus AI, your JECRC Intelligence Hub. I know everything about Admissions, Hostels, Placements, and the 6th Sem Syllabus. How can I help?",
@@ -54,26 +41,32 @@ export default function ChatScreen() {
     setInput("");
 
     try {
-      const model = genAI.getGenerativeModel({
-        model: "gemini-2.5-flash",
+      if (!AI_API_URL) {
+        throw new Error("Qampus AI backend is not configured.");
+      }
+
+      const response = await fetch(AI_API_URL, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          message: userMsg.text,
+        }),
       });
 
-      const systemInstruction = `
-        You are 'Qampus AI', an expert assistant for JECRC University students.
-        
-        KNOWLEDGE BASE:
-        ${JSON.stringify(knowledge)}
-        
-        RULES:
-        1. Use ONLY the provided data to answer.
-        2. Keep answers concise, professional, and helpful.
-        3. Do NOT use markdown symbols like ** or * in your response. Output clean, plain text only.
-        4. If the info isn't in the data, politely say "I'm not sure about that, please check with the Registrar's office".
-      `;
+      if (!response.ok) {
+        throw new Error(`Qampus AI request failed with status ${response.status}.`);
+      }
 
-      const result = await model.generateContent([systemInstruction, input]);
-      const response = await result.response;
-      const botText = response.text();
+      const data = await response.json();
+      const botText = String(
+        data.answer ?? data.response ?? data.message ?? ""
+      ).trim();
+
+      if (!botText) {
+        throw new Error("Qampus AI returned an empty response.");
+      }
 
       setMessages((prev) => [
         ...prev, 
