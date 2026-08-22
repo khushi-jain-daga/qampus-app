@@ -1,50 +1,80 @@
-# Welcome to your Expo app 👋
+# Qampus
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+> A mobile campus-intelligence prototype for JECRC University students.
 
-## Get started
+[![Expo](https://img.shields.io/badge/Expo-54-000020?style=for-the-badge&logo=expo&logoColor=white)](https://expo.dev/)
+[![React Native](https://img.shields.io/badge/React_Native-0.81-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactnative.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
-1. Install dependencies
+Qampus explores how a university's fragmented information can become one student-friendly mobile experience. The current prototype combines campus navigation, panoramic location discovery, hostel exploration and a campus-focused AI assistant.
 
-   ```bash
-   npm install
-   ```
+![Qampus campus map](assets/images/drone_map.jpg)
 
-2. Start the app
+## Core experiences
 
-   ```bash
-   npx expo start
-   ```
+- Campus dashboard with announcements and quick actions
+- Automatically moving aerial campus hero
+- Interactive, zoomable campus map with fixed location pins
+- Panoramic views for academic blocks, library, cafeteria and common areas
+- Hostel discovery with search and boys/girls filters
+- Hostel detail views with fees, facilities and prototype availability data
+- Qampus AI assistant for campus-related questions
+- Expo Router navigation with Android, iOS and web support
 
-In the output, you'll find options to open the app in a
+## Prototype status
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Qampus is an active product prototype, not an official university application. Timetable, room availability, hostel vacancies, admission actions and some announcements currently use demonstration data. The AI screen also depends on a development knowledge endpoint.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Tech stack
 
-## Get a fresh project
+| Area | Technology |
+|---|---|
+| Application | React Native, Expo 54, TypeScript |
+| Routing | Expo Router |
+| Navigation | React Navigation |
+| Interface | Expo Image, Linear Gradient, Vector Icons, Reanimated |
+| AI prototype | Google Gemini SDK with a campus knowledge source |
+| Targets | Android, iOS and static web export |
 
-When you're ready, run:
+## Run locally
+
+### Prerequisites
+
+- Node.js 20 or later
+- npm
+- Expo Go, Android Studio or Xcode for native testing
 
 ```bash
-npm run reset-project
+git clone https://github.com/khushi-jain-daga/qampus-app.git
+cd qampus-app
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Use the terminal options to launch Android, iOS or web.
 
-## Learn more
+```bash
+npm run android
+npm run ios
+npm run web
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+## Development configuration
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+The AI prototype expects access to a campus knowledge endpoint. Replace local development addresses with an accessible backend URL when testing on a physical device.
 
-## Join the community
+API credentials must never be shipped inside a mobile client. Route Gemini requests through a protected backend or serverless function and load secrets only from server-side environment variables.
 
-Join our community of developers creating universal apps.
+## Roadmap
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- Secure backend proxy for AI requests
+- Authenticated student profiles
+- University-managed announcements and timetable data
+- Searchable syllabus and campus knowledge retrieval
+- Live room and hostel availability integrations
+- Accessibility and device-level QA
+- Production Android and iOS release pipeline
+
+## Disclaimer
+
+This repository is an independent educational prototype. It is not an official JECRC University product, and displayed operational information should not be treated as authoritative.
