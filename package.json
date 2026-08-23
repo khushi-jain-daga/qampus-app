@@ -2,6 +2,8 @@
   "name": "qampus-app",
   "main": "expo-router/entry",
   "version": "1.0.0",
+  "description": "A campus-intelligence mobile application designed and developed by Khushi Jain Daga.",
+  "author": "Khushi Jain Daga",
   "scripts": {
     "start": "expo start",
     "reset-project": "node ./scripts/reset-project.js",
