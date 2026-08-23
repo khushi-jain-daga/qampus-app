@@ -1,8 +1,9 @@
 # Qampus
 
-Qampus is an independent campus-intelligence prototype built with Expo and
-FastAPI. It combines a mobile campus dashboard, classroom availability,
-panoramic exploration, hostel discovery, and a grounded campus assistant.
+Qampus is an independent campus-intelligence prototype designed and developed
+by **Khushi Jain Daga**. Built with Expo and FastAPI, it combines a mobile
+campus dashboard, classroom availability, panoramic exploration, hostel
+discovery, and a grounded campus assistant.
 
 ## Secure AI architecture
 
@@ -59,7 +60,7 @@ At the project root:
 ```powershell
 Copy-Item .env.example .env
 npm install
-npx expo start -c
+npx expo start --lan -c
 ```
 
 The included `.env.example` currently points to the existing LocalTunnel URL.
@@ -85,7 +86,7 @@ Expo Go on a physical phone cannot reach the computer through
    ```
 
 3. Put the resulting HTTPS URL in the root `.env`, then restart Expo with
-   `npx expo start -c`.
+   `npx expo start --lan -c`.
 
 ## API contract
 
@@ -123,3 +124,8 @@ python -m unittest backend.test_api
 
 Qampus is an independent campus prototype. Operational information should be
 confirmed directly with the university before being treated as authoritative.
+
+## Author
+
+**Khushi Jain Daga**  
+Full-Stack Developer and creator of Qampus.
