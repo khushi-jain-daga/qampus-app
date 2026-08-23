@@ -296,6 +296,11 @@ export default function AdvancedDashboard() {
           </TouchableOpacity>
         )}
 
+        <View style={styles.developerCredit}>
+          <Text style={styles.developerCreditLabel}>DESIGNED & DEVELOPED BY</Text>
+          <Text style={styles.developerCreditName}>Khushi Jain Daga</Text>
+        </View>
+
         <View style={{ height: 20 }} />
       </ScrollView>
 
@@ -629,4 +634,21 @@ const styles = StyleSheet.create({
     borderColor: "#222",
   },
   resetPersonaText: { color: "#D4AF37", fontSize: 12, fontWeight: "600" },
+  developerCredit: {
+    alignItems: "center",
+    marginTop: 28,
+    paddingVertical: 14,
+  },
+  developerCreditLabel: {
+    color: "#666",
+    fontSize: 9,
+    fontWeight: "700",
+    letterSpacing: 1.4,
+  },
+  developerCreditName: {
+    color: "#D4AF37",
+    fontSize: 13,
+    fontWeight: "700",
+    marginTop: 5,
+  },
 });
