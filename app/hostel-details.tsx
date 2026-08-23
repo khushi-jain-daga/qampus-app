@@ -30,9 +30,7 @@ export default function HostelDetails() {
       fee: "1.8 Lakhs/yr",
       img: require('@/assets/images/seasons-park.jpeg'),
       gallery: [
-        require('@/assets/images/season-park-room.jpg'),
-        require('@/assets/images/season-park (1).jpg'),
-        require('@/assets/images/season.jpg')
+        require('@/assets/images/seasons-park1.jpg')
       ],
       amenities: ["Swimming Pool", "Premium Mess", "Single AC Rooms", "24/7 Power"]
     },
@@ -44,9 +42,7 @@ export default function HostelDetails() {
       fee: "1.2 Lakhs/yr",
       img: require('@/assets/images/unique-green-meadows.jpeg'),
       gallery: [
-        require('@/assets/images/unique-green-meadows1.jpg'),
-        require('@/assets/images/unique-green-meadows2.jpg'),
-        require('@/assets/images/unique-green-meadows3.jpg')
+        require('@/assets/images/unique-green-meadows.jpeg')
       ],
       amenities: ["Free Shuttle", "GYM", "Sports Ground", "Laundry"]
     },
@@ -58,9 +54,7 @@ export default function HostelDetails() {
       fee: "1.1 Lakhs/yr",
       img: require('@/assets/images/dreamers-nest.jpeg'),
       gallery: [
-        require('@/assets/images/dreamers-nest1.jpg'),
-        require('@/assets/images/dreamers-nest2.jpg'),
-        require('@/assets/images/dreamers-nest3.jpg')
+        require('@/assets/images/dreamers-nest.jpeg')
       ],
       amenities: ["Quiet Study Zone", "Veg Mess", "Wi-Fi", "Attached Washroom"]
     },
@@ -72,9 +66,7 @@ export default function HostelDetails() {
       fee: "1.0 Lakhs/yr",
       img: require('@/assets/images/oasis.jpeg'),
       gallery: [
-        require('@/assets/images/oasis1.jpg'),
-        require('@/assets/images/oasis2.jpg'),
-        require('@/assets/images/oasis3.jpg')
+        require('@/assets/images/oasis.jpeg')
       ],
       amenities: ["Affordable", "Homely Food", "Security", "RO Water"]
     }

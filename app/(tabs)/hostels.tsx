@@ -11,11 +11,11 @@ export default function HostelDiscovery() {
   const [activeFilter, setActiveFilter] = useState("All");
 
   const hostels = [
-    { id: '1', name: 'Season’s Park', type: 'Girls', price: '1.8L', address: 'Vidhani Choraha', img: require('@/assets/images/seasons-park.jpg') },
-    { id: '2', name: 'Unique Green Meadows', type: 'Boys', price: '1.2L', address: 'Tonk Road', img: require('@/assets/images/unique-green-meadows.jpg') },
-    { id: '3', name: 'Dreamer’s Nest', type: 'Girls', price: '1.1L', address: 'Sitapura Ext.', img: require('@/assets/images/dreamers-nest.jpg') },
+    { id: '1', name: 'Season’s Park', type: 'Girls', price: '1.8L', address: 'Vidhani Choraha', img: require('@/assets/images/seasons-park.jpeg') },
+    { id: '2', name: 'Unique Green Meadows', type: 'Boys', price: '1.2L', address: 'Tonk Road', img: require('@/assets/images/unique-green-meadows.jpeg') },
+    { id: '3', name: 'Dreamer’s Nest', type: 'Girls', price: '1.1L', address: 'Sitapura Ext.', img: require('@/assets/images/dreamers-nest.jpeg') },
     // Swapped Shree Ram for The Oasis and updated the extension to .jpeg
-    { id: '4', name: 'The Oasis', type: 'Girls', price: '1.0L', address: 'Near Season Park', img: require('@/assets/images/the-oasis.jpeg') },
+    { id: '4', name: 'The Oasis', type: 'Girls', price: '1.0L', address: 'Near Season Park', img: require('@/assets/images/oasis.jpeg') },
   ];
 
   // Logic to filter the list
