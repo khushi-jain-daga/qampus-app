@@ -48,13 +48,6 @@ export default function TabLayout() {
           href: null, // This completely hides the button from the bottom bar!
         }}
       />
-      {/* If your chat file is also in the tabs folder, hide it too! */}
-      <Tabs.Screen
-        name="chat"
-        options={{
-          href: null, 
-        }}
-      />
     </Tabs>
   );
 }
