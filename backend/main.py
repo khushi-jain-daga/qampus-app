@@ -4,7 +4,13 @@ from pydantic import BaseModel, Field
 from dotenv import load_dotenv
 import json
 import os
-from datetime import datetime
+from datetime import datetime, date
+try:
+    from .academic_decision import decide
+    from .room_engine import room_status, parse_time
+except ImportError:
+    from academic_decision import decide
+    from room_engine import room_status, parse_time
 
 try:
     from .ai_service import generate_grounded_answer
@@ -14,7 +20,7 @@ except ImportError:
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 load_dotenv(os.path.join(CURRENT_DIR, ".env"))
 
-app = FastAPI(title="Qampus API", version="1.1.0")
+app = FastAPI(title="Qampus API", version="2.0.0")
 
 configured_origins = [
     origin.strip()
@@ -47,6 +53,17 @@ timetable_data = load_json_data("timetable.json")
 class ChatQuery(BaseModel):
     query: str = Field(min_length=1, max_length=1200)
 
+class AcademicQuery(ChatQuery):
+    branch: str | None = Field(default=None, max_length=20)
+    semester: int | None = Field(default=None, ge=1, le=12)
+    as_of: date | None = None
+
+@app.post("/api/academic-demo")
+def academic_demo(request: AcademicQuery):
+    if not request.query.strip():
+        raise HTTPException(status_code=400, detail="Query cannot be empty")
+    return {"status": "success", "response": decide(request.query, request.branch, request.semester, request.as_of)}
+
 @app.get("/")
 def read_root():
     return {
@@ -72,6 +89,14 @@ async def ask_qampus_ai(request: ChatQuery):
 
     user_query = clean_query.lower()
     
+    # Timetable results must never claim measured physical availability.
+    if any(k in user_query for k in ["classroom", "free room", "room status", "empty room"]):
+        names = sorted({str(s.get("room", "")).strip().upper() for s in timetable_data if isinstance(s, dict) and s.get("room")}) if isinstance(timetable_data, list) else []
+        results = [room_status(timetable_data, name) for name in names]
+        candidates = [r["room_id"] for r in results if r["current_status"] == "UNSCHEDULED"]
+        text = "SPACE INTELLIGENCE — static timetable only. Physical occupancy is unknown. " + ("No class listed now in: " + ", ".join(candidates[:12]) if candidates else "No rooms with known unscheduled status.")
+        return {"status":"success","response":{"text":text,"verified":False,"provider":"timetable"}}
+
     # 1. PLACEMENT & PACKAGE
     if any(k in user_query for k in ["package", "placement", "recruiter", "amazon", "salary", "job"]):
         pkg = university_knowledge.get("placements_and_careers", {})
@@ -227,42 +252,10 @@ async def ask_qampus_ai(request: ChatQuery):
 
     # 10. LIVE TIMETABLE / FREE ROOM SCANNER TRACKER
     elif any(k in user_query for k in ["room", "free", "timetable", "class", "empty", "available"]):
-        current_day = datetime.now().strftime("%A")
-        real_time = datetime.now().strftime("%H:%M")
-        
-        all_campus_rooms = [
-            'KAB 301', 'KAB 302', 'KAB 305', 'KAB 306', 'KAB 308', 'KAB 507', 
-            'NIB 602', 'NIB 603', 'NIB 613', 'VIB 105', 'VIB 206', 'VIB 302', 
-            'VIB 308', 'VIB 312', 'VIB 313', 'VIB 411', 'VIB 503', 'VIB 507', 
-            'VIB 508', 'VIB 511', 'VIB 512'
-        ]
-        
-        eval_time = "09:00" if (real_time < "08:00" or real_time > "12:50") else real_time
-        time_label = f"Current Live Time ({real_time})" if eval_time == real_time else "After-Hours (Showing Available Rooms)"
-        
-        busy_rooms = set()
-        for slot in timetable_data:
-            if slot.get("day") == current_day:
-                try:
-                    start_time, end_time = slot.get("time").split("-")
-                    if start_time.strip() <= eval_time <= end_time.strip():
-                        busy_rooms.add(slot.get("room").upper().strip())
-                except Exception:
-                    continue
-        
-        free_rooms = [room for room in all_campus_rooms if room not in busy_rooms]
-        
-        if free_rooms:
-            formatted_free_rooms = "\n".join([f"• {room}" for room in free_rooms[:12]])
-            reply_text = (
-                f"🏫 JECRC SPACE INTELLIGENCE SYSTEM\n"
-                f"⏱️ Status: {time_label}\n\n"
-                f"The following spaces are completely FREE and available right now for self-study:\n\n"
-                f"{formatted_free_rooms}\n\n"
-                f"💡 Note: You can tap the live sync widgets on the home layout grid for active updates."
-            )
-        else:
-            reply_text = "🏫 JECRC SPACE INTELLIGENCE SYSTEM\n\nAll campus classrooms are currently packed with active academic schedules right now."
+        names = sorted({str(s.get("room", "")).strip().upper() for s in timetable_data if isinstance(s, dict) and s.get("room")}) if isinstance(timetable_data, list) else []
+        results = [room_status(timetable_data, name) for name in names]
+        candidates = [r["room_id"] for r in results if r["current_status"] == "UNSCHEDULED"]
+        return {"status":"success","response":{"text":"SPACE INTELLIGENCE — static timetable only. Physical occupancy is unknown. " + ("No class listed now in: " + ", ".join(candidates[:12]) if candidates else "No rooms with known unscheduled status."),"verified":False,"provider":"timetable"}}
 
     # 11. ABSOLUTE CATCH-ALL FALLBACK (MUST ALWAYS BE AT THE VERY BOTTOM)
     else:
@@ -281,52 +274,18 @@ async def ask_qampus_ai(request: ChatQuery):
         "status": "success",
         "intent": "academic",
         "response": {
-            "text": ai_result.text,
-            "verified": ai_result.grounded,
+            "text": "Prototype reference — confirm current facts with the university.\n\n" + ai_result.text,
+            "verified": False,
             "provider": ai_result.provider,
         }
     }
 
 @app.get("/api/room-status")
-def get_room_status(id: str, time: str | None = None):
-    target_room = id.upper().strip()
-    current_day = datetime.now().strftime("%A") 
-    
-    if time:
-        time_str = time.strip()
-    else:
-        real_time = datetime.now().strftime("%H:%M")
-        if real_time < "08:00" or real_time > "12:50":
-            time_str = "09:00"  
-        else:
-            time_str = real_time
-
-    if not timetable_data:
-        return {"room_id": target_room, "current_status": "FREE", "message": "No database entries."}
-
-    occupied_slot = None
-    for slot in timetable_data:
-        if slot.get("room") == target_room and slot.get("day") == current_day:
-            try:
-                start_time, end_time = slot.get("time").split("-")
-                if start_time.strip() <= time_str <= end_time.strip():
-                    occupied_slot = slot
-                    break
-            except Exception:
-                continue
-
-    if occupied_slot:
-        return {
-            "room_id": target_room,
-            "current_status": "BUSY",
-            "subject": occupied_slot.get("subject"),
-            "slot": occupied_slot.get("slot"),
-            "time_window": occupied_slot.get("time"),
-            "message": f"This room is occupied by {occupied_slot.get('subject')}."
-        }
-    
-    return {
-        "room_id": target_room,
-        "current_status": "FREE",
-        "message": "This room is currently open for self-study blocks."
-    }
+def get_room_status(id: str, time: str | None = None, day: str | None = None):
+    try:
+        at = parse_time(time) if time else None
+    except ValueError:
+        raise HTTPException(status_code=422, detail="Use HH:MM for time")
+    if day and day not in ("Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"):
+        raise HTTPException(status_code=422, detail="Invalid day")
+    return room_status(timetable_data, id, day, at)

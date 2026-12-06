@@ -45,7 +45,7 @@ const CAMPUS_ROOMS = [
 
 interface RoomData {
   room_id: string;
-  current_status: "FREE" | "BUSY";
+  current_status: "FREE" | "BUSY" | "UNKNOWN" | "UNSCHEDULED";
   subject?: string;
 }
 
@@ -93,7 +93,7 @@ export default function AdvancedDashboard() {
           }
           return await response.json();
         } catch {
-          return { room_id: room, current_status: "FREE" };
+          return { room_id: room, current_status: "UNKNOWN" };
         }
       });
       const results = await Promise.all(promises);
@@ -117,6 +117,7 @@ export default function AdvancedDashboard() {
 
   const renderRoomCard = (room: RoomData, isGridItem = false) => {
     const isBusy = room.current_status === "BUSY";
+    const isUnscheduled = room.current_status === "UNSCHEDULED";
     return (
       <View
         key={room.room_id}
@@ -128,7 +129,7 @@ export default function AdvancedDashboard() {
         <View
           style={[
             styles.statusDot,
-            { backgroundColor: isBusy ? "#FF4500" : "#00FF7F" },
+            { backgroundColor: isBusy ? "#FF4500" : isUnscheduled ? "#D4AF37" : "#888" },
           ]}
         />
         <Ionicons
@@ -145,7 +146,7 @@ export default function AdvancedDashboard() {
             ? room.subject
               ? room.subject.substring(0, 12)
               : "Occupied"
-            : "Currently FREE"}
+            : isUnscheduled ? "No class listed" : "Status unknown"}
         </Text>
       </View>
     );
@@ -177,7 +178,7 @@ export default function AdvancedDashboard() {
             </View>
             <Text style={styles.heroTitle}>QAMPUS</Text>
             <Text style={styles.heroSub}>
-              A Live Intelligence Hub{" "}
+              Campus Intelligence Prototype{" "}
               {userPersona !== "NONE" && `• ${userPersona} MODE`}
             </Text>
           </LinearGradient>
@@ -373,7 +374,7 @@ export default function AdvancedDashboard() {
                     I am a Student
                   </Text>
                   <Text style={[styles.btnSubText, { color: "#CAA" }]}>
-                    Track live classroom grids, labs, and syllabus maps.
+                    View timetable-based classroom status and campus information.
                   </Text>
                 </View>
                 <Ionicons name="chevron-forward" size={18} color="#EAA" />

@@ -20,6 +20,8 @@ type ChatMessage = {
   timestamp: string;
   verified?: boolean;
   error?: boolean;
+  action?: string;
+  sources?: { id: string; branch: string; published: string; deadline: string }[];
 };
 
 type ChatApiResponse = {
@@ -29,6 +31,8 @@ type ChatApiResponse = {
     text?: string;
     verified?: boolean;
     provider?: string;
+    action?: string;
+    sources?: ChatMessage["sources"];
   } | string;
   text?: string;
 };
@@ -47,11 +51,13 @@ export default function ChatScreen() {
       text: "Hi! I'm Qampus AI. Ask me about campus facilities, admissions, hostels, placements, the available syllabus, or classroom status.",
       isUser: false,
       timestamp: timestamp(),
-      verified: true,
+      verified: false,
     },
   ]);
 
   const [input, setInput] = useState("");
+  const [demo, setDemo] = useState(false);
+  const [branch, setBranch] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
   const scrollViewRef = useRef<ScrollView>(null);
 
@@ -73,10 +79,10 @@ export default function ChatScreen() {
     const timeout = setTimeout(() => controller.abort(), 25000);
 
     try {
-      const response = await fetch(qampusApiUrl("/api/chat"), {
+      const response = await fetch(qampusApiUrl(demo ? "/api/academic-demo" : "/api/chat"), {
         method: "POST",
         headers: qampusApiHeaders,
-        body: JSON.stringify({ query: question }),
+        body: JSON.stringify(demo ? { query: question, branch, semester: 7 } : { query: question }),
         signal: controller.signal,
       });
 
@@ -112,6 +118,8 @@ export default function ChatScreen() {
           isUser: false,
           timestamp: timestamp(),
           verified: Boolean(responseData?.verified),
+          action: responseData?.action,
+          sources: responseData?.sources,
         },
       ]);
     } catch (error) {
@@ -162,6 +170,10 @@ export default function ChatScreen() {
           </View>
         </View>
 
+        <View style={{ padding: 12, borderBottomColor: "#333", borderBottomWidth: 1 }}>
+          <TouchableOpacity disabled={loading} onPress={() => setDemo(v => !v)}><Text style={{ color: "#D4AF37", fontWeight: "bold" }}>{demo ? "ACADEMIC DEMO ON — switch to campus chat" : "Try selective academic intelligence demo"}</Text></TouchableOpacity>
+          {demo && <><Text style={{ color: "#ddd", marginVertical: 7 }}>Fictional notices only · Semester 7 · As of 7 Dec 2026</Text><View style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>{[null, "CSE", "ECE", "OTHER"].map(b => <TouchableOpacity key={b ?? "unset"} disabled={loading} onPress={() => setBranch(b)} style={{ padding: 8, backgroundColor: branch === b ? "#64541c" : "#222", borderRadius: 7 }}><Text style={{color:"#fff"}}>{b ?? "Not set"}</Text></TouchableOpacity>)}</View><View style={{flexDirection:"row",flexWrap:"wrap",gap:8,marginTop:8}}>{["Project deadline","Internship deadline","Scholarship deadline","Library hours"].map(q => <TouchableOpacity key={q} disabled={loading} onPress={() => setInput(q)}><Text style={{color:"#D4AF37"}}>{q}</Text></TouchableOpacity>)}</View></>}
+        </View>
         <ScrollView
           ref={scrollViewRef}
           onContentSizeChange={() =>
@@ -202,6 +214,8 @@ export default function ChatScreen() {
                 </Text>
               </View>
 
+              {!m.isUser && m.action && <Text style={{ color: "#D4AF37", marginTop: 6, fontWeight: "600" }}>DEMO DECISION: {m.action.toUpperCase()}</Text>}
+              {m.sources?.map(s => <Text key={s.id} style={{color:"#aaa",fontSize:11,marginTop:4}}>Fictional source {s.id} · {s.branch} · published {s.published} · deadline {s.deadline}</Text>)}
               {!m.isUser && m.verified && (
                 <View style={styles.verifiedTag}>
                   <Ionicons name="checkmark-circle" size={12} color="#D4AF37" />
