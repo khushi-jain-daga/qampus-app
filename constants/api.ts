@@ -9,7 +9,8 @@ const host=metroHost();
 const configured=process.env.EXPO_PUBLIC_QAMPUS_API_URL?.trim().replace(/\/$/,"");
 const inferred=Platform.OS!=="web"&&host?"http://"+host+":8000":"http://127.0.0.1:8000";
 const configuredLoopback=!!configured&&/^http:\/\/(?:localhost|127\.0\.0\.1)(?::\d+)?$/i.test(configured);
-export let QAMPUS_API_URL=(Platform.OS!=="web"&&configuredLoopback&&host?inferred:configured||inferred);
+export const DEFAULT_API_URL=(Platform.OS!=="web"&&configuredLoopback&&host?inferred:configured||inferred);
+export let QAMPUS_API_URL=DEFAULT_API_URL;
 export function setLocalApiUrl(value:string){
  const u=new URL(value.trim());
  const octets=u.hostname.split(".").map(Number);
@@ -23,10 +24,12 @@ export const qampusApiHeaders:Record<string,string>={"Content-Type":"application
 
 const backendKey="qampus.backend.v1";
 export async function restoreBackendAddress(){
- try{let raw:string|null=null;if(Platform.OS==="web"){if(typeof localStorage!=="undefined")raw=localStorage.getItem(backendKey)}else if(FS.documentDirectory){const path=FS.documentDirectory+backendKey;if((await FS.getInfoAsync(path)).exists)raw=await FS.readAsStringAsync(path)}if(raw)setLocalApiUrl(raw)}catch{/* invalid or unavailable saved configuration; use inferred URL */}
+ try{if(configured||Platform.OS!=="web"&&host)return;let raw:string|null=null;if(Platform.OS==="web"){if(typeof localStorage!=="undefined")raw=localStorage.getItem(backendKey)}else if(FS.documentDirectory){const path=FS.documentDirectory+backendKey;if((await FS.getInfoAsync(path)).exists)raw=await FS.readAsStringAsync(path)}if(raw)setLocalApiUrl(raw)}catch{/* invalid or unavailable saved configuration; use inferred URL */}
 }
 export async function persistBackendAddress(){
  if(Platform.OS==="web"){if(typeof localStorage!=="undefined")localStorage.setItem(backendKey,QAMPUS_API_URL)}
  else if(FS.documentDirectory)await FS.writeAsStringAsync(FS.documentDirectory+backendKey,QAMPUS_API_URL);
  else throw Error("Backend address storage unavailable");
 }
+
+export async function resetBackendAddress(){QAMPUS_API_URL=DEFAULT_API_URL;try{if(Platform.OS==="web"){if(typeof localStorage!=="undefined")localStorage.removeItem(backendKey)}else if(FS.documentDirectory)await FS.deleteAsync(FS.documentDirectory+backendKey,{idempotent:true})}catch{/* default still active for this session */}return QAMPUS_API_URL}
