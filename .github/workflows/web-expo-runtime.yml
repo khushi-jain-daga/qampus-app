@@ -1,0 +1,64 @@
+name: QAMPUS Web and Expo runtime
+on:
+  push:
+    branches: [major-project-v2]
+    paths:
+      - '.github/workflows/web-expo-runtime.yml'
+      - 'tests/web-smoke.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  runtime:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      CI: "true"
+      EXPO_NO_TELEMETRY: "1"
+      EXPO_PUBLIC_QAMPUS_API_URL: "http://127.0.0.1:8000"
+      QAMPUS_ENABLE_LOCAL_ACCOUNTS: "0"
+      QAMPUS_ENABLE_GENERATIVE_AI: "false"
+      QAMPUS_ENABLE_LEARNING_DEMO: "1"
+      QAMPUS_LEARNING_DB: "/tmp/qampus-runtime-demo.sqlite"
+      QAMPUS_DEMO_CREDENTIALS: "/tmp/qampus-demo-credentials.json"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npm run lint
+      - run: python -m pip install -r backend/requirements.txt
+      - run: |
+          umask 077
+          python -m backend.learning_store --db "$QAMPUS_LEARNING_DB" seed > "$QAMPUS_DEMO_CREDENTIALS"
+          python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --no-proxy-headers > /tmp/qampus-backend.log 2>&1 &
+          for i in $(seq 1 40); do curl -fsS http://127.0.0.1:8000/api/health && break; sleep 1; done
+          curl -fsS http://127.0.0.1:8000/api/health
+      - name: Install browser testing tools
+        run: |
+          npm install --no-save --package-lock=false playwright
+          npx playwright install --with-deps chromium
+      - name: Start real Expo web development server
+        run: |
+          npx expo start --web --port 8081 --localhost > /tmp/qampus-web.log 2>&1 &
+          for i in $(seq 1 90); do curl -fsS http://127.0.0.1:8081/ -o /tmp/qampus-home.html && break; sleep 1; done
+          curl -fsS http://127.0.0.1:8081/ -o /tmp/qampus-home.html
+      - name: Browser interaction smoke tests
+        run: node tests/web-smoke.mjs
+      - name: Validate Android Expo JavaScript bundle
+        if: always()
+        run: npx expo export --platform android --output-dir /tmp/qampus-native-js
+      - name: Upload screenshots (no credentials or databases)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: QAMPUS-runtime-screenshots
+          path: /tmp/qampus-smoke/*.png
+          if-no-files-found: ignore
+          retention-days: 7
