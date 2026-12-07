@@ -53,6 +53,11 @@ try:
 except ImportError:
     from connect_routes import router as connect_router
 app.include_router(connect_router)
+try:
+    from .admin_routes import router as admin_router
+except ImportError:
+    from admin_routes import router as admin_router
+app.include_router(admin_router)
 
 configured_origins = [
     origin.strip()

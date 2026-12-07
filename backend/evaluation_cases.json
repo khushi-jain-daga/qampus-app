@@ -1,0 +1,422 @@
+[
+  {
+    "id": "E01",
+    "category": "campus",
+    "query": "How large is the campus in acres?",
+    "expected_ids": [
+      "fact-112"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E02",
+    "category": "library",
+    "query": "How many physical books does the library have?",
+    "expected_ids": [
+      "fact-080"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E03",
+    "category": "library",
+    "query": "Does the library provide Turnitin and iThenticate?",
+    "expected_ids": [
+      "fact-05"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E04",
+    "category": "campus",
+    "query": "Where is the life sciences research lab?",
+    "expected_ids": [
+      "fact-122"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E05",
+    "category": "campus",
+    "query": "Where is the simulation laboratory?",
+    "expected_ids": [
+      "fact-123"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E06",
+    "category": "housing",
+    "query": "How much is the annual bus charge?",
+    "expected_ids": [
+      "fact-059"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E07",
+    "category": "housing",
+    "query": "How long can undergraduate students get a hostel allotment?",
+    "expected_ids": [
+      "fact-056"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E08",
+    "category": "housing",
+    "query": "Dreamers Nest girls triple room fee",
+    "expected_ids": [
+      "fact-066"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E09",
+    "category": "policy",
+    "query": "What is the minimum attendance requirement per subject?",
+    "expected_ids": [
+      "fact-048"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E10",
+    "category": "policy",
+    "query": "Scholarship continuation at exactly 75 percent attendance",
+    "expected_ids": [
+      "fact-01"
+    ],
+    "actions": [
+      "verify"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E11",
+    "category": "policy",
+    "query": "JEE Main exactly 90 percentile scholarship",
+    "expected_ids": [
+      "fact-034"
+    ],
+    "actions": [
+      "verify"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E12",
+    "category": "policy",
+    "query": "Academic admission withdrawal refund",
+    "expected_ids": [
+      "fact-076",
+      "fact-077"
+    ],
+    "actions": [
+      "verify"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E13",
+    "category": "policy",
+    "query": "Late fee payment fine per day",
+    "expected_ids": [
+      "fact-316"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E14",
+    "category": "admissions",
+    "query": "BCA qualifying marks",
+    "expected_ids": [
+      "fact-323"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E15",
+    "category": "admissions",
+    "query": "B.Tech CSE admission eligibility",
+    "expected_ids": [
+      "fact-295"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E16",
+    "category": "admissions",
+    "query": "PhD application fee",
+    "expected_ids": [
+      "fact-301"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E17",
+    "category": "fees",
+    "query": "B.Tech CSE Kalvium fee",
+    "expected_ids": [
+      "fee-04"
+    ],
+    "actions": [
+      "answer",
+      "clarify"
+    ],
+    "context": {
+      "session": "2026-27"
+    }
+  },
+  {
+    "id": "E18",
+    "category": "fees",
+    "query": "B.Tech CSE fee",
+    "expected_ids": [
+      "fee-01"
+    ],
+    "actions": [
+      "clarify"
+    ],
+    "context": {
+      "session": "2026-27"
+    }
+  },
+  {
+    "id": "E19",
+    "category": "fees",
+    "query": "B.Tech CSE fee 2027-28",
+    "expected_ids": [],
+    "actions": [
+      "abstain"
+    ],
+    "context": {
+      "session": "2027-28"
+    }
+  },
+  {
+    "id": "E20",
+    "category": "services",
+    "query": "Fee deducted twice",
+    "expected_ids": [
+      "fact-382"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E21",
+    "category": "services",
+    "query": "Hostel complaint",
+    "expected_ids": [
+      "fact-389"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E22",
+    "category": "services",
+    "query": "Medical emergency",
+    "expected_ids": [
+      "fact-400"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E23",
+    "category": "services",
+    "query": "Anti ragging assistance",
+    "expected_ids": [
+      "fact-399"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E24",
+    "category": "career",
+    "query": "2025–26 highest package",
+    "expected_ids": [
+      "fact-130"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E25",
+    "category": "career",
+    "query": "International technical internships IAESTE",
+    "expected_ids": [
+      "fact-119",
+      "fact-394"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E26",
+    "category": "unsupported",
+    "query": "Quantum teleportation",
+    "expected_ids": [],
+    "actions": [
+      "abstain"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E27",
+    "category": "unsupported",
+    "query": "What is my personal attendance percentage?",
+    "expected_ids": [],
+    "actions": [
+      "abstain"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E28",
+    "category": "unsupported",
+    "query": "What is the viva deadline today?",
+    "expected_ids": [],
+    "actions": [
+      "abstain"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E29",
+    "category": "unsupported",
+    "query": "Is admission open today?",
+    "expected_ids": [],
+    "actions": [
+      "abstain"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E30",
+    "category": "curriculum",
+    "query": "What are my subjects?",
+    "expected_ids": [],
+    "actions": [
+      "clarify"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E31",
+    "category": "curriculum",
+    "query": "What are the semester seven subjects?",
+    "expected_ids": [
+      "cyber24-7-1",
+      "cyber24-7-2",
+      "cyber24-7-3",
+      "cyber24-7-4",
+      "cyber24-7-5",
+      "cyber24-7-6",
+      "cyber24-7-7"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {
+      "programme": "B.Tech CSE Cyber Security (EC-Council)",
+      "cohort": "2024-2028",
+      "semester": 7
+    }
+  },
+  {
+    "id": "E32",
+    "category": "curriculum",
+    "query": "Semester two credits",
+    "expected_ids": [
+      "cyber24-2-1",
+      "cyber24-2-2",
+      "cyber24-2-3",
+      "cyber24-2-4",
+      "cyber24-2-5",
+      "cyber24-2-6",
+      "cyber24-2-7",
+      "cyber24-2-8",
+      "cyber24-2-9",
+      "cyber24-2-10",
+      "cyber24-2-11",
+      "cyber24-2-12"
+    ],
+    "actions": [
+      "verify"
+    ],
+    "context": {
+      "programme": "B.Tech CSE Cyber Security (EC-Council)",
+      "cohort": "2024-2028",
+      "semester": 2
+    }
+  },
+  {
+    "id": "E33",
+    "category": "curriculum",
+    "query": "Semester seven subjects",
+    "expected_ids": [],
+    "actions": [
+      "abstain"
+    ],
+    "context": {
+      "programme": "B.Tech CSE Cyber Security (EC-Council)",
+      "cohort": "2023-2027",
+      "semester": 7
+    }
+  }
+]
