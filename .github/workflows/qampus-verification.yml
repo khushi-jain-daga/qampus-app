@@ -1,0 +1,35 @@
+name: QAMPUS verification
+on:
+  push:
+    branches: [major-project-v2]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      QAMPUS_ENABLE_LOCAL_ACCOUNTS: "0"
+      QAMPUS_ENABLE_GENERATIVE_AI: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r backend/requirements.txt
+      - run: python -m compileall -q backend
+      - run: python -m unittest discover -s backend -t . -p 'test_*.py' -v
+      - run: python -m backend.knowledge_graph --output /tmp/qampus-ci.sqlite
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npm run lint
