@@ -1,0 +1,12 @@
+import React from "react";
+import {View,Text,Pressable} from "react-native";
+import {Ionicons} from "@expo/vector-icons";
+import {C,s,Muted,type IconName} from "@/components/qampus-ui";
+export function WorkspaceTabs({items,value,onChange}:{items:{id:string;label:string;icon?:IconName}[];value:string;onChange:(id:string)=>void}){
+ return <View style={{flexDirection:"row",flexWrap:"wrap",gap:6,padding:6,borderWidth:1,borderColor:C.line,borderRadius:14,backgroundColor:"#131416"}}>{items.map(x=><Pressable key={x.id} accessibilityRole="tab" accessibilityState={{selected:x.id===value}} onPress={()=>onChange(x.id)} style={{flexDirection:"row",alignItems:"center",gap:7,minHeight:44,paddingHorizontal:13,paddingVertical:10,borderRadius:9,backgroundColor:value===x.id?"#353025":"transparent"}}>{x.icon&&<Ionicons name={x.icon} size={19} color={value===x.id?C.gold:C.muted}/>}<Text style={{fontSize:14,fontWeight:value===x.id?"800":"600",color:value===x.id?C.gold:C.muted}}>{x.label}</Text></Pressable>)}</View>
+}
+export function ActionTile({title,description,icon,accent=C.gold,onPress,meta}:{title:string;description:string;icon:IconName;accent?:string;onPress:()=>void;meta?:string}){
+ return <Pressable accessibilityRole="button" onPress={onPress} style={({pressed})=>[s.card,{flex:1,minHeight:140,gap:10,opacity:pressed?.72:1}]}><View style={s.row}><View style={{width:44,height:44,borderRadius:11,backgroundColor:accent+"20",alignItems:"center",justifyContent:"center"}}><Ionicons name={icon} size={25} color={accent}/></View><View style={{flex:1}}/>{meta&&<Text style={{color:accent,fontSize:12,fontWeight:"800"}}>{meta}</Text>}<Ionicons name="chevron-forward" size={17} color={C.muted}/></View><Text style={{color:C.ink,fontWeight:"800",fontSize:17,lineHeight:23}}>{title}</Text><Muted>{description}</Muted></Pressable>
+}
+export function Meter({value,total,color=C.gold}:{value:number;total:number;color?:string}){return <View accessibilityRole="progressbar" accessibilityValue={{min:0,max:Math.max(1,total),now:Math.min(value,Math.max(1,total))}} style={{height:7,borderRadius:4,backgroundColor:C.line,overflow:"hidden"}}><View style={{height:7,backgroundColor:color,width:(total?Math.min(100,value/total*100):0)+"%" as `${number}%`}}/></View>}
+export function SectionHeading({title,description}:{title:string;description?:string}){return <View style={{gap:4,marginTop:8}}><Text style={{fontSize:21,fontWeight:"800",color:C.ink}}>{title}</Text>{description&&<Muted>{description}</Muted>}</View>}
