@@ -28,3 +28,6 @@ After verifying site terms and permission, run `python -m backend.jecrc_discover
 
 ### Knowledge expansion — 7 December 2026
 33 sources, 11 schools, 46 academic fee rows and 137 curated facts. Added 105 facts from inspected official pages: scholarships, admission, attendance, hostel/transport, refund, library, clubs, campus services, IAESTE, research labs and historical placements. Numeric values are structured where appropriate. Scholarship and refund ambiguities are marked conflict. The original fee table rows are preserved. Source snapshots are not guarantees of current services. PDF contents, individual faculty profiles and complete syllabus records still pending. New tests are written, not yet executed in the local runtime.
+
+### Academic directory expansion
+Added 52 CSE faculty directory entries (public roles and qualifications only; roster date unknown), 105 catalogue entries and 5 other academic evidence records. Programme catalogue entries are not verified live admissions or separate fee rows. Faculty entries do not assert current appointments. The 2026–27 calendar PDF link was located but its contents could not be retrieved/rendered. Counts: {"sources":36,"schools":11,"fees":46,"facts":299}. No new test execution claimed.

@@ -1,5 +1,5 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "reviewed_on": "2026-12-07",
   "method": "Curated facts and numeric values from official indexed JECRC pages inspected on review date; no private records. Historical and ambiguous policies are labeled. Landing page directory entries are not extracted documents.",
   "sources": [
@@ -22,8 +22,8 @@
       "authority": "official university website",
       "reviewed_on": "2026-12-07",
       "access": "public landing page",
-      "status": "discovered",
-      "note": "Web-indexed source reviewed; not a live crawl."
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected; some directory entries are undated."
     },
     {
       "id": "mandatory",
@@ -44,8 +44,8 @@
       "authority": "official university website",
       "reviewed_on": "2026-12-07",
       "access": "public landing page",
-      "status": "discovered",
-      "note": "Web-indexed source reviewed; not a live crawl."
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected; some directory entries are undated."
     },
     {
       "id": "downloads",
@@ -88,8 +88,8 @@
       "authority": "official university website",
       "reviewed_on": "2026-12-07",
       "access": "public landing page",
-      "status": "discovered",
-      "note": "Web-indexed source reviewed; not a live crawl."
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected; some directory entries are undated."
     },
     {
       "id": "engineering",
@@ -99,8 +99,8 @@
       "authority": "official university website",
       "reviewed_on": "2026-12-07",
       "access": "public landing page",
-      "status": "discovered",
-      "note": "Web-indexed source reviewed; not a live crawl."
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected; some directory entries are undated."
     },
     {
       "id": "admission",
@@ -365,6 +365,39 @@
       "access": "public page",
       "status": "web_source_reviewed",
       "note": "Retrieved via indexed official page; confirm current live policy before acting."
+    },
+    {
+      "id": "cse_admission",
+      "url": "https://jecrcuniversity.edu.in/admission/b-tech-computer-science-and-engineering/",
+      "title": "B.Tech CSE programme eligibility",
+      "category": "admission",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public page or document",
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected; check live source for updates."
+    },
+    {
+      "id": "mca_admission",
+      "url": "https://jecrcuniversity.edu.in/admission/master-of-computer-application-2-years/",
+      "title": "MCA programme eligibility",
+      "category": "admission",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public page or document",
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected; check live source for updates."
+    },
+    {
+      "id": "calendar_pdf_26",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf",
+      "title": "Academic calendar 2026–27 PDF",
+      "category": "academics",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public page or document",
+      "status": "content_unavailable",
+      "note": "Official calendar link resolved to PDF, but rendering/extraction failed; no event dates verified."
     }
   ],
   "schools": [
@@ -2965,6 +2998,2739 @@
       "keywords": "sports phd research scholarship policy",
       "session": "2024",
       "status": "directory",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-138",
+      "source_id": "engineering",
+      "title": "Naveen Hemrajani",
+      "summary": "CSE directory lists Professor, PhD. Page also identifies the engineering Dean and research in computer networks/software engineering. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Naveen Hemrajani",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Naveen Hemrajani",
+        "department": "Computer Science and Engineering",
+        "designation": "Professor",
+        "qualification_as_listed": "PhD",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-139",
+      "source_id": "engineering",
+      "title": "Suman Bhatnagar",
+      "summary": "CSE directory lists Associate Professor, PhD. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Suman Bhatnagar",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Suman Bhatnagar",
+        "department": "Computer Science and Engineering",
+        "designation": "Associate Professor",
+        "qualification_as_listed": "PhD",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-140",
+      "source_id": "engineering",
+      "title": "Manish Jain",
+      "summary": "CSE directory lists Associate Professor, PhD. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Manish Jain",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Manish Jain",
+        "department": "Computer Science and Engineering",
+        "designation": "Associate Professor",
+        "qualification_as_listed": "PhD",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-141",
+      "source_id": "engineering",
+      "title": "Bhavna Sharma",
+      "summary": "CSE directory lists Associate Professor, PhD. Page also identifies the CSE HoD and research in image processing, ML and soft computing. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Bhavna Sharma",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Bhavna Sharma",
+        "department": "Computer Science and Engineering",
+        "designation": "Associate Professor",
+        "qualification_as_listed": "PhD",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-142",
+      "source_id": "engineering",
+      "title": "Kamlesh Lakhwani",
+      "summary": "CSE directory lists Associate Professor, PhD. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Kamlesh Lakhwani",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Kamlesh Lakhwani",
+        "department": "Computer Science and Engineering",
+        "designation": "Associate Professor",
+        "qualification_as_listed": "PhD",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-143",
+      "source_id": "engineering",
+      "title": "Ajay Kumar",
+      "summary": "CSE directory lists Assistant Professor-I, M.Tech, PhD*. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Ajay Kumar",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Ajay Kumar",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-I",
+        "qualification_as_listed": "M.Tech, PhD*",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-144",
+      "source_id": "engineering",
+      "title": "Gajanand Sharma",
+      "summary": "CSE directory lists Assistant Professor-I, PhD. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Gajanand Sharma",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Gajanand Sharma",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-I",
+        "qualification_as_listed": "PhD",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-145",
+      "source_id": "engineering",
+      "title": "Ravi Shankar Sharma",
+      "summary": "CSE directory lists Assistant Professor-I, M.Tech, PhD*. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Ravi Shankar Sharma",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Ravi Shankar Sharma",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-I",
+        "qualification_as_listed": "M.Tech, PhD*",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-146",
+      "source_id": "engineering",
+      "title": "Mukesh Kumar Jain",
+      "summary": "CSE directory lists Assistant Professor-I, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Mukesh Kumar Jain",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Mukesh Kumar Jain",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-I",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-147",
+      "source_id": "engineering",
+      "title": "Neeraj Kumar",
+      "summary": "CSE directory lists Assistant Professor-I, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Neeraj Kumar",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Neeraj Kumar",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-I",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-148",
+      "source_id": "engineering",
+      "title": "Pankaj Jain",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech, PhD*. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Pankaj Jain",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Pankaj Jain",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech, PhD*",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-149",
+      "source_id": "engineering",
+      "title": "Tushar Vyas",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Tushar Vyas",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Tushar Vyas",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-150",
+      "source_id": "engineering",
+      "title": "Rishi Kumar",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Rishi Kumar",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Rishi Kumar",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-151",
+      "source_id": "engineering",
+      "title": "Rajesh Kumar",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech, PhD*. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Rajesh Kumar",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Rajesh Kumar",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech, PhD*",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-152",
+      "source_id": "engineering",
+      "title": "Anshika Malasaria",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech, PhD*. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Anshika Malasaria",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Anshika Malasaria",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech, PhD*",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-153",
+      "source_id": "engineering",
+      "title": "Raminder",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Raminder",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Raminder",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-154",
+      "source_id": "engineering",
+      "title": "Rupayali Swaroop",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech, PhD*. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Rupayali Swaroop",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Rupayali Swaroop",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech, PhD*",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-155",
+      "source_id": "engineering",
+      "title": "Swikruti",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Swikruti",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Swikruti",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-156",
+      "source_id": "engineering",
+      "title": "Srawan Nath",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Srawan Nath",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Srawan Nath",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-157",
+      "source_id": "engineering",
+      "title": "Rajneesh",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Rajneesh",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Rajneesh",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-158",
+      "source_id": "engineering",
+      "title": "Seema Sharma",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech, PhD*. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Seema Sharma",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Seema Sharma",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech, PhD*",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-159",
+      "source_id": "engineering",
+      "title": "Shivangi Dheer",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Shivangi Dheer",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Shivangi Dheer",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-160",
+      "source_id": "engineering",
+      "title": "Ashutosh",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech, PhD*. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Ashutosh",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Ashutosh",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech, PhD*",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-161",
+      "source_id": "engineering",
+      "title": "Aditya Upadhyay",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech, PhD*. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Aditya Upadhyay",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Aditya Upadhyay",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech, PhD*",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-162",
+      "source_id": "engineering",
+      "title": "Ashok Saini",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech, PhD*. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Ashok Saini",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Ashok Saini",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech, PhD*",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-163",
+      "source_id": "engineering",
+      "title": "Girraj Khandelwal",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Girraj Khandelwal",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Girraj Khandelwal",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-164",
+      "source_id": "engineering",
+      "title": "Yogesh Bhardwaj",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Yogesh Bhardwaj",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Yogesh Bhardwaj",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-165",
+      "source_id": "engineering",
+      "title": "Satyajeet Sharma",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech, PhD*. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Satyajeet Sharma",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Satyajeet Sharma",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech, PhD*",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-166",
+      "source_id": "engineering",
+      "title": "Himanshu",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech, PhD*. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Himanshu",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Himanshu",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech, PhD*",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-167",
+      "source_id": "engineering",
+      "title": "Nidhi Gour",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Nidhi Gour",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Nidhi Gour",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-168",
+      "source_id": "engineering",
+      "title": "Shruti Mathur",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech, PhD*. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Shruti Mathur",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Shruti Mathur",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech, PhD*",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-169",
+      "source_id": "engineering",
+      "title": "Nidhi Gupta",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Nidhi Gupta",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Nidhi Gupta",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-170",
+      "source_id": "engineering",
+      "title": "Neha Mishra",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Neha Mishra",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Neha Mishra",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-171",
+      "source_id": "engineering",
+      "title": "Laxmi Poonia",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Laxmi Poonia",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Laxmi Poonia",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-172",
+      "source_id": "engineering",
+      "title": "Sushama Tanwar",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech, PhD*. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Sushama Tanwar",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Sushama Tanwar",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech, PhD*",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-173",
+      "source_id": "engineering",
+      "title": "Nootan Verma",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech, PhD*. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Nootan Verma",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Nootan Verma",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech, PhD*",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-174",
+      "source_id": "engineering",
+      "title": "Anidhya Athaiya",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Anidhya Athaiya",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Anidhya Athaiya",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-175",
+      "source_id": "engineering",
+      "title": "Hanisha",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Hanisha",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Hanisha",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-176",
+      "source_id": "engineering",
+      "title": "Dimpal Sharma",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech, PhD*. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Dimpal Sharma",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Dimpal Sharma",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech, PhD*",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-177",
+      "source_id": "engineering",
+      "title": "Meghna Sharma",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Meghna Sharma",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Meghna Sharma",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-178",
+      "source_id": "engineering",
+      "title": "Falguni Sharma",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Falguni Sharma",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Falguni Sharma",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-179",
+      "source_id": "engineering",
+      "title": "Peeyush Kulshrestha",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Peeyush Kulshrestha",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Peeyush Kulshrestha",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-180",
+      "source_id": "engineering",
+      "title": "Shrikant Sharma",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Shrikant Sharma",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Shrikant Sharma",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-181",
+      "source_id": "engineering",
+      "title": "Manish Sharma",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Manish Sharma",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Manish Sharma",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-182",
+      "source_id": "engineering",
+      "title": "Ruchi Kulshresth",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Ruchi Kulshresth",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Ruchi Kulshresth",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-183",
+      "source_id": "engineering",
+      "title": "Priyanka Jaroli",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Priyanka Jaroli",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Priyanka Jaroli",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-184",
+      "source_id": "engineering",
+      "title": "CP Beniwal",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering CP Beniwal",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "CP Beniwal",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-185",
+      "source_id": "engineering",
+      "title": "Komal Joshi",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Komal Joshi",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Komal Joshi",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-186",
+      "source_id": "engineering",
+      "title": "Nitin Gupta",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Nitin Gupta",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Nitin Gupta",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-187",
+      "source_id": "engineering",
+      "title": "Harsh Raj Singh",
+      "summary": "CSE directory lists Assistant Professor-II, M.Tech. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Harsh Raj Singh",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Harsh Raj Singh",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "M.Tech",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-188",
+      "source_id": "engineering",
+      "title": "Sunil Kandpal",
+      "summary": "CSE directory lists Assistant Professor-II, MCA. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Sunil Kandpal",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Sunil Kandpal",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "MCA",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-189",
+      "source_id": "engineering",
+      "title": "Akshya Saxena",
+      "summary": "CSE directory lists Assistant Professor-II, MCA. Undated listing; current appointment not confirmed.",
+      "keywords": "faculty professor teacher cse engineering Akshya Saxena",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "faculty_directory",
+        "name": "Akshya Saxena",
+        "department": "Computer Science and Engineering",
+        "designation": "Assistant Professor-II",
+        "qualification_as_listed": "MCA",
+        "roster_date": null
+      }
+    },
+    {
+      "id": "fact-190",
+      "source_id": "courses",
+      "title": "B.Tech CSE — AI and Machine Learning (Xebia)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Tech CSE — AI and Machine Learning (Xebia)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Tech CSE — AI and Machine Learning (Xebia)"
+      }
+    },
+    {
+      "id": "fact-191",
+      "source_id": "courses",
+      "title": "B.Tech CSE — Full Stack Web Design and Development (Xebia)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Tech CSE — Full Stack Web Design and Development (Xebia)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Tech CSE — Full Stack Web Design and Development (Xebia)"
+      }
+    },
+    {
+      "id": "fact-192",
+      "source_id": "courses",
+      "title": "B.Tech CSE — AI and Machine Learning (Samatrix.io)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Tech CSE — AI and Machine Learning (Samatrix.io)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Tech CSE — AI and Machine Learning (Samatrix.io)"
+      }
+    },
+    {
+      "id": "fact-193",
+      "source_id": "courses",
+      "title": "B.Tech CSE — Data Science and Data Analytics (Samatrix.io)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Tech CSE — Data Science and Data Analytics (Samatrix.io)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Tech CSE — Data Science and Data Analytics (Samatrix.io)"
+      }
+    },
+    {
+      "id": "fact-194",
+      "source_id": "courses",
+      "title": "B.Tech CSE — Cyber Security (EC-Council)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Tech CSE — Cyber Security (EC-Council)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Tech CSE — Cyber Security (EC-Council)"
+      }
+    },
+    {
+      "id": "fact-195",
+      "source_id": "courses",
+      "title": "B.Tech CSBS (TCS)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Tech CSBS (TCS)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Tech CSBS (TCS)"
+      }
+    },
+    {
+      "id": "fact-196",
+      "source_id": "courses",
+      "title": "B.Tech CSE — AI and Machine Learning (IBM)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Tech CSE — AI and Machine Learning (IBM)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Tech CSE — AI and Machine Learning (IBM)"
+      }
+    },
+    {
+      "id": "fact-197",
+      "source_id": "courses",
+      "title": "B.Tech CSE — Cloud Computing (Microsoft)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Tech CSE — Cloud Computing (Microsoft)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Tech CSE — Cloud Computing (Microsoft)"
+      }
+    },
+    {
+      "id": "fact-198",
+      "source_id": "courses",
+      "title": "B.Tech CSE — Cloud Computing (AWS Verified Program)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Tech CSE — Cloud Computing (AWS Verified Program)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Tech CSE — Cloud Computing (AWS Verified Program)"
+      }
+    },
+    {
+      "id": "fact-199",
+      "source_id": "courses",
+      "title": "B.Tech CSE — Blockchain (upGrad Campus)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Tech CSE — Blockchain (upGrad Campus)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Tech CSE — Blockchain (upGrad Campus)"
+      }
+    },
+    {
+      "id": "fact-200",
+      "source_id": "courses",
+      "title": "B.Tech ECE — Semiconductor and Chip Design (Truechip)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Tech ECE — Semiconductor and Chip Design (Truechip)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Tech ECE — Semiconductor and Chip Design (Truechip)"
+      }
+    },
+    {
+      "id": "fact-201",
+      "source_id": "courses",
+      "title": "B.Tech Mechanical — Electric Vehicles",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Tech Mechanical — Electric Vehicles",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Tech Mechanical — Electric Vehicles"
+      }
+    },
+    {
+      "id": "fact-202",
+      "source_id": "courses",
+      "title": "B.Tech CSE — Gaming Technology",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Tech CSE — Gaming Technology",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Tech CSE — Gaming Technology"
+      }
+    },
+    {
+      "id": "fact-203",
+      "source_id": "courses",
+      "title": "B.Tech CSE — Fintech and AI (PayTM and Zell)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Tech CSE — Fintech and AI (PayTM and Zell)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Tech CSE — Fintech and AI (PayTM and Zell)"
+      }
+    },
+    {
+      "id": "fact-204",
+      "source_id": "courses",
+      "title": "B.Tech CSE — AI DevOps and Cloud Automation (Federation University Australia)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Tech CSE — AI DevOps and Cloud Automation (Federation University Australia)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Tech CSE — AI DevOps and Cloud Automation (Federation University Australia)"
+      }
+    },
+    {
+      "id": "fact-205",
+      "source_id": "courses",
+      "title": "B.Tech CSE — Generative AI (L&T EduTech)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Tech CSE — Generative AI (L&T EduTech)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Tech CSE — Generative AI (L&T EduTech)"
+      }
+    },
+    {
+      "id": "fact-206",
+      "source_id": "courses",
+      "title": "B.Tech CSE — Software Product Engineering (Kalvium)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Tech CSE — Software Product Engineering (Kalvium)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Tech CSE — Software Product Engineering (Kalvium)"
+      }
+    },
+    {
+      "id": "fact-207",
+      "source_id": "courses",
+      "title": "BCA — Data Science and Analytics (Samatrix.io)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BCA — Data Science and Analytics (Samatrix.io)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BCA — Data Science and Analytics (Samatrix.io)"
+      }
+    },
+    {
+      "id": "fact-208",
+      "source_id": "courses",
+      "title": "BCA — AI and Machine Learning (IBM)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BCA — AI and Machine Learning (IBM)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BCA — AI and Machine Learning (IBM)"
+      }
+    },
+    {
+      "id": "fact-209",
+      "source_id": "courses",
+      "title": "BCA — Cloud Computing and Full Stack Development (IBM)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BCA — Cloud Computing and Full Stack Development (IBM)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BCA — Cloud Computing and Full Stack Development (IBM)"
+      }
+    },
+    {
+      "id": "fact-210",
+      "source_id": "courses",
+      "title": "BCA — Cyber Security (EC-Council)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BCA — Cyber Security (EC-Council)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BCA — Cyber Security (EC-Council)"
+      }
+    },
+    {
+      "id": "fact-211",
+      "source_id": "courses",
+      "title": "BCA — Blockchain (upGrad Campus)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BCA — Blockchain (upGrad Campus)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BCA — Blockchain (upGrad Campus)"
+      }
+    },
+    {
+      "id": "fact-212",
+      "source_id": "courses",
+      "title": "BCA — Full Stack Web Design and Development (Xebia)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BCA — Full Stack Web Design and Development (Xebia)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BCA — Full Stack Web Design and Development (Xebia)"
+      }
+    },
+    {
+      "id": "fact-213",
+      "source_id": "courses",
+      "title": "BCA — Cloud Computing (Microsoft)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BCA — Cloud Computing (Microsoft)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BCA — Cloud Computing (Microsoft)"
+      }
+    },
+    {
+      "id": "fact-214",
+      "source_id": "courses",
+      "title": "BCA — Cloud Computing (AWS Verified Program)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BCA — Cloud Computing (AWS Verified Program)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BCA — Cloud Computing (AWS Verified Program)"
+      }
+    },
+    {
+      "id": "fact-215",
+      "source_id": "courses",
+      "title": "BCA — Sunstone",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BCA — Sunstone",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BCA — Sunstone"
+      }
+    },
+    {
+      "id": "fact-216",
+      "source_id": "courses",
+      "title": "BBA — Data Analytics and Data Visualization (Samatrix.io)",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BBA — Data Analytics and Data Visualization (Samatrix.io)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BBA — Data Analytics and Data Visualization (Samatrix.io)"
+      }
+    },
+    {
+      "id": "fact-217",
+      "source_id": "courses",
+      "title": "BBA — Tourism and Hospitality Management",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BBA — Tourism and Hospitality Management",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BBA — Tourism and Hospitality Management"
+      }
+    },
+    {
+      "id": "fact-218",
+      "source_id": "courses",
+      "title": "BBA — Banking Financial Services and Insurance",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BBA — Banking Financial Services and Insurance",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BBA — Banking Financial Services and Insurance"
+      }
+    },
+    {
+      "id": "fact-219",
+      "source_id": "courses",
+      "title": "BBA Honours — International Accreditation",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BBA Honours — International Accreditation",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BBA Honours — International Accreditation"
+      }
+    },
+    {
+      "id": "fact-220",
+      "source_id": "courses",
+      "title": "B.Com Honours — International Accreditation",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Com Honours — International Accreditation",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Com Honours — International Accreditation"
+      }
+    },
+    {
+      "id": "fact-221",
+      "source_id": "courses",
+      "title": "BBA — Sunstone",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BBA — Sunstone",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BBA — Sunstone"
+      }
+    },
+    {
+      "id": "fact-222",
+      "source_id": "courses",
+      "title": "B.Com — Sunstone",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Com — Sunstone",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Com — Sunstone"
+      }
+    },
+    {
+      "id": "fact-223",
+      "source_id": "courses",
+      "title": "B.Sc — Hospitality and Hotel Management",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Sc — Hospitality and Hotel Management",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Sc — Hospitality and Hotel Management"
+      }
+    },
+    {
+      "id": "fact-224",
+      "source_id": "courses",
+      "title": "BA — Journalism and Mass Communication",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BA — Journalism and Mass Communication",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BA — Journalism and Mass Communication"
+      }
+    },
+    {
+      "id": "fact-225",
+      "source_id": "courses",
+      "title": "B.Sc Physics",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Sc Physics",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Sc Physics"
+      }
+    },
+    {
+      "id": "fact-226",
+      "source_id": "courses",
+      "title": "B.Sc Chemistry",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Sc Chemistry",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Sc Chemistry"
+      }
+    },
+    {
+      "id": "fact-227",
+      "source_id": "courses",
+      "title": "B.Sc Mathematics",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Sc Mathematics",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Sc Mathematics"
+      }
+    },
+    {
+      "id": "fact-228",
+      "source_id": "courses",
+      "title": "B.Sc Biotechnology",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Sc Biotechnology",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Sc Biotechnology"
+      }
+    },
+    {
+      "id": "fact-229",
+      "source_id": "courses",
+      "title": "B.Sc Microbiology",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Sc Microbiology",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Sc Microbiology"
+      }
+    },
+    {
+      "id": "fact-230",
+      "source_id": "courses",
+      "title": "B.Sc Forensic Science",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Sc Forensic Science",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Sc Forensic Science"
+      }
+    },
+    {
+      "id": "fact-231",
+      "source_id": "courses",
+      "title": "B.Sc Pass Course",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Sc Pass Course",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Sc Pass Course"
+      }
+    },
+    {
+      "id": "fact-232",
+      "source_id": "courses",
+      "title": "BA LLB Honours",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BA LLB Honours",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BA LLB Honours"
+      }
+    },
+    {
+      "id": "fact-233",
+      "source_id": "courses",
+      "title": "B.Sc LLB Honours",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Sc LLB Honours",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Sc LLB Honours"
+      }
+    },
+    {
+      "id": "fact-234",
+      "source_id": "courses",
+      "title": "BBA LLB Honours",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BBA LLB Honours",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BBA LLB Honours"
+      }
+    },
+    {
+      "id": "fact-235",
+      "source_id": "courses",
+      "title": "Bachelor of Visual Arts",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization Bachelor of Visual Arts",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "Bachelor of Visual Arts"
+      }
+    },
+    {
+      "id": "fact-236",
+      "source_id": "courses",
+      "title": "B.Des Fashion",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Des Fashion",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Des Fashion"
+      }
+    },
+    {
+      "id": "fact-237",
+      "source_id": "courses",
+      "title": "B.Des Interior Design",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Des Interior Design",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Des Interior Design"
+      }
+    },
+    {
+      "id": "fact-238",
+      "source_id": "courses",
+      "title": "B.Des Jewellery Design and Manufacturing",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Des Jewellery Design and Manufacturing",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Des Jewellery Design and Manufacturing"
+      }
+    },
+    {
+      "id": "fact-239",
+      "source_id": "courses",
+      "title": "BA English",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BA English",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BA English"
+      }
+    },
+    {
+      "id": "fact-240",
+      "source_id": "courses",
+      "title": "BA Psychology",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BA Psychology",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BA Psychology"
+      }
+    },
+    {
+      "id": "fact-241",
+      "source_id": "courses",
+      "title": "BA Political Science",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BA Political Science",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BA Political Science"
+      }
+    },
+    {
+      "id": "fact-242",
+      "source_id": "courses",
+      "title": "BA Economics",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BA Economics",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BA Economics"
+      }
+    },
+    {
+      "id": "fact-243",
+      "source_id": "courses",
+      "title": "BA Liberal Education",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization BA Liberal Education",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "BA Liberal Education"
+      }
+    },
+    {
+      "id": "fact-244",
+      "source_id": "courses",
+      "title": "Bachelor of Physiotherapy",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization Bachelor of Physiotherapy",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "Bachelor of Physiotherapy"
+      }
+    },
+    {
+      "id": "fact-245",
+      "source_id": "courses",
+      "title": "B.Sc Medical Lab Technology",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Sc Medical Lab Technology",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Sc Medical Lab Technology"
+      }
+    },
+    {
+      "id": "fact-246",
+      "source_id": "courses",
+      "title": "B.Sc Radiation and Imaging Technology",
+      "summary": "UG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization B.Sc Radiation and Imaging Technology",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "UG",
+        "name": "B.Sc Radiation and Imaging Technology"
+      }
+    },
+    {
+      "id": "fact-247",
+      "source_id": "courses",
+      "title": "M.Tech CSE",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization M.Tech CSE",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "M.Tech CSE"
+      }
+    },
+    {
+      "id": "fact-248",
+      "source_id": "courses",
+      "title": "M.Tech Civil",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization M.Tech Civil",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "M.Tech Civil"
+      }
+    },
+    {
+      "id": "fact-249",
+      "source_id": "courses",
+      "title": "M.Tech ECE",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization M.Tech ECE",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "M.Tech ECE"
+      }
+    },
+    {
+      "id": "fact-250",
+      "source_id": "courses",
+      "title": "M.Tech EE",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization M.Tech EE",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "M.Tech EE"
+      }
+    },
+    {
+      "id": "fact-251",
+      "source_id": "courses",
+      "title": "M.Tech Mechanical",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization M.Tech Mechanical",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "M.Tech Mechanical"
+      }
+    },
+    {
+      "id": "fact-252",
+      "source_id": "courses",
+      "title": "MCA — AI and Machine Learning (Samatrix.io)",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MCA — AI and Machine Learning (Samatrix.io)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MCA — AI and Machine Learning (Samatrix.io)"
+      }
+    },
+    {
+      "id": "fact-253",
+      "source_id": "courses",
+      "title": "MCA — Data Science and Analytics (Samatrix.io)",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MCA — Data Science and Analytics (Samatrix.io)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MCA — Data Science and Analytics (Samatrix.io)"
+      }
+    },
+    {
+      "id": "fact-254",
+      "source_id": "courses",
+      "title": "MCA — Cyber Security (EC-Council)",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MCA — Cyber Security (EC-Council)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MCA — Cyber Security (EC-Council)"
+      }
+    },
+    {
+      "id": "fact-255",
+      "source_id": "courses",
+      "title": "MCA — Cloud Computing and Full Stack Development (IBM)",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MCA — Cloud Computing and Full Stack Development (IBM)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MCA — Cloud Computing and Full Stack Development (IBM)"
+      }
+    },
+    {
+      "id": "fact-256",
+      "source_id": "courses",
+      "title": "MCA — Cloud Computing (Microsoft)",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MCA — Cloud Computing (Microsoft)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MCA — Cloud Computing (Microsoft)"
+      }
+    },
+    {
+      "id": "fact-257",
+      "source_id": "courses",
+      "title": "MCA — Cloud Computing (AWS Verified Program)",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MCA — Cloud Computing (AWS Verified Program)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MCA — Cloud Computing (AWS Verified Program)"
+      }
+    },
+    {
+      "id": "fact-258",
+      "source_id": "courses",
+      "title": "MCA — Sunstone",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MCA — Sunstone",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MCA — Sunstone"
+      }
+    },
+    {
+      "id": "fact-259",
+      "source_id": "courses",
+      "title": "MBA — Dual Specialization",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MBA — Dual Specialization",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MBA — Dual Specialization"
+      }
+    },
+    {
+      "id": "fact-260",
+      "source_id": "courses",
+      "title": "MBA — Data Analytics and Data Visualization (Samatrix.io)",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MBA — Data Analytics and Data Visualization (Samatrix.io)",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MBA — Data Analytics and Data Visualization (Samatrix.io)"
+      }
+    },
+    {
+      "id": "fact-261",
+      "source_id": "courses",
+      "title": "MBA — International Accreditation",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MBA — International Accreditation",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MBA — International Accreditation"
+      }
+    },
+    {
+      "id": "fact-262",
+      "source_id": "courses",
+      "title": "MBA — Sunstone",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MBA — Sunstone",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MBA — Sunstone"
+      }
+    },
+    {
+      "id": "fact-263",
+      "source_id": "courses",
+      "title": "M.Com — International Accreditation",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization M.Com — International Accreditation",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "M.Com — International Accreditation"
+      }
+    },
+    {
+      "id": "fact-264",
+      "source_id": "courses",
+      "title": "MA Journalism and Mass Communication",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MA Journalism and Mass Communication",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MA Journalism and Mass Communication"
+      }
+    },
+    {
+      "id": "fact-265",
+      "source_id": "courses",
+      "title": "M.Sc Physics",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization M.Sc Physics",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "M.Sc Physics"
+      }
+    },
+    {
+      "id": "fact-266",
+      "source_id": "courses",
+      "title": "M.Sc Chemistry",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization M.Sc Chemistry",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "M.Sc Chemistry"
+      }
+    },
+    {
+      "id": "fact-267",
+      "source_id": "courses",
+      "title": "M.Sc Mathematics",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization M.Sc Mathematics",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "M.Sc Mathematics"
+      }
+    },
+    {
+      "id": "fact-268",
+      "source_id": "courses",
+      "title": "M.Sc Botany",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization M.Sc Botany",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "M.Sc Botany"
+      }
+    },
+    {
+      "id": "fact-269",
+      "source_id": "courses",
+      "title": "M.Sc Zoology",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization M.Sc Zoology",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "M.Sc Zoology"
+      }
+    },
+    {
+      "id": "fact-270",
+      "source_id": "courses",
+      "title": "M.Sc Biotechnology",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization M.Sc Biotechnology",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "M.Sc Biotechnology"
+      }
+    },
+    {
+      "id": "fact-271",
+      "source_id": "courses",
+      "title": "M.Sc Microbiology",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization M.Sc Microbiology",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "M.Sc Microbiology"
+      }
+    },
+    {
+      "id": "fact-272",
+      "source_id": "courses",
+      "title": "LLM Business Law",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization LLM Business Law",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "LLM Business Law"
+      }
+    },
+    {
+      "id": "fact-273",
+      "source_id": "courses",
+      "title": "LLM IPR",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization LLM IPR",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "LLM IPR"
+      }
+    },
+    {
+      "id": "fact-274",
+      "source_id": "courses",
+      "title": "LLM Personal Law",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization LLM Personal Law",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "LLM Personal Law"
+      }
+    },
+    {
+      "id": "fact-275",
+      "source_id": "courses",
+      "title": "MA English",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MA English",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MA English"
+      }
+    },
+    {
+      "id": "fact-276",
+      "source_id": "courses",
+      "title": "MA Economics",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MA Economics",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MA Economics"
+      }
+    },
+    {
+      "id": "fact-277",
+      "source_id": "courses",
+      "title": "MA Clinical Psychology",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MA Clinical Psychology",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MA Clinical Psychology"
+      }
+    },
+    {
+      "id": "fact-278",
+      "source_id": "courses",
+      "title": "MPT Sports",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MPT Sports",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MPT Sports"
+      }
+    },
+    {
+      "id": "fact-279",
+      "source_id": "courses",
+      "title": "MPT Orthopaedics",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MPT Orthopaedics",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MPT Orthopaedics"
+      }
+    },
+    {
+      "id": "fact-280",
+      "source_id": "courses",
+      "title": "MPT Neurology",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MPT Neurology",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MPT Neurology"
+      }
+    },
+    {
+      "id": "fact-281",
+      "source_id": "courses",
+      "title": "MPT Cardiopulmonary",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization MPT Cardiopulmonary",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "MPT Cardiopulmonary"
+      }
+    },
+    {
+      "id": "fact-282",
+      "source_id": "courses",
+      "title": "PG Diploma Digital Media",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization PG Diploma Digital Media",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "PG Diploma Digital Media"
+      }
+    },
+    {
+      "id": "fact-283",
+      "source_id": "courses",
+      "title": "PG Diploma Investigative Journalism",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization PG Diploma Investigative Journalism",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "PG Diploma Investigative Journalism"
+      }
+    },
+    {
+      "id": "fact-284",
+      "source_id": "courses",
+      "title": "PG Diploma Cinema Studies",
+      "summary": "PG programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization PG Diploma Cinema Studies",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PG",
+        "name": "PG Diploma Cinema Studies"
+      }
+    },
+    {
+      "id": "fact-285",
+      "source_id": "courses",
+      "title": "PhD — Sciences",
+      "summary": "PhD programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization PhD — Sciences",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PhD",
+        "name": "PhD — Sciences"
+      }
+    },
+    {
+      "id": "fact-286",
+      "source_id": "courses",
+      "title": "PhD — Engineering and Technology",
+      "summary": "PhD programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization PhD — Engineering and Technology",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PhD",
+        "name": "PhD — Engineering and Technology"
+      }
+    },
+    {
+      "id": "fact-287",
+      "source_id": "courses",
+      "title": "PhD — Business Studies",
+      "summary": "PhD programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization PhD — Business Studies",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PhD",
+        "name": "PhD — Business Studies"
+      }
+    },
+    {
+      "id": "fact-288",
+      "source_id": "courses",
+      "title": "PhD — Humanities and Social Sciences",
+      "summary": "PhD programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization PhD — Humanities and Social Sciences",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PhD",
+        "name": "PhD — Humanities and Social Sciences"
+      }
+    },
+    {
+      "id": "fact-289",
+      "source_id": "courses",
+      "title": "PhD — Computer Applications",
+      "summary": "PhD programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization PhD — Computer Applications",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PhD",
+        "name": "PhD — Computer Applications"
+      }
+    },
+    {
+      "id": "fact-290",
+      "source_id": "courses",
+      "title": "PhD — Mass Communication",
+      "summary": "PhD programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization PhD — Mass Communication",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PhD",
+        "name": "PhD — Mass Communication"
+      }
+    },
+    {
+      "id": "fact-291",
+      "source_id": "courses",
+      "title": "PhD — Economics",
+      "summary": "PhD programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization PhD — Economics",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PhD",
+        "name": "PhD — Economics"
+      }
+    },
+    {
+      "id": "fact-292",
+      "source_id": "courses",
+      "title": "PhD — Law",
+      "summary": "PhD programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization PhD — Law",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PhD",
+        "name": "PhD — Law"
+      }
+    },
+    {
+      "id": "fact-293",
+      "source_id": "courses",
+      "title": "PhD — Design",
+      "summary": "PhD programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization PhD — Design",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PhD",
+        "name": "PhD — Design"
+      }
+    },
+    {
+      "id": "fact-294",
+      "source_id": "courses",
+      "title": "PhD — Hospitality",
+      "summary": "PhD programme or specialization named in the public catalogue/menu. Intake, current availability and specific fee mapping require confirmation.",
+      "keywords": "programme course admission specialization PhD — Hospitality",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "programme_catalogue",
+        "level": "PhD",
+        "name": "PhD — Hospitality"
+      }
+    },
+    {
+      "id": "fact-295",
+      "source_id": "cse_admission",
+      "title": "B.Tech CSE eligibility",
+      "summary": "Class XII minimum 60% aggregate; pass English, Physics, Mathematics and one specified science or technical vocational subject.",
+      "keywords": "btech cse eligibility subjects admission",
+      "status": "conditional",
+      "session": "2026-27",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "aggregate_min_percent": 60
+      }
+    },
+    {
+      "id": "fact-296",
+      "source_id": "mca_admission",
+      "title": "MCA eligibility",
+      "summary": "BCA, B.Sc Computer Science or B.Sc IT with minimum 60% marks; listed category relaxations apply.",
+      "keywords": "mca admission eligibility degree",
+      "status": "conditional",
+      "session": "2026-27",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "aggregate_min_percent": 60
+      }
+    },
+    {
+      "id": "fact-297",
+      "source_id": "engineering",
+      "title": "Engineering academic credit system",
+      "summary": "The school describes choice-based credits with core, departmental, programme and open electives; exact scheme is cohort-specific.",
+      "keywords": "engineering cse credits electives curriculum",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-298",
+      "source_id": "engineering",
+      "title": "CSE research degree pathways",
+      "summary": "The department lists four-year B.Tech, two-year M.Tech and PhD programmes.",
+      "keywords": "cse engineering postgraduate phd programme",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "btech_years": 4,
+        "mtech_years": 2
+      }
+    },
+    {
+      "id": "fact-299",
+      "source_id": "calendar_pdf_26",
+      "title": "Academic calendar PDF access",
+      "summary": "Calendar PDF link identified, but its contents could not be rendered. No event dates extracted.",
+      "keywords": "academic calendar semester exam dates holidays",
+      "status": "directory",
+      "session": "2026-27",
       "campus": "Jaipur",
       "reviewed_on": "2026-12-07"
     }

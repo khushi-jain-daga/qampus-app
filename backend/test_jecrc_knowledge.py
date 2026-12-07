@@ -3,7 +3,7 @@ from . import jecrc_knowledge as k
 
 class KnowledgeTests(unittest.TestCase):
     def test_counts(self):
-        self.assertEqual(k.inventory()["counts"],{"sources":33,"schools":11,"fees":46,"facts":137})
+        self.assertEqual(k.inventory()["counts"],{"sources":36,"schools":11,"fees":46,"facts":299})
     def test_provenance(self):
         for table in ("schools","fees","facts"):
             for x in k.DATA[table]:self.assertIn(x["source_id"],k.SOURCES)
@@ -35,3 +35,8 @@ class KnowledgeTests(unittest.TestCase):
         self.assertEqual(k.search("academic admission withdrawal refund","fact")["decision"],"verify")
     def test_lab_locations(self):
         self.assertTrue(any("Nyay Bhawan" in f["summary"] for f in k.search("life sciences research lab","fact")["results"]))
+
+    def test_faculty_directory_count(self):
+        self.assertEqual(sum(f.get("value",{}).get("type")=="faculty_directory" for f in k.DATA["facts"]),52)
+    def test_programme_catalogue_count(self):
+        self.assertEqual(sum(f.get("value",{}).get("type")=="programme_catalogue" for f in k.DATA["facts"]),105)
