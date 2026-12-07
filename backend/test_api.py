@@ -49,6 +49,31 @@ class QampusApiTests(unittest.TestCase):
         self.assertLessEqual(data["selective_evidence_hits"], data["evidence_cases"])
         self.assertIn("curated", data["scope"])
 
+    def test_study_scheduler_deadlines_capacity_and_overdue(self):
+        payload={"start":"2026-12-08","days":2,"daily_minutes":60,"tasks":[
+            {"id":"later","due":"2026-12-09","minutes":90},
+            {"id":"urgent","due":"2026-12-08","minutes":45,"priority":"high"},
+            {"id":"late","due":"2026-12-07","minutes":15}]}
+        res=self.client.post("/api/study/schedule",json=payload)
+        self.assertEqual(res.status_code,200)
+        result=res.json()
+        self.assertEqual(result["days"][0]["blocks"],[{"id":"urgent","minutes":45},{"id":"later","minutes":15}])
+        self.assertEqual(result["scheduled_minutes"],120)
+        self.assertFalse(result["all_scheduled"])
+        self.assertEqual(sum(t["minutes"] for t in result["unscheduled"]),30)
+        self.assertEqual(result["unscheduled"][0]["reason"],"already overdue")
+        self.assertTrue(all(d["used_minutes"]<=60 for d in result["days"]))
+        payload["tasks"].append(payload["tasks"][0])
+        self.assertEqual(self.client.post("/api/study/schedule",json=payload).status_code,422)
+
+    def test_study_scheduler_empty_and_feasible(self):
+        data={"start":"2026-12-08","days":2,"daily_minutes":60,"tasks":[]}
+        self.assertTrue(self.client.post("/api/study/schedule",json=data).json()["all_scheduled"])
+        data["tasks"]=[{"id":"one","minutes":120,"due":"2026-12-09"}]
+        result=self.client.post("/api/study/schedule",json=data).json()
+        self.assertTrue(result["all_scheduled"])
+        self.assertEqual(result["scheduled_minutes"],120)
+
     def test_known_chat_query(self):
         response = self.client.post("/api/chat", json={"query": "Java syllabus"})
         self.assertEqual(response.status_code, 200)
