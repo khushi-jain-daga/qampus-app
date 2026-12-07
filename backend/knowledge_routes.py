@@ -4,9 +4,10 @@ from fastapi.responses import HTMLResponse
 from pydantic import BaseModel, Field
 from typing import Literal
 try:
-    from . import jecrc_knowledge as k
+    from . import jecrc_knowledge as k, knowledge_graph as g
 except ImportError:
     import jecrc_knowledge as k
+    import knowledge_graph as g
 
 router=APIRouter()
 @router.get("/api/knowledge/inventory")
@@ -24,6 +25,14 @@ def search(q:str=Query(min_length=1,max_length=300),category:Literal["fee","fact
 @router.get("/api/knowledge/curriculum")
 def curriculum(programme:str|None=Query(default=None,max_length=120),cohort:str|None=Query(default=None,max_length=20),semester:int|None=Query(default=None,ge=1,le=8)):
     return k.curriculum(programme,cohort,semester)
+
+@router.get("/api/knowledge/graph")
+def graph_stats():
+    return g.stats()
+@router.get("/api/knowledge/related")
+def related(record_id:str=Query(min_length=1,max_length=100)):
+    try:return g.related(record_id)
+    except ValueError as e:raise HTTPException(404,str(e)) from e
 
 class Budget(BaseModel):
     record_id:str=Field(max_length=30)
