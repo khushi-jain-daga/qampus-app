@@ -1,5 +1,5 @@
 {
-  "scope": "QAMPUS-authored CSE placement preparation, not an official JECRC syllabus or past exam paper. Starter bank only.",
+  "scope": "QAMPUS-authored CSE placement preparation, not an official JECRC syllabus or past exam paper. Starter bank: concept questions and self-check coding exercises.",
   "topics": [
     {
       "id": "logic",
@@ -32,7 +32,15 @@
           "correct": 0,
           "explanation": "An invariant remains true across iterations and helps prove correctness."
         }
-      ]
+      ],
+      "exercise": {
+        "title": "Trace a loop",
+        "statement": "Given n≥0, return the sum from 1 to n using iteration.",
+        "examples": "n=5 → 15; n=0 → 0",
+        "hint": "Track a running total; test zero input.",
+        "mode": "self_check",
+        "note": "Original exercise; implement locally and test. No automated code execution."
+      }
     },
     {
       "id": "complexity",
@@ -67,7 +75,15 @@
           "correct": 0,
           "explanation": "The number of counters does not grow with n."
         }
-      ]
+      ],
+      "exercise": {
+        "title": "Count operations",
+        "statement": "Given n≥0, count pairs (i,j) with 0≤i,j<n using nested loops; explain complexity.",
+        "examples": "n=3 → 9; n=0 → 0",
+        "hint": "Each outer iteration has n inner iterations.",
+        "mode": "self_check",
+        "note": "Original exercise; implement locally and test. No automated code execution."
+      }
     },
     {
       "id": "arrays",
@@ -103,7 +119,15 @@
           "correct": 0,
           "explanation": "Compare opposite ends while moving inward."
         }
-      ]
+      ],
+      "exercise": {
+        "title": "Check palindrome",
+        "statement": "Return whether a lowercase string reads the same from both ends.",
+        "examples": "racecar → true; hello → false; empty → true",
+        "hint": "Compare two pointers moving inward.",
+        "mode": "self_check",
+        "note": "Original exercise; implement locally and test. No automated code execution."
+      }
     },
     {
       "id": "search",
@@ -138,7 +162,15 @@
           "correct": 0,
           "explanation": "Stability refers to relative order among equal keys."
         }
-      ]
+      ],
+      "exercise": {
+        "title": "First occurrence",
+        "statement": "Given sorted integers and a target, return the first matching index, or −1.",
+        "examples": "[1,2,2,5], 2 → 1; [], 2 → −1",
+        "hint": "Use lower-bound binary search; check bounds.",
+        "mode": "self_check",
+        "note": "Original exercise; implement locally and test. No automated code execution."
+      }
     },
     {
       "id": "hash",
@@ -173,7 +205,15 @@
           "correct": 0,
           "explanation": "Finite bucket spaces can receive multiple keys."
         }
-      ]
+      ],
+      "exercise": {
+        "title": "Frequency table",
+        "statement": "Return counts of all integers in a list.",
+        "examples": "[2,1,2,3] → {2:2,1:1,3:1}",
+        "hint": "Update a map in one pass.",
+        "mode": "self_check",
+        "note": "Original exercise; implement locally and test. No automated code execution."
+      }
     },
     {
       "id": "linked",
@@ -208,7 +248,15 @@
           "correct": 0,
           "explanation": "Two pointers moving at different speeds meet inside a cycle."
         }
-      ]
+      ],
+      "exercise": {
+        "title": "Reverse list",
+        "statement": "Reverse a singly linked list without allocating new nodes.",
+        "examples": "1→2→3 → 3→2→1; empty → empty",
+        "hint": "Track previous, current and next.",
+        "mode": "self_check",
+        "note": "Original exercise; implement locally and test. No automated code execution."
+      }
     },
     {
       "id": "stack",
@@ -243,7 +291,15 @@
           "correct": 2,
           "explanation": "The earliest enqueued item is served first."
         }
-      ]
+      ],
+      "exercise": {
+        "title": "Balanced brackets",
+        "statement": "Decide whether a string containing only (), [], {} is balanced.",
+        "examples": "([]) → true; ([)] → false; empty → true",
+        "hint": "Push opening symbols; match closers against top.",
+        "mode": "self_check",
+        "note": "Original exercise; implement locally and test. No automated code execution."
+      }
     },
     {
       "id": "recursion",
@@ -279,7 +335,15 @@
           "correct": 1,
           "explanation": "Restoring state allows independent exploration of alternatives."
         }
-      ]
+      ],
+      "exercise": {
+        "title": "Generate subsets",
+        "statement": "Enumerate every subset of distinct integers, including empty.",
+        "examples": "[1,2] → [], [1], [2], [1,2] (any order)",
+        "hint": "Branch on include/exclude; restore the path.",
+        "mode": "self_check",
+        "note": "Original exercise; implement locally and test. No automated code execution."
+      }
     },
     {
       "id": "trees",
@@ -315,7 +379,15 @@
           "correct": 1,
           "explanation": "A connected acyclic graph has n−1 edges."
         }
-      ]
+      ],
+      "exercise": {
+        "title": "BST search",
+        "statement": "Return whether a key exists in a valid binary search tree.",
+        "examples": "root=4,left=2,right=7; 7 → true; 5 → false",
+        "hint": "Follow the ordering property; handle null.",
+        "mode": "self_check",
+        "note": "Original exercise; implement locally and test. No automated code execution."
+      }
     },
     {
       "id": "heap",
@@ -350,7 +422,15 @@
           "correct": 1,
           "explanation": "Restore order by moving an element down the heap."
         }
-      ]
+      ],
+      "exercise": {
+        "title": "K smallest",
+        "statement": "Return k smallest elements of a list, including duplicates, in sorted order (0≤k≤n).",
+        "examples": "[8,1,3,1], k=3 → [1,1,3]",
+        "hint": "Use a bounded max-heap or a min-heap; compare costs.",
+        "mode": "self_check",
+        "note": "Original exercise; implement locally and test. No automated code execution."
+      }
     },
     {
       "id": "graphs",
@@ -386,7 +466,15 @@
           "correct": 1,
           "explanation": "Each vertex and adjacency entry is processed a bounded number of times."
         }
-      ]
+      ],
+      "exercise": {
+        "title": "Unweighted shortest path",
+        "statement": "Given undirected edges and two vertices, return edge distance or −1.",
+        "examples": "edges=(0,1),(1,2); 0 to 2 → 2; 0 to 3 → −1",
+        "hint": "BFS with visited/distances; include isolated vertices.",
+        "mode": "self_check",
+        "note": "Original exercise; implement locally and test. No automated code execution."
+      }
     },
     {
       "id": "greedy",
@@ -422,7 +510,15 @@
           "correct": 1,
           "explanation": "A local choice needs a correctness argument."
         }
-      ]
+      ],
+      "exercise": {
+        "title": "Select intervals",
+        "statement": "Choose maximum count of pairwise non-overlapping half-open intervals.",
+        "examples": "[1,3),[2,4),[3,5) → 2",
+        "hint": "Sort by end time and select feasible intervals.",
+        "mode": "self_check",
+        "note": "Original exercise; implement locally and test. No automated code execution."
+      }
     },
     {
       "id": "dp",
@@ -458,7 +554,15 @@
           "correct": 0,
           "explanation": "The last move came from one or two steps below."
         }
-      ]
+      ],
+      "exercise": {
+        "title": "Climbing stairs",
+        "statement": "Count ways to reach stair n using steps 1 or 2.",
+        "examples": "n=0 → 1; n=4 → 5",
+        "hint": "Use base cases and a recurrence with rolling variables.",
+        "mode": "self_check",
+        "note": "Original exercise; implement locally and test. No automated code execution."
+      }
     },
     {
       "id": "bits",
@@ -493,7 +597,15 @@
           "correct": 1,
           "explanation": "Masking isolates bit k."
         }
-      ]
+      ],
+      "exercise": {
+        "title": "Count set bits",
+        "statement": "Count ones in a non-negative integer's binary representation.",
+        "examples": "13 → 3; 0 → 0",
+        "hint": "Repeatedly clear the lowest set bit using x & (x−1).",
+        "mode": "self_check",
+        "note": "Original exercise; implement locally and test. No automated code execution."
+      }
     },
     {
       "id": "design",
@@ -531,7 +643,15 @@
           "correct": 1,
           "explanation": "Boundary inputs reveal incorrect indexing and termination."
         }
-      ]
+      ],
+      "exercise": {
+        "title": "Explain a solution",
+        "statement": "Given a list, find two distinct indices adding to target or report none.",
+        "examples": "[3,2,4],6 → [1,2]; [1],2 → none",
+        "hint": "Use a map of earlier indices; justify correctness, time and space.",
+        "mode": "self_check",
+        "note": "Original exercise; implement locally and test. No automated code execution."
+      }
     }
   ],
   "roadmap": [

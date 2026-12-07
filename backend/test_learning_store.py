@@ -14,6 +14,7 @@ class LearningTests(unittest.TestCase):
         c=public_catalog()
         self.assertEqual(len(c["topics"]),15)
         self.assertEqual(len(QUESTIONS),30)
+        self.assertTrue(all(t.get("exercise") for t in c["topics"]))
         for t in c["topics"]:
             self.assertTrue(set(t["prerequisites"]).issubset(TOPICS))
             for q in t["questions"]:self.assertNotIn("correct",q);self.assertNotIn("explanation",q)

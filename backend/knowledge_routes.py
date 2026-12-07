@@ -19,6 +19,12 @@ def sources():
 @router.get("/api/knowledge/fees")
 def fees():
     return [k.with_source(f) for f in k.DATA["fees"]]
+@router.get("/api/knowledge/record")
+def record(record_id:str=Query(min_length=1,max_length=100)):
+    for table in ("facts","fees","schools","curriculum"):
+        for row in k.DATA[table]:
+            if row["id"]==record_id:return k.with_source(row)
+    raise HTTPException(404,"Record not found")
 @router.get("/api/knowledge/search")
 def search(q:str=Query(min_length=1,max_length=300),category:Literal["fee","fact","school"]|None=None,session:str|None=Query(default=None,max_length=20)):
     return k.search(q,category,session)

@@ -61,6 +61,13 @@ def syllabus(student_id:int,user=Depends(auth)):
     try:p=store().progress(user[0],student_id)["student"]
     except LearningError:raise HTTPException(403,"Student not linked")
     return curriculum(p["programme"],p["cohort"],p["semester"])
+@router.get("/library/{student_id}")
+def library(student_id:int,user=Depends(auth)):
+    try:p=store().progress(user[0],student_id)["student"]
+    except LearningError:raise HTTPException(403,"Student not linked")
+    c=curriculum(p["programme"],p["cohort"])
+    catalog=public_catalog()
+    return {"scope":c["message"]+" Official course outline only; source permission and review required before adding notes, past papers or other documents.","courses":c["results"],"availability":[{"kind":"Source-linked course rows","count":len(c["results"]),"message":"Exact programme and cohort only."},{"kind":"Original DSA concept questions","count":sum(len(t["questions"]) for t in catalog["topics"]),"message":"Career practice; not past papers."},{"kind":"Original coding exercises","count":sum(bool(t.get("exercise")) for t in catalog["topics"]),"message":"Self-check in a local IDE; no online judge."},{"kind":"Authorized PYQ files","count":0,"message":"Awaiting permitted university materials."},{"kind":"Authorized lecture notes","count":0,"message":"Awaiting faculty contributions and approval."}]}
 @router.post("/attempt")
 def attempt(req:Attempt,user=Depends(auth)):
     if user[0]["role"]!="student":raise HTTPException(403,"Students only")

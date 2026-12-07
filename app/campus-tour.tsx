@@ -2,6 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import { View, Text, StyleSheet, TouchableOpacity, ScrollView, ImageBackground, Dimensions, Image, Modal } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
+import { useLocalSearchParams } from 'expo-router';
 
 const { width, height } = Dimensions.get('window');
 
@@ -18,7 +19,7 @@ const MAP_PINS = [
   {
     id: 'lawn', name: 'Central Lawn', icon: 'leaf', top: 520, left: 590, // Large white tent structure
     subLocations: [
-      { id: 'lawn_main', name: 'Central Lawn 360', img: require('@/assets/images/panoramas/central_lawn.jpg') },
+      { id: 'lawn_main', name: 'Central Lawn panorama', img: require('@/assets/images/panoramas/central_lawn.jpg') },
       { id: 'fount', name: 'Fountain Area', img: require('@/assets/images/panoramas/fountain.jpg') }
     ]
   },
@@ -69,6 +70,7 @@ const MAP_PINS = [
 ];
 
 export default function ExploreScreen() {
+  const params=useLocalSearchParams<{scene?:string}>();
   const [viewMode, setViewMode] = useState<'MAP' | '360'>('MAP');
   const [activeSubLoc, setActiveSubLoc] = useState<any>(null);
   const [selectedGroup, setSelectedGroup] = useState<any>(null);
@@ -87,6 +89,8 @@ export default function ExploreScreen() {
       }, 350);
     }
   }, [viewMode]);
+
+  useEffect(()=>{if(typeof params.scene==='string'){const group=MAP_PINS.find(p=>p.id===params.scene);if(group){setSelectedGroup(group);setViewMode('MAP')}}},[params.scene]);
 
   const open360View = (subLoc: any) => {
     setActiveSubLoc(subLoc);
@@ -122,7 +126,7 @@ export default function ExploreScreen() {
               
               <View style={styles.mapCanvas}>
                 <Image 
-                  source={require('../../assets/images/drone_map.jpg')} 
+                  source={require('@/assets/images/drone_map.jpg')} 
                   style={styles.mapImage} 
                   resizeMode="cover"
                 />
@@ -148,7 +152,7 @@ export default function ExploreScreen() {
           {/* Persistent Top Title HUD */}
           <LinearGradient colors={['rgba(0,0,0,0.85)', 'transparent']} style={styles.topGradient}>
             <Text style={styles.headerTitle}>JECRC Campus Hub</Text>
-            <Text style={styles.headerSubtitle}>Pinch to zoom • Drag to explore campus</Text>
+            <Text style={styles.headerSubtitle}>Drag to explore campus • Illustrative map</Text>
           </LinearGradient>
         </View>
       )}
@@ -162,7 +166,7 @@ export default function ExploreScreen() {
             <View style={styles.modalHeader}>
               <View>
                 <Text style={styles.modalTitle}>{selectedGroup?.name}</Text>
-                <Text style={styles.modalSubtitle}>Select an immersive interior zone</Text>
+                <Text style={styles.modalSubtitle}>Select a panoramic scene</Text>
               </View>
               <TouchableOpacity onPress={() => setSelectedGroup(null)}>
                 <Ionicons name="close-circle-outline" size={32} color="#888" />
