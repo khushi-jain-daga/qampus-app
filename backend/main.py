@@ -20,7 +20,7 @@ except ImportError:
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 load_dotenv(os.path.join(CURRENT_DIR, ".env"))
 
-app = FastAPI(title="Qampus API", version="2.3.0")
+app = FastAPI(title="Qampus API", version="2.4.0")
 try:
     from .document_routes import router as document_router
 except ImportError:
@@ -36,6 +36,11 @@ try:
 except ImportError:
     from life_routes import router as life_router
 app.include_router(life_router)
+try:
+    from .growth_routes import router as growth_router
+except ImportError:
+    from growth_routes import router as growth_router
+app.include_router(growth_router)
 
 configured_origins = [
     origin.strip()

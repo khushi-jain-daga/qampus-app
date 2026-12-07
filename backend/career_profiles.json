@@ -1,0 +1,290 @@
+[
+  {
+    "id": "backend",
+    "title": "Backend developer",
+    "skills": [
+      {
+        "name": "Python",
+        "weight": 3,
+        "task": "Build a typed REST endpoint."
+      },
+      {
+        "name": "SQL",
+        "weight": 3,
+        "task": "Design tables and write joins."
+      },
+      {
+        "name": "REST APIs",
+        "weight": 3,
+        "task": "Implement validation and error responses."
+      },
+      {
+        "name": "Git",
+        "weight": 2,
+        "task": "Use a feature branch and review changes."
+      },
+      {
+        "name": "Testing",
+        "weight": 2,
+        "task": "Write unit and integration tests."
+      },
+      {
+        "name": "Deployment",
+        "weight": 1,
+        "task": "Deploy a small demo safely."
+      }
+    ]
+  },
+  {
+    "id": "frontend",
+    "title": "Frontend developer",
+    "skills": [
+      {
+        "name": "HTML and CSS",
+        "weight": 3,
+        "task": "Build an accessible responsive page."
+      },
+      {
+        "name": "JavaScript",
+        "weight": 3,
+        "task": "Implement form and data interactions."
+      },
+      {
+        "name": "React",
+        "weight": 3,
+        "task": "Build reusable components."
+      },
+      {
+        "name": "REST APIs",
+        "weight": 2,
+        "task": "Handle loading, errors and empty states."
+      },
+      {
+        "name": "Git",
+        "weight": 2,
+        "task": "Use version control."
+      },
+      {
+        "name": "Testing",
+        "weight": 1,
+        "task": "Test interactions and accessibility."
+      }
+    ]
+  },
+  {
+    "id": "data",
+    "title": "Data analyst",
+    "skills": [
+      {
+        "name": "SQL",
+        "weight": 3,
+        "task": "Analyze a dataset using joins and aggregates."
+      },
+      {
+        "name": "Spreadsheets",
+        "weight": 2,
+        "task": "Clean data and build a pivot report."
+      },
+      {
+        "name": "Statistics",
+        "weight": 3,
+        "task": "Summarize uncertainty and distributions."
+      },
+      {
+        "name": "Python",
+        "weight": 2,
+        "task": "Clean and analyze data."
+      },
+      {
+        "name": "Visualization",
+        "weight": 3,
+        "task": "Create a clear evidence-based dashboard."
+      },
+      {
+        "name": "Communication",
+        "weight": 2,
+        "task": "Present findings and limitations."
+      }
+    ]
+  },
+  {
+    "id": "ml",
+    "title": "Machine learning engineer",
+    "skills": [
+      {
+        "name": "Python",
+        "weight": 3,
+        "task": "Build a reproducible data pipeline."
+      },
+      {
+        "name": "Statistics",
+        "weight": 3,
+        "task": "Evaluate model error and uncertainty."
+      },
+      {
+        "name": "Machine learning",
+        "weight": 3,
+        "task": "Train and compare baseline models."
+      },
+      {
+        "name": "SQL",
+        "weight": 2,
+        "task": "Retrieve training data."
+      },
+      {
+        "name": "Testing",
+        "weight": 2,
+        "task": "Check leakage and reproducibility."
+      },
+      {
+        "name": "Deployment",
+        "weight": 1,
+        "task": "Serve a model with monitoring."
+      }
+    ]
+  },
+  {
+    "id": "security",
+    "title": "Cybersecurity analyst",
+    "skills": [
+      {
+        "name": "Networking",
+        "weight": 3,
+        "task": "Explain traffic and protocols in a legal lab."
+      },
+      {
+        "name": "Linux",
+        "weight": 3,
+        "task": "Practice permissions and system logs."
+      },
+      {
+        "name": "Security fundamentals",
+        "weight": 3,
+        "task": "Document threats and mitigations."
+      },
+      {
+        "name": "Python",
+        "weight": 2,
+        "task": "Automate benign log analysis."
+      },
+      {
+        "name": "Incident response",
+        "weight": 2,
+        "task": "Create an incident report from sample logs."
+      },
+      {
+        "name": "Communication",
+        "weight": 1,
+        "task": "Present remediation priorities."
+      }
+    ]
+  },
+  {
+    "id": "product",
+    "title": "Product and business analyst",
+    "skills": [
+      {
+        "name": "Communication",
+        "weight": 3,
+        "task": "Interview users and write requirements."
+      },
+      {
+        "name": "Spreadsheets",
+        "weight": 3,
+        "task": "Analyze a sample business dataset."
+      },
+      {
+        "name": "SQL",
+        "weight": 2,
+        "task": "Query product metrics."
+      },
+      {
+        "name": "Statistics",
+        "weight": 2,
+        "task": "Define and evaluate success metrics."
+      },
+      {
+        "name": "Visualization",
+        "weight": 2,
+        "task": "Present an interpretable dashboard."
+      },
+      {
+        "name": "Product discovery",
+        "weight": 3,
+        "task": "Validate a problem with evidence."
+      }
+    ]
+  },
+  {
+    "id": "design",
+    "title": "UI/UX designer",
+    "skills": [
+      {
+        "name": "User research",
+        "weight": 3,
+        "task": "Interview volunteers with consent."
+      },
+      {
+        "name": "Prototyping",
+        "weight": 3,
+        "task": "Create a testable interaction prototype."
+      },
+      {
+        "name": "Accessibility",
+        "weight": 3,
+        "task": "Audit readable and keyboard-accessible interactions."
+      },
+      {
+        "name": "Visual design",
+        "weight": 2,
+        "task": "Build a consistent design system."
+      },
+      {
+        "name": "Communication",
+        "weight": 2,
+        "task": "Explain design choices."
+      },
+      {
+        "name": "Testing",
+        "weight": 2,
+        "task": "Conduct usability tests."
+      }
+    ]
+  },
+  {
+    "id": "founder",
+    "title": "Student entrepreneur",
+    "skills": [
+      {
+        "name": "Product discovery",
+        "weight": 3,
+        "task": "Validate a customer problem."
+      },
+      {
+        "name": "Communication",
+        "weight": 3,
+        "task": "Prepare a concise pitch."
+      },
+      {
+        "name": "Spreadsheets",
+        "weight": 2,
+        "task": "Estimate costs and revenue scenarios."
+      },
+      {
+        "name": "Prototyping",
+        "weight": 3,
+        "task": "Build and test a small MVP."
+      },
+      {
+        "name": "Business model",
+        "weight": 3,
+        "task": "Identify users and distribution."
+      },
+      {
+        "name": "Research",
+        "weight": 2,
+        "task": "Compare alternatives and constraints."
+      }
+    ]
+  }
+]

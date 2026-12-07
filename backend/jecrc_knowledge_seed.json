@@ -1,7 +1,7 @@
 {
-  "schema_version": 5,
+  "schema_version": 6,
   "reviewed_on": "2026-12-07",
-  "method": "Curated facts and numeric values from official indexed JECRC pages inspected on review date; no private records. Historical and ambiguous policies are labeled. Landing page directory entries are not extracted documents. Curriculum tables are separately scoped to the named cohort and specialization. Text extraction flagged for visual review. Added public service routing records; recommended steps are QAMPUS guidance, not official workflow guarantees.",
+  "method": "Curated facts and numeric values from official indexed JECRC pages inspected on review date; no private records. Historical and ambiguous policies are labeled. Landing page directory entries are not extracted documents. Curriculum tables are separately scoped to the named cohort and specialization. Text extraction flagged for visual review. Added public service routing records; recommended steps are QAMPUS guidance, not official workflow guarantees. Campus resources retain unknown locations/access where unavailable; opportunity programmes are not live vacancies.",
   "sources": [
     {
       "id": "home",
@@ -530,6 +530,61 @@
       "access": "public page",
       "status": "web_source_reviewed",
       "note": "Official indexed page inspected; confirm current operational information before use."
+    },
+    {
+      "id": "oia",
+      "url": "https://jecrcuniversity.edu.in/office-of-international-affairs/",
+      "title": "Office of International Affairs",
+      "category": "careers",
+      "authority": "official university or affiliated centre website",
+      "reviewed_on": "2026-12-07",
+      "access": "public page",
+      "status": "web_source_reviewed",
+      "note": "Indexed official page reviewed; verify live service availability."
+    },
+    {
+      "id": "jic",
+      "url": "https://jecrcincubation.com/",
+      "title": "JECRC Incubation Centre",
+      "category": "innovation",
+      "authority": "official university or affiliated centre website",
+      "reviewed_on": "2026-12-07",
+      "access": "public page",
+      "status": "web_source_reviewed",
+      "note": "Indexed official page reviewed; verify live service availability."
+    },
+    {
+      "id": "mpower",
+      "url": "https://jecrcuniversity.edu.in/mpower-cell-on-jecrc-university/",
+      "title": "Mpower counselling cell",
+      "category": "support",
+      "authority": "official university or affiliated centre website",
+      "reviewed_on": "2026-12-07",
+      "access": "public page",
+      "status": "web_source_reviewed",
+      "note": "Indexed official page reviewed; verify live service availability."
+    },
+    {
+      "id": "cdgc",
+      "url": "https://jecrcuniversity.edu.in/career-development-guidance-cell-cdgc/",
+      "title": "Career Development and Guidance Cell",
+      "category": "careers",
+      "authority": "official university or affiliated centre website",
+      "reviewed_on": "2026-12-07",
+      "access": "public page",
+      "status": "web_source_reviewed",
+      "note": "Indexed official page reviewed; verify live service availability."
+    },
+    {
+      "id": "foreignlang",
+      "url": "https://jecrcuniversity.edu.in/center-for-foreign-languages/",
+      "title": "Center for Foreign Languages",
+      "category": "careers",
+      "authority": "official university or affiliated centre website",
+      "reviewed_on": "2026-12-07",
+      "access": "public page",
+      "status": "web_source_reviewed",
+      "note": "Indexed official page reviewed; verify live service availability."
     }
   ],
   "schools": [
@@ -1603,7 +1658,14 @@
       "keywords": "robotics maker space prototype lab innovation",
       "session": null,
       "status": "reported",
-      "campus": "Jaipur"
+      "campus": "Jaipur",
+      "value": {
+        "type": "campus_resource",
+        "category": "innovation",
+        "building": null,
+        "coordinates": null,
+        "access_status": "confirm"
+      }
     },
     {
       "id": "fact-17",
@@ -1613,7 +1675,14 @@
       "keywords": "placement recruiter career training job",
       "session": null,
       "status": "reported",
-      "campus": "Jaipur"
+      "campus": "Jaipur",
+      "value": {
+        "type": "campus_resource",
+        "category": "career",
+        "building": null,
+        "coordinates": null,
+        "access_status": "confirm"
+      }
     },
     {
       "id": "fact-18",
@@ -2558,7 +2627,12 @@
       "status": "reported",
       "value": {
         "count": 2,
-        "minimum": false
+        "minimum": false,
+        "type": "campus_resource",
+        "category": "study",
+        "building": null,
+        "coordinates": null,
+        "access_status": "confirm"
       },
       "campus": "Jaipur",
       "reviewed_on": "2026-12-07"
@@ -2934,7 +3008,14 @@
       "session": null,
       "status": "reported",
       "campus": "Jaipur",
-      "reviewed_on": "2026-12-07"
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "campus_resource",
+        "category": "sports",
+        "building": null,
+        "coordinates": null,
+        "access_status": "confirm"
+      }
     },
     {
       "id": "fact-118",
@@ -2992,7 +3073,14 @@
       "session": null,
       "status": "reported",
       "campus": "Jaipur",
-      "reviewed_on": "2026-12-07"
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "campus_resource",
+        "category": "research",
+        "building": "Nyay Bhawan",
+        "coordinates": null,
+        "access_status": "confirm"
+      }
     },
     {
       "id": "fact-123",
@@ -3003,7 +3091,14 @@
       "session": null,
       "status": "reported",
       "campus": "Jaipur",
-      "reviewed_on": "2026-12-07"
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "campus_resource",
+        "category": "research",
+        "building": "Vikram Sarabhai Bhawan",
+        "coordinates": null,
+        "access_status": "confirm"
+      }
     },
     {
       "id": "fact-124",
@@ -3014,7 +3109,14 @@
       "session": null,
       "status": "reported",
       "campus": "Jaipur",
-      "reviewed_on": "2026-12-07"
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "campus_resource",
+        "category": "innovation",
+        "building": "Vikram Sarabhai Bhawan",
+        "coordinates": null,
+        "access_status": "confirm"
+      }
     },
     {
       "id": "fact-125",
@@ -7780,6 +7882,681 @@
         "urgent": true,
         "phone": "112"
       }
+    },
+    {
+      "id": "fact-401",
+      "source_id": "students",
+      "title": "Football ground",
+      "summary": "University lists a football ground.",
+      "keywords": "Football ground campus facility sports",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "campus_resource",
+        "category": "sports",
+        "building": null,
+        "coordinates": null,
+        "access_status": "confirm"
+      }
+    },
+    {
+      "id": "fact-402",
+      "source_id": "students",
+      "title": "Basketball court",
+      "summary": "University lists a basketball court.",
+      "keywords": "Basketball court campus facility sports",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "campus_resource",
+        "category": "sports",
+        "building": null,
+        "coordinates": null,
+        "access_status": "confirm"
+      }
+    },
+    {
+      "id": "fact-403",
+      "source_id": "students",
+      "title": "Volleyball court",
+      "summary": "University lists a volleyball court.",
+      "keywords": "Volleyball court campus facility sports",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "campus_resource",
+        "category": "sports",
+        "building": null,
+        "coordinates": null,
+        "access_status": "confirm"
+      }
+    },
+    {
+      "id": "fact-404",
+      "source_id": "students",
+      "title": "Badminton court",
+      "summary": "University lists a badminton court.",
+      "keywords": "Badminton court campus facility sports",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "campus_resource",
+        "category": "sports",
+        "building": null,
+        "coordinates": null,
+        "access_status": "confirm"
+      }
+    },
+    {
+      "id": "fact-405",
+      "source_id": "students",
+      "title": "Indoor table tennis",
+      "summary": "University lists an indoor table tennis facility.",
+      "keywords": "Indoor table tennis campus facility sports",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "campus_resource",
+        "category": "sports",
+        "building": null,
+        "coordinates": null,
+        "access_status": "confirm"
+      }
+    },
+    {
+      "id": "fact-406",
+      "source_id": "students",
+      "title": "Gymnasium",
+      "summary": "University lists gym facilities; access terms depend on applicable rules.",
+      "keywords": "Gymnasium campus facility sports",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "campus_resource",
+        "category": "sports",
+        "building": null,
+        "coordinates": null,
+        "access_status": "confirm"
+      }
+    },
+    {
+      "id": "fact-407",
+      "source_id": "facilities",
+      "title": "On-campus medical facility",
+      "summary": "University advertises continuous medical support; actual response and access must be confirmed. For emergency help call 112.",
+      "keywords": "On-campus medical facility campus facility health",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "campus_resource",
+        "category": "health",
+        "building": null,
+        "coordinates": null,
+        "access_status": "confirm"
+      }
+    },
+    {
+      "id": "fact-408",
+      "source_id": "library",
+      "title": "Research carrels",
+      "summary": "Library lists dedicated research carrels.",
+      "keywords": "Research carrels campus facility study",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "campus_resource",
+        "category": "study",
+        "building": null,
+        "coordinates": null,
+        "access_status": "confirm"
+      }
+    },
+    {
+      "id": "fact-409",
+      "source_id": "cdgc",
+      "title": "Career Development and Guidance Cell",
+      "summary": "University publishes a dedicated career guidance cell page; confirm appointment access.",
+      "keywords": "Career Development and Guidance Cell campus facility career",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "campus_resource",
+        "category": "career",
+        "building": null,
+        "coordinates": null,
+        "access_status": "confirm"
+      }
+    },
+    {
+      "id": "fact-410",
+      "source_id": "foreignlang",
+      "title": "Center for Foreign Languages",
+      "summary": "University lists a dedicated language centre; confirm current courses and enrollment.",
+      "keywords": "Center for Foreign Languages campus facility learning",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "campus_resource",
+        "category": "learning",
+        "building": null,
+        "coordinates": null,
+        "access_status": "confirm"
+      }
+    },
+    {
+      "id": "fact-411",
+      "source_id": "jic",
+      "title": "Incubation and coworking",
+      "summary": "Incubation centre advertises mentorship, startup support and coworking; current admission and grants require confirmation.",
+      "keywords": "Incubation and coworking campus facility innovation",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "campus_resource",
+        "category": "innovation",
+        "building": null,
+        "coordinates": null,
+        "access_status": "confirm"
+      }
+    },
+    {
+      "id": "fact-412",
+      "source_id": "mpower",
+      "title": "Mpower confidential counselling",
+      "summary": "University FAQ describes free confidential counselling for students and faculty; confirm appointment access.",
+      "keywords": "Mpower confidential counselling campus facility health",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "campus_resource",
+        "category": "health",
+        "building": null,
+        "coordinates": null,
+        "access_status": "confirm"
+      }
+    },
+    {
+      "id": "fact-413",
+      "source_id": "life",
+      "title": "Rhythm festival",
+      "summary": "Technology, arts, sports and cultural competitions.",
+      "keywords": "Rhythm festival event coding sports music design",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "opportunity",
+        "kind": "event",
+        "tags": [
+          "coding",
+          "sports",
+          "music",
+          "design"
+        ],
+        "start": null,
+        "end": null,
+        "application_deadline": null,
+        "state": "recurring_unconfirmed"
+      }
+    },
+    {
+      "id": "fact-414",
+      "source_id": "life",
+      "title": "Innov8 technology festival",
+      "summary": "Software, hardware and gaming competitions.",
+      "keywords": "Innov8 technology festival event coding robotics gaming",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "opportunity",
+        "kind": "event",
+        "tags": [
+          "coding",
+          "robotics",
+          "gaming"
+        ],
+        "start": null,
+        "end": null,
+        "application_deadline": null,
+        "state": "recurring_unconfirmed"
+      }
+    },
+    {
+      "id": "fact-415",
+      "source_id": "life",
+      "title": "Wonder of Words 2026",
+      "summary": "Literary festival held 12–14 February 2026.",
+      "keywords": "Wonder of Words 2026 event writing communication",
+      "status": "historical",
+      "session": "2026",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "opportunity",
+        "kind": "event",
+        "tags": [
+          "writing",
+          "communication"
+        ],
+        "start": "2026-02-12",
+        "end": "2026-02-14",
+        "application_deadline": null,
+        "state": "historical"
+      }
+    },
+    {
+      "id": "fact-416",
+      "source_id": "life",
+      "title": "Dandiya Raas",
+      "summary": "Campus Navratri cultural celebration.",
+      "keywords": "Dandiya Raas event dance music",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "opportunity",
+        "kind": "event",
+        "tags": [
+          "dance",
+          "music"
+        ],
+        "start": null,
+        "end": null,
+        "application_deadline": null,
+        "state": "recurring_unconfirmed"
+      }
+    },
+    {
+      "id": "fact-417",
+      "source_id": "life",
+      "title": "Freshers’ Evening",
+      "summary": "Welcome programme for new students.",
+      "keywords": "Freshers’ Evening event networking music dance",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "opportunity",
+        "kind": "event",
+        "tags": [
+          "networking",
+          "music",
+          "dance"
+        ],
+        "start": null,
+        "end": null,
+        "application_deadline": null,
+        "state": "recurring_unconfirmed"
+      }
+    },
+    {
+      "id": "fact-418",
+      "source_id": "life",
+      "title": "JU Homecoming",
+      "summary": "Sports-oriented welcome and competition programme.",
+      "keywords": "JU Homecoming event sports networking",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "opportunity",
+        "kind": "event",
+        "tags": [
+          "sports",
+          "networking"
+        ],
+        "start": null,
+        "end": null,
+        "application_deadline": null,
+        "state": "recurring_unconfirmed"
+      }
+    },
+    {
+      "id": "fact-419",
+      "source_id": "life",
+      "title": "Kite Festival and Lohri",
+      "summary": "Cultural celebration listed on the campus life page.",
+      "keywords": "Kite Festival and Lohri event culture networking",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "opportunity",
+        "kind": "event",
+        "tags": [
+          "culture",
+          "networking"
+        ],
+        "start": null,
+        "end": null,
+        "application_deadline": null,
+        "state": "recurring_unconfirmed"
+      }
+    },
+    {
+      "id": "fact-420",
+      "source_id": "iaeste",
+      "title": "IAESTE international technical exchange",
+      "summary": "Paid course-related international internships; current offers must be checked.",
+      "keywords": "IAESTE international technical exchange internship coding engineering science design business journalism",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "opportunity",
+        "kind": "internship",
+        "tags": [
+          "coding",
+          "engineering",
+          "science",
+          "design",
+          "business",
+          "journalism"
+        ],
+        "start": null,
+        "end": null,
+        "application_deadline": null,
+        "state": "window_unknown"
+      }
+    },
+    {
+      "id": "fact-421",
+      "source_id": "oia",
+      "title": "Semester exchange",
+      "summary": "International semester mobility pathway, subject to current eligibility.",
+      "keywords": "Semester exchange exchange study abroad research language",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "opportunity",
+        "kind": "exchange",
+        "tags": [
+          "study abroad",
+          "research",
+          "language"
+        ],
+        "start": null,
+        "end": null,
+        "application_deadline": null,
+        "state": "window_unknown"
+      }
+    },
+    {
+      "id": "fact-422",
+      "source_id": "oia",
+      "title": "2+2 international pathway",
+      "summary": "Office describes articulation pathways; confirm partner programme and eligibility.",
+      "keywords": "2+2 international pathway exchange study abroad engineering business",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "opportunity",
+        "kind": "exchange",
+        "tags": [
+          "study abroad",
+          "engineering",
+          "business"
+        ],
+        "start": null,
+        "end": null,
+        "application_deadline": null,
+        "state": "window_unknown"
+      }
+    },
+    {
+      "id": "fact-423",
+      "source_id": "oia",
+      "title": "International summer and winter schools",
+      "summary": "Short-term international study programmes.",
+      "keywords": "International summer and winter schools exchange study abroad language research",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "opportunity",
+        "kind": "exchange",
+        "tags": [
+          "study abroad",
+          "language",
+          "research"
+        ],
+        "start": null,
+        "end": null,
+        "application_deadline": null,
+        "state": "window_unknown"
+      }
+    },
+    {
+      "id": "fact-424",
+      "source_id": "oia",
+      "title": "International university fair",
+      "summary": "University fair provides admissions and scholarship guidance.",
+      "keywords": "International university fair event study abroad networking",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "opportunity",
+        "kind": "event",
+        "tags": [
+          "study abroad",
+          "networking"
+        ],
+        "start": null,
+        "end": null,
+        "application_deadline": null,
+        "state": "recurring_unconfirmed"
+      }
+    },
+    {
+      "id": "fact-425",
+      "source_id": "oia",
+      "title": "International test preparation",
+      "summary": "Guidance for IELTS, TOEFL, GRE and GMAT; confirm access and fees.",
+      "keywords": "International test preparation training study abroad language communication",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "opportunity",
+        "kind": "training",
+        "tags": [
+          "study abroad",
+          "language",
+          "communication"
+        ],
+        "start": null,
+        "end": null,
+        "application_deadline": null,
+        "state": "window_unknown"
+      }
+    },
+    {
+      "id": "fact-426",
+      "source_id": "jic",
+      "title": "Startup incubation support",
+      "summary": "Startup mentoring and funding pathways; current application window unverified.",
+      "keywords": "Startup incubation support startup startup business coding robotics",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "opportunity",
+        "kind": "startup",
+        "tags": [
+          "startup",
+          "business",
+          "coding",
+          "robotics"
+        ],
+        "start": null,
+        "end": null,
+        "application_deadline": null,
+        "state": "window_unknown"
+      }
+    },
+    {
+      "id": "fact-427",
+      "source_id": "placements",
+      "title": "Final-year internship pathway",
+      "summary": "University describes six-month internships across disciplines; cohort rules require confirmation.",
+      "keywords": "Final-year internship pathway internship engineering business design science journalism coding",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "opportunity",
+        "kind": "internship",
+        "tags": [
+          "engineering",
+          "business",
+          "design",
+          "science",
+          "journalism",
+          "coding"
+        ],
+        "start": null,
+        "end": null,
+        "application_deadline": null,
+        "state": "window_unknown"
+      }
+    },
+    {
+      "id": "fact-428",
+      "source_id": "placements",
+      "title": "Non-technical placement preparation",
+      "summary": "University describes training for non-technical schools in aptitude, communication and professional skills.",
+      "keywords": "Non-technical placement preparation training communication business aptitude",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "opportunity",
+        "kind": "training",
+        "tags": [
+          "communication",
+          "business",
+          "aptitude"
+        ],
+        "start": null,
+        "end": null,
+        "application_deadline": null,
+        "state": "window_unknown"
+      }
+    },
+    {
+      "id": "fact-429",
+      "source_id": "hostelrules",
+      "title": "Hostel room changes",
+      "summary": "Published rules require prior permission from the Director Hostels or Chief Warden to change rooms.",
+      "keywords": "hostel room change permission",
+      "status": "conditional",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {}
+    },
+    {
+      "id": "fact-430",
+      "source_id": "hostelrules",
+      "title": "Hostel allotment period",
+      "summary": "Published rules specify a minimum one academic year (two semesters).",
+      "keywords": "hostel allotment duration",
+      "status": "conditional",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {}
+    },
+    {
+      "id": "fact-431",
+      "source_id": "hostelrules",
+      "title": "Hostel attendance",
+      "summary": "Published rules specify daily 10 PM attendance in rooms; verify current circulars.",
+      "keywords": "hostel attendance timing",
+      "status": "conditional",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {}
+    },
+    {
+      "id": "fact-432",
+      "source_id": "hostelrules",
+      "title": "Hostel gate timings",
+      "summary": "Published rules list 10 PM for boys and 9 PM for girls; confirm applicable current rules.",
+      "keywords": "hostel gate closing time",
+      "status": "conditional",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {}
+    },
+    {
+      "id": "fact-433",
+      "source_id": "hostelrules",
+      "title": "Hostel loss reporting",
+      "summary": "Report lost or stolen belongings to hostel authorities.",
+      "keywords": "lost found belongings hostel",
+      "status": "conditional",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {}
+    },
+    {
+      "id": "fact-434",
+      "source_id": "hostelrules",
+      "title": "Hostel vehicle permission",
+      "summary": "Motor vehicles require specific hostel permission.",
+      "keywords": "hostel parking vehicle permission",
+      "status": "conditional",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {}
     }
   ],
   "curriculum": [
