@@ -5,7 +5,7 @@ import { qampusApiHeaders, qampusApiUrl } from "@/constants/api";
 
 export const C={navy:"#E8C58B",navy2:"#273449",ink:"#F7F4ED",muted:"#B4C0D0",bg:"#101724",white:"#192537",line:"#344358",gold:"#E8C58B",goldLight:"#3D352A",green:"#81D8B0",red:"#F4A6A9"};
 export type IconName=React.ComponentProps<typeof Ionicons>["name"];
-export type Source={id?:string;title?:string;url?:string;status?:string;reviewed_on?:string;page?:number;branch?:string;published?:string;deadline?:string};
+export type Source={id?:string;title?:string;url?:string;status?:string;reviewed_on?:string;page?:number;branch?:string;published?:string;deadline?:string;score?:number};
 export type RecordItem={id:string;title?:string;programme?:string;name?:string;summary?:string;session?:string;status?:string;annual?:number;one_time?:number|null;duration_options?:number[];source?:Source;value?:{category?:string;building?:string|null;address?:string;map_url?:string;office?:string;email?:string|null;phone?:string|null;steps?:string[];included?:string;electricity?:string;kind?:string;tags?:string[]}};
 export async function request<T>(path:string,body?:unknown,signal?:AbortSignal):Promise<T>{
  const controller=new AbortController();const abort=()=>controller.abort();if(signal?.aborted)abort();signal?.addEventListener("abort",abort);const timer=setTimeout(abort,12000);try{const res=await fetch(qampusApiUrl(path),{method:body===undefined?"GET":"POST",headers:qampusApiHeaders,body:body===undefined?undefined:JSON.stringify(body),signal:controller.signal});if(!res.ok)throw new Error("Request failed ("+res.status+").");return await res.json() as T;}finally{clearTimeout(timer);signal?.removeEventListener("abort",abort)}
