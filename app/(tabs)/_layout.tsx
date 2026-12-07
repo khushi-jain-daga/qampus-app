@@ -7,7 +7,7 @@ export default function TabLayout(){const {width}=useWindowDimensions();const wi
 <Tabs.Screen name="academic" options={{href:null}}/>
 <Tabs.Screen name="study" options={{title:"Learn",tabBarIcon:({color})=><Ionicons name="book-outline" color={color} size={23}/>}}/>
 <Tabs.Screen name="ask" options={{href:null}}/>
-<Tabs.Screen name="discover" options={{title:"Discover",tabBarIcon:({color})=><Ionicons name="compass-outline" color={color} size={23}/>}}/>
+<Tabs.Screen name="discover" options={{title:"Discover",tabBarIcon:({color})=><Ionicons name="calendar-outline" color={color} size={23}/>}}/>
 <Tabs.Screen name="growth" options={{title:"Growth",tabBarIcon:({color})=><Ionicons name="trending-up-outline" color={color} size={23}/>}}/>
 
 <Tabs.Screen name="planner" options={{href:null}}/>
