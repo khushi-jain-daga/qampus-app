@@ -27,6 +27,11 @@ except ImportError:
     from document_routes import router as document_router
 app.include_router(document_router)
 try:
+    from .media_routes import router as media_router
+except ImportError:
+    from media_routes import router as media_router
+app.include_router(media_router)
+try:
     from .knowledge_routes import router as knowledge_router
 except ImportError:
     from knowledge_routes import router as knowledge_router
