@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-08",
-  "note": "Names and roles are published listings, not a live personnel register. Academic Council and school pages may differ; confirm current appointments with the university. Missing portraits are intentionally not substituted.",
+  "note": "Names and roles are published listings, not a live personnel register. Academic Council and school pages may differ; confirm current appointments with the university. Missing portraits are intentionally not substituted. For Mathematics and Computer Applications, the more detailed school listing is used in preference to the council list.",
   "people": [
     {
       "id": "ju-0",
@@ -71,8 +71,8 @@
       "name": "Dr. Deepak Dembla",
       "designation": "Dean – School of Computer Applications",
       "category": "Deans",
-      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
-      "image": ""
+      "url": "https://jecrcuniversity.edu.in/program/school-of-computer-applications/",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2023/01/2700.jpg"
     },
     {
       "id": "ju-9",
@@ -180,11 +180,11 @@
     },
     {
       "id": "ju-22",
-      "name": "Dr. Jagdev Singh",
-      "designation": "HoD – Mathematics",
+      "name": "Prof. Seema Tinker",
+      "designation": "Professor & HoD – Mathematics (school listing)",
       "category": "HoDs",
-      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
-      "image": ""
+      "url": "https://jecrcuniversity.edu.in/program/school-of-sciences/",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2023/01/Seema-Tinker-300x300.png"
     },
     {
       "id": "ju-23",
@@ -276,11 +276,11 @@
     },
     {
       "id": "ju-34",
-      "name": "Mr. Shekhar",
-      "designation": "HoD – Computer Applications",
+      "name": "Dr. Shekhar Chander",
+      "designation": "HoD – School of Computer Applications; Head, Innovation Cell – JU Makerspace",
       "category": "HoDs",
-      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
-      "image": ""
+      "url": "https://jecrcuniversity.edu.in/program/school-of-computer-applications/",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2023/01/shekhar.png"
     },
     {
       "id": "ju-35",
