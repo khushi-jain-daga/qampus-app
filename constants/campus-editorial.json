@@ -1,0 +1,158 @@
+[
+  {
+    "id": "campus-film",
+    "title": "A dream in every frame",
+    "category": "Campus tour",
+    "date": "2026 · official campus film",
+    "video": "8AYOHVlOUUM",
+    "image": "",
+    "source": "https://www.youtube.com/watch?v=8AYOHVlOUUM",
+    "summary": "See JECRC from above and discover the campus that connects learning, innovation and student life.",
+    "sections": [
+      {
+        "title": "Discover the campus",
+        "body": "The university’s aerial film offers a visual introduction to its Jaipur campus. Explore the physical spaces in QAMPUS using the original panoramic photographs and aerial navigation."
+      },
+      {
+        "title": "Continue exploring",
+        "body": "Visit the campus directory for academic buildings, the library, cafeterias and shared spaces. The interactive tour lets you explore the university at your own pace."
+      }
+    ],
+    "action": "tour"
+  },
+  {
+    "id": "rhythm26",
+    "title": "Rhythm 2026: Beyond the beats",
+    "category": "Culture",
+    "date": "24 March 2026 · film published",
+    "video": "btSfFJCsrrs",
+    "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/3.png",
+    "source": "https://www.youtube.com/watch?v=btSfFJCsrrs",
+    "summary": "Three days of music, performance and student celebration, captured in the university’s official aftermovie.",
+    "sections": [
+      {
+        "title": "A campus brought together",
+        "body": "The official recap features comedy and storytelling from Zakir Khan, a DJ performance by DJ Palak and a closing rock performance from Farhan Akhtar."
+      },
+      {
+        "title": "What comes next?",
+        "body": "The published academic calendar lists JU Rhythm for 4–6 March 2027. Treat this as a scheduled date, not an announcement of the lineup or registration. Check the JU Calendar for the source."
+      }
+    ],
+    "action": "calendar"
+  },
+  {
+    "id": "orientation26",
+    "title": "The beginning of a university journey",
+    "category": "Student life",
+    "date": "8 August 2026 · film published",
+    "video": "7fPKTv1TSkA",
+    "image": "",
+    "source": "https://www.youtube.com/watch?v=7fPKTv1TSkA",
+    "summary": "The official Orientation 2026 aftermovie captures new students arriving, meeting the university community and beginning their next chapter.",
+    "sections": [
+      {
+        "title": "Welcome to JU",
+        "body": "The university’s published recap describes the inauguration, guest sessions and musical finale. Speakers featured in the video include Saina Nehwal, Vikrant Massey and Group Captain Shubhanshu Shukla."
+      },
+      {
+        "title": "Make your first semester count",
+        "body": "Explore your academic school, find useful campus facilities and choose a learning direction. QAMPUS brings these starting points together without requiring a new student to search multiple portals."
+      }
+    ],
+    "action": "university"
+  },
+  {
+    "id": "orientation-chapter",
+    "title": "Orientation: Chapter One",
+    "category": "Student life",
+    "date": "30 July 2026 · film published",
+    "video": "AVrPOVJkVxs",
+    "image": "",
+    "source": "https://www.youtube.com/watch?v=AVrPOVJkVxs",
+    "summary": "A university-published look at the orientation experience.",
+    "sections": [
+      {
+        "title": "Explore the first chapter",
+        "body": "Watch the original orientation film. New students can use the campus directory and university leadership hub to become familiar with JU."
+      }
+    ],
+    "action": "university"
+  },
+  {
+    "id": "makers",
+    "title": "Inside JU Makerspace",
+    "category": "Innovation",
+    "date": "Campus initiative · archive",
+    "video": "",
+    "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2025/06/IMG_7960-scaled.jpg",
+    "source": "https://jecrcuniversity.edu.in/maker-space/",
+    "summary": "A space for practical engineering, robotics and prototype development.",
+    "sections": [
+      {
+        "title": "Learning by building",
+        "body": "JU Makerspace publishes activities around hands-on engineering and student projects. Students interested in sensors, robotics and embedded systems can explore the available training initiatives."
+      },
+      {
+        "title": "Start your own project",
+        "body": "Use the QAMPUS project studio to find a project brief, learning resources and practical milestones. Contact Makerspace directly to confirm current workshops, access and equipment."
+      }
+    ],
+    "action": "projects"
+  },
+  {
+    "id": "wow",
+    "title": "Wonder of Words",
+    "category": "Culture",
+    "date": "Literary festival · archival photo",
+    "video": "",
+    "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2023/02/wow1.jpg",
+    "source": "https://jecrcuniversity.edu.in/life-at-ju/",
+    "summary": "A university literary initiative bringing together writing, expression and conversation.",
+    "sections": [
+      {
+        "title": "A space for expression",
+        "body": "The Wonder of Words festival is part of JECRC’s campus culture. Explore literary activities and opportunities to develop communication and creative writing."
+      },
+      {
+        "title": "Find your voice",
+        "body": "Students can use the communication and leadership path in the QAMPUS skills library to practice presentations, constructive feedback and technical talks."
+      }
+    ],
+    "action": "skills"
+  },
+  {
+    "id": "freshers",
+    "title": "Freshers’ Evening",
+    "category": "Community",
+    "date": "Campus celebration · archive",
+    "video": "",
+    "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/IMG_0945-scaled.jpg",
+    "source": "https://jecrcuniversity.edu.in/life-at-ju/",
+    "summary": "A student celebration that welcomes new batches into campus life.",
+    "sections": [
+      {
+        "title": "Find your community",
+        "body": "Campus celebrations introduce students to their peers and university culture. Explore the university’s clubs, technical communities and opportunities through QAMPUS."
+      }
+    ],
+    "action": "workshops"
+  },
+  {
+    "id": "homecoming",
+    "title": "JU Homecoming",
+    "category": "Sports",
+    "date": "Sports and community · archive",
+    "video": "",
+    "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/IMG_7750-scaled.jpg",
+    "source": "https://jecrcuniversity.edu.in/life-at-ju/",
+    "summary": "A glimpse of campus sports and student participation.",
+    "sections": [
+      {
+        "title": "Beyond the lecture hall",
+        "body": "Sport and community activities are part of the university experience. Discover public campus initiatives and check official announcements for participation details."
+      }
+    ],
+    "action": "workshops"
+  }
+]
