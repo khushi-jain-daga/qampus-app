@@ -1,0 +1,68 @@
+import assert from "node:assert/strict";
+import {mkdir,readFile} from "node:fs/promises";
+import {chromium} from "playwright";
+
+const base=process.env.QAMPUS_WEB_URL||"http://127.0.0.1:8081";
+const api=process.env.QAMPUS_API_URL||"http://127.0.0.1:8000";
+const output=process.env.QAMPUS_SMOKE_OUTPUT||"/tmp/qampus-smoke";
+await mkdir(output,{recursive:true});
+const credentials=process.env.QAMPUS_DEMO_CREDENTIALS?JSON.parse(await readFile(process.env.QAMPUS_DEMO_CREDENTIALS,"utf8")).fictional_demo_credentials:null;
+assert.equal((await (await fetch(api+"/api/health")).json()).status,"healthy");
+const browser=await chromium.launch({headless:true});
+const problems=[];
+async function visible(page,text){await page.getByText(text,{exact:true}).first().waitFor({state:"visible",timeout:30000})}
+async function tap(page,text){await page.getByText(text,{exact:true}).first().click({timeout:30000})}
+async function role(page,name){await page.goto(base,{waitUntil:"domcontentloaded"});await tap(page,"I am a "+name)}
+async function screenshot(page,name){await page.screenshot({path:output+"/"+name+".png",fullPage:false})}
+async function signIn(page,name,kind){
+ if(!credentials)return;
+ await page.getByPlaceholder("Demo "+kind+" username").fill(name);
+ await page.getByPlaceholder("Generated demo password").fill(credentials[name]);
+ await tap(page,"Sign in");
+ await visible(page,"AUTHENTICATED "+kind.toUpperCase());
+}
+try{
+ for(const viewport of [{width:1366,height:900},{width:390,height:844}]){
+  const name=viewport.width>1000?"desktop":"mobile-web";
+  const context=await browser.newContext({viewport});
+  const page=await context.newPage();
+  page.on("pageerror",e=>problems.push(name+": "+e.message));
+  try{
+   await page.goto(base,{waitUntil:"domcontentloaded"});
+   await visible(page,"I am a Student");await screenshot(page,name+"-welcome");
+   await tap(page,"I am a Student");await visible(page,"Make today count.");
+   await screenshot(page,name+"-student");
+   await tap(page,"Learn & practice");await visible(page,"Learning studio");
+   await tap(page,"My four-year journey");await visible(page,"Choose your direction");await tap(page,"AI & data");
+   await visible(page,"SEMESTER 8");await screenshot(page,name+"-journey");
+   await tap(page,"Start practice");await visible(page,"Coding arena");await screenshot(page,name+"-coding");
+   await tap(page,"Learning studio");
+   await tap(page,"Mentor & linked performance");
+   if(credentials){
+    await signIn(page,"student_demo","student");
+    await tap(page,"Projects");
+    await page.getByPlaceholder("Project title").fill("QAMPUS smoke test "+name);
+    await page.getByPlaceholder("Your contribution, result and what you learned").fill("Built a demo workflow and recorded the reproducible result.");
+    await page.getByPlaceholder("Public HTTPS evidence URL").fill("https://example.org/qampus-"+name);
+    await tap(page,"Submit for mentor review");await visible(page,"AWAITING REVIEW");await screenshot(page,name+"-student-project");
+    await tap(page,"Sign out");
+   }
+   await role(page,"Teacher");await visible(page,"Your teaching essentials");await screenshot(page,name+"-teacher");
+   await tap(page,"Teaching workspace");await visible(page,"Teaching essentials");
+   await tap(page,"Curriculum library");await visible(page,"Course library");await tap(page,"Teaching workspace");await visible(page,"Teaching essentials");
+   await tap(page,"Assigned student progress");
+   if(credentials){
+    await signIn(page,"teacher_demo","teacher");await tap(page,"Projects");
+    await tap(page,"Review this project");
+    await page.getByPlaceholder("Specific feedback (10+ characters)").fill("The demo outcome is clear and reproducible.");
+    await tap(page,"Mark reviewed · award 50 XP");await visible(page,"MENTOR REVIEWED");await screenshot(page,name+"-teacher-review");await tap(page,"Sign out");
+   }
+   await role(page,"Parent");await visible(page,"Your family essentials");await screenshot(page,name+"-parent");
+   await tap(page,"Family workspace");await visible(page,"Plan and support");
+   await tap(page,"Linked child progress");
+   if(credentials){await signIn(page,"parent_demo","parent");await tap(page,"Projects");await visible(page,"MENTOR REVIEWED");assert.equal(await page.getByText("Submit for mentor review",{exact:true}).count(),0);assert.equal(await page.getByText("Review this project",{exact:true}).count(),0);await screenshot(page,name+"-parent-review")}
+   console.log("PASS "+name+" role navigation and "+(credentials?"authenticated project lifecycle":"public learning journey"));
+  }catch(e){await screenshot(page,name+"-failure").catch(()=>{});throw e}finally{await context.close()}
+ }
+ assert.deepEqual(problems,[],"Browser runtime errors");
+}finally{await browser.close()}
