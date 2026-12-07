@@ -16,3 +16,6 @@ Start the backend with `python -m uvicorn backend.main:app --reload` after insta
 
 ## Tests
 Run `python -m unittest backend.test_academic_decision backend.test_api -v`. Run frontend type checking with `npx tsc --noEmit`. Live Gemini generation, physical occupancy, real notice ingestion, authentication and production deployment are not established by this change. Existing campus chat remains a prototype with unverified reference information.
+
+## Phase 2 — document intelligence (2.1)
+Open /document-workspace on the running FastAPI backend, or use the new home card. The web workspace supports role-specific notice candidate extraction and DOCX compliance checks using requirements from the supplied JECRC sample. It flags page size, margins and detectable abstract length; standalone heading detection is not proof of content quality. Unimplemented style/diagram/originality checks are explicitly marked for review. No upload storage or external LLM call is implemented. Do not send confidential documents to a public test instance. Role choices are presentation only, not authentication. This is independent of ERP. Test: python -m unittest backend.test_document_intelligence -v. Full API and mobile testing remain necessary.

@@ -56,7 +56,7 @@ export default function AdvancedDashboard() {
   let direction = 1;
 
   // --- PERSONA SELECTION STATES ---
-  const [userPersona, setUserPersona] = useState<"NONE" | "PARENT" | "STUDENT">(
+  const [userPersona, setUserPersona] = useState<"NONE" | "PARENT" | "STUDENT" | "FACULTY">(
     "NONE",
   );
   const [personaModalVisible, setPersonaModalVisible] = useState(true);
@@ -183,6 +183,12 @@ export default function AdvancedDashboard() {
             </Text>
           </LinearGradient>
         </View>
+
+        <TouchableOpacity style={{margin:16,padding:18,borderRadius:16,backgroundColor:"#192437",borderColor:"#D4AF37",borderWidth:1}} onPress={()=>Linking.openURL(qampusApiUrl("/document-workspace")).catch(()=>Alert.alert("Connection error","Start the QAMPUS 2.1 backend and try again."))}>
+          <Text style={{color:"#D4AF37",fontSize:18,fontWeight:"bold"}}>Document Intelligence</Text>
+          <Text style={{color:"#ddd",marginTop:6}}>Notice-to-action checklists and JECRC report checking for students, parents and faculty.</Text>
+          <Text style={{color:"#D4AF37",marginTop:10}}>Open workspace →</Text>
+        </TouchableOpacity>
 
         {/* NOTIFICATION BULLETIN CARD - LINKED TO UNIVERSITY PORTAL */}
         <View style={styles.newsSection}>
@@ -378,6 +384,12 @@ export default function AdvancedDashboard() {
                   </Text>
                 </View>
                 <Ionicons name="chevron-forward" size={18} color="#EAA" />
+              </LinearGradient>
+            </TouchableOpacity>
+            <TouchableOpacity style={styles.personaSelectBtn} onPress={()=>{setUserPersona("FACULTY");setPersonaModalVisible(false)}}>
+              <LinearGradient colors={["#193956","#142438"]} style={styles.personaGradientWrapper}>
+                <Ionicons name="book-outline" size={24} color="#FFF" style={{marginRight:15}}/>
+                <View style={{flex:1}}><Text style={[styles.btnMainText,{color:"#FFF"}]}>I am a Faculty Member</Text><Text style={[styles.btnSubText,{color:"#DDD"}]}>Document checking and academic guidance</Text></View>
               </LinearGradient>
             </TouchableOpacity>
           </View>
