@@ -17,3 +17,10 @@ import {journeyTracks,journeySteps} from "../components/growth-engine.ts";
 const growthCatalog=JSON.parse(readFileSync(new URL("../constants/growth-catalog.json",import.meta.url),"utf8"));
 test("all five journey tracks cover eight semesters and link to existing skills",()=>{assert.equal(journeyTracks.length,5);for(const track of journeyTracks){const rows=journeySteps(track);assert.deepEqual(rows.map(x=>x.semester),[1,2,3,4,5,6,7,8]);assert.ok(rows.every(x=>growthCatalog.skills.some(s=>s.id===x.skill)&&x.goal.length>0))}});
 test("unknown journey tracks have a safe software fallback",()=>assert.deepEqual(journeySteps("unknown"),journeySteps("Software")));
+
+import {demoAnswer,freshVivaDemo} from "../components/growth-engine.ts";
+test("viva demo reflects practice attempts and rewards unique correct answers only",()=>{const a=demoAnswer(freshVivaDemo,"q1",false);const b=demoAnswer(a,"q1",true);const c=demoAnswer(b,"q1",true);assert.equal(c.attempts,3);assert.deepEqual(c.solved,["q1"]);assert.equal(freshVivaDemo.attempts,0)});
+const people=JSON.parse(readFileSync(new URL("../constants/university-people.json",import.meta.url),"utf8")).people;
+test("university directory source and portrait integrity",()=>{assert.ok(people.length>=40);assert.equal(new Set(people.map(x=>x.id)).size,people.length);for(const p of people){assert.ok(p.name&&p.designation&&p.category);assert.equal(new URL(p.url).hostname,"jecrcuniversity.edu.in");if(p.image)assert.equal(new URL(p.image).hostname,"jecrcuniversity.edu.in")}});
+const certs=JSON.parse(readFileSync(new URL("../constants/certification-courses.json",import.meta.url),"utf8"));
+test("certificate plans include provider requirements and unique IDs",()=>{assert.equal(new Set(certs.map(c=>c.id)).size,certs.length);assert.ok(certs.length>=9);for(const c of certs){assert.equal(new URL(c.url).protocol,"https:");assert.equal(new URL(c.source).protocol,"https:");assert.ok(c.credential)}});
