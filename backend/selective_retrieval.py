@@ -5,8 +5,7 @@ import re
 import math
 from collections import Counter
 from datetime import date
-from zoneinfo import ZoneInfo
-from datetime import datetime
+from datetime import datetime,timezone,timedelta
 try:
     from .jecrc_knowledge import DATA, with_source, curriculum
     from .campus_life import route
@@ -43,7 +42,7 @@ WI,WV=index(ROWS,words)
 CI,CV=index(ROWS,chars)
 
 def answer(query,session=None,programme=None,cohort=None,semester=None,as_of=None):
-    now=as_of or datetime.now(ZoneInfo("Asia/Kolkata")).date()
+    now=as_of or datetime.now(timezone(timedelta(hours=5,minutes=30))).date()
     q=set(words(query))
     def result(action,text,sources=()):
         return {"action":action,"text":text,"sources":list(sources),"provider":"selective-evidence","verified":False,"as_of":now.isoformat()}

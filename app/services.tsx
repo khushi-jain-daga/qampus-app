@@ -1,9 +1,10 @@
 import React,{useEffect,useState} from "react";
-import {View,Text,TextInput,ScrollView,Linking,Alert} from "react-native";
+import {Image,View,Text,TextInput,ScrollView,Linking,Alert} from "react-native";
 import {SafeAreaView} from "react-native-safe-area-context";
 import {useLocalSearchParams,useRouter} from "expo-router";
 import {C,s,Card,PageTitle,Muted,H2,Label,Button,Chip,Status,SourceLink,request,openExternal,money,type RecordItem} from "@/components/qampus-ui";
 import {qampusApiUrl} from "@/constants/api";
+function hostelPhoto(title:string){const t=title.toLowerCase();if(t.includes("green meadows"))return require("@/assets/images/unique-green-meadows.jpeg");if(t.includes("seasons park"))return require("@/assets/images/seasons-park.jpeg");if(t.includes("dreamers nest"))return require("@/assets/images/dreamers-nest.jpeg");if(t.includes("shree ram"))return require("@/assets/images/shree-ram-hostel.jpg");return null}
 type Housing={record:RecordItem;estimated_total:number;monthly_equivalent:number;gender_confirm:boolean;availability:string};
 type Opportunity={record:RecordItem;availability:string;matched_interests:string[]};
 type Profile={id:string;title:string;skills:{name:string;weight:number;task:string}[]};
@@ -35,7 +36,7 @@ export default function Services(){
  {mode==="rooms"&&<Card><H2>Static timetable lookup</H2><Muted>Not a sensor or live physical occupancy system.</Muted><TextInput style={s.input} value={room} onChangeText={setRoom} placeholder="Room identifier"/><Button title="Check timetable" onPress={load} disabled={loading}/>{roomResult&&<><H2>{roomResult.room_id}: {roomResult.current_status}</H2>{roomResult.subject&&<Muted>{roomResult.subject}</Muted>}<Muted>Physical occupancy unknown.</Muted></>}</Card>}
  <Status loading={loading} error={error} onRetry={load}/>{!loading&&!!message&&<Muted>{message}</Muted>}
  {!loading&&(mode==="knowledge"||mode==="assist")&&rows.map(listRecord)}
- {!loading&&mode==="housing"&&housing.map(x=><Card key={x.record.id}><H2>{x.record.title}</H2><Text style={{color:C.navy,fontSize:23,fontWeight:"800"}}>{money(x.estimated_total)}</Text><Muted>{money(x.monthly_equivalent)} per ten-month equivalent · availability unknown{x.gender_confirm?" · confirm allotment category":""}</Muted><Muted>{x.record.value?.included} Electricity: {x.record.value?.electricity||"not specified"}.</Muted><SourceLink source={x.record.source}/></Card>)}
+ {!loading&&mode==="housing"&&housing.map(x=><Card key={x.record.id}>{hostelPhoto(x.record.title||"")&&<Image source={hostelPhoto(x.record.title||"")} resizeMode="cover" style={{width:"100%",height:210,borderRadius:13}}/>}<H2>{x.record.title}</H2><Text style={{color:C.navy,fontSize:23,fontWeight:"800"}}>{money(x.estimated_total)}</Text><Muted>{money(x.monthly_equivalent)} per ten-month equivalent · availability unknown{x.gender_confirm?" · confirm allotment category":""}</Muted><Muted>{x.record.value?.included} Electricity: {x.record.value?.electricity||"not specified"}.</Muted><SourceLink source={x.record.source}/></Card>)}
  {!loading&&mode==="career"&&opps.map(x=><Card key={x.record.id}><Label>{x.availability.toUpperCase()}</Label><H2>{x.record.title}</H2><Text style={s.body}>{x.record.summary}</Text><Muted>{x.matched_interests.join(", ")||"General discovery"} · confirm current availability</Muted><SourceLink source={x.record.source}/></Card>)}
  <Muted>Independent QAMPUS prototype. Source snapshots may change.</Muted><Button title="Official university website" secondary onPress={()=>openExternal("https://jecrcuniversity.edu.in/")}/></ScrollView></SafeAreaView>
 }

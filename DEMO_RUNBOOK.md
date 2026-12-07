@@ -92,3 +92,6 @@ python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --no-proxy-heade
 ```
 
 The seed prints four randomly generated demo passwords once; keep them local. Start Expo web with the API URL http://127.0.0.1:8000 and port 8081. Home → Learn & Quest. Sign in as student_demo and solve original MCQs; sign out and sign in as parent_demo or teacher_demo to view only the linked student. Teacher can add one of the review options; student can revoke either link in Sharing. student_other is deliberately unlinked. To restore a fictional link after review: python -m backend.learning_store link parent_demo student_demo. No real student data, no tunnel or LAN backend access for this feature. Disable the feature after demo. The local account module is NOT production SSO and requires security review before any real-world rollout.
+
+## Dashboard connection troubleshooting
+Open http://127.0.0.1:8000/api/knowledge/inventory directly in your browser. A JSON response containing counts confirms backend endpoint availability. If unavailable, check the backend terminal for startup exceptions. Restart Expo with `$env:EXPO_PUBLIC_QAMPUS_API_URL="http://127.0.0.1:8000"` and `npx expo start --web --port 8081 --clear`. Desktop navigation uses a left rail; phone uses bottom tabs. Preserve local app.json changes. Use only fictional protected learning accounts.

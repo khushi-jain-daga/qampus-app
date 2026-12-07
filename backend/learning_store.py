@@ -20,7 +20,7 @@ class LearningError(ValueError):pass
 
 def hash_password(password,salt):return hashlib.pbkdf2_hmac("sha256",password.encode(),bytes.fromhex(salt),600000).hex()
 def hash_token(token):return hashlib.sha256(token.encode()).hexdigest()
-def today():return datetime.now(ZoneInfo("Asia/Kolkata")).date().isoformat()
+def today():return datetime.now(timezone(timedelta(hours=5,minutes=30))).date().isoformat()
 class LearningStore:
     def __init__(self,path):
         self.path=Path(path);self.path.parent.mkdir(parents=True,exist_ok=True)
