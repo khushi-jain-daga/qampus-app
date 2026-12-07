@@ -3,6 +3,7 @@ import { View, Text, StyleSheet, TouchableOpacity, ScrollView, ImageBackground, 
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useLocalSearchParams, useRouter } from 'expo-router';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 
 
@@ -52,7 +53,9 @@ const MAP_PINS = [
       { id: 'vib_out', name: 'VIB Outside', img: require('@/assets/images/panoramas/vib_out.jpg') },
       { id: 'vib_out2', name: 'VIB View 2', img: require('@/assets/images/panoramas/vib_out2.jpg') },
       { id: 'cls_m', name: 'Classroom Main', img: require('@/assets/images/panoramas/classroom_main.jpg') },
-      { id: 'cls_c', name: 'Classroom Centre', img: require('@/assets/images/panoramas/classroom_centre.jpg') }
+      { id: 'cls_c', name: 'Classroom Centre', img: require('@/assets/images/panoramas/classroom_centre.jpg') },
+      { id: 'cls_m2', name: 'Classroom Main – View 2', img: require('@/assets/images/panoramas/classroom_main2.jpg') },
+      { id: 'cls_c2', name: 'Classroom Centre – View 2', img: require('@/assets/images/panoramas/classroom_centre2.jpg') }
     ]
   },
   {
@@ -69,9 +72,11 @@ const MAP_PINS = [
   }
 ];
 
+const ADDITIONAL_SCENES={id:"extra",name:"Additional campus photographs",subLocations:[{id:"backside",name:"Campus backside (location not surveyed)",img:require("@/assets/images/panoramas/backside.jpg")}]};
 export default function ExploreScreen() {
   const router=useRouter();
   const {width,height}=useWindowDimensions();
+  const insets=useSafeAreaInsets();
   const params=useLocalSearchParams<{scene?:string}>();
   const [viewMode, setViewMode] = useState<'MAP' | '360'>('MAP');
   const [activeSubLoc, setActiveSubLoc] = useState<any>(null);
@@ -153,9 +158,9 @@ export default function ExploreScreen() {
           </ScrollView>
 
           {/* Persistent Top Title HUD */}
-          <LinearGradient pointerEvents="box-none" colors={['rgba(0,0,0,0.9)', 'transparent']} style={styles.topGradient}>
+          <LinearGradient pointerEvents="box-none" colors={['rgba(0,0,0,0.9)', 'transparent']} style={[styles.topGradient,{paddingTop:Math.max(20,insets.top+6)}]}>
             <Text style={styles.headerTitle}>JECRC Campus Hub</Text>
-            <Text style={styles.headerSubtitle}>Drag the aerial map or choose a location</Text><View style={{flexDirection:"row",gap:8,marginTop:10,flexWrap:"wrap"}}><TouchableOpacity style={styles.backButton} onPress={()=>setSelectedGroup(MAP_PINS[0])}><Text style={styles.backText}>Main gate</Text></TouchableOpacity><TouchableOpacity style={styles.backButton} onPress={()=>router.push("/campus-directory")}><Text style={styles.backText}>Directory</Text></TouchableOpacity><TouchableOpacity style={styles.backButton} onPress={()=>router.push("/missions")}><Text style={styles.backText}>Missions</Text></TouchableOpacity></View><ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{gap:7,paddingTop:9}}>{MAP_PINS.map(p=><TouchableOpacity key={p.id} onPress={()=>setSelectedGroup(p)} style={{padding:9,borderRadius:10,backgroundColor:"#181818",borderWidth:1,borderColor:"#52452A"}}><Text style={{color:"#FFF",fontSize:12}}>{p.name}</Text></TouchableOpacity>)}</ScrollView><Text style={{color:"#DDD",fontSize:10,marginTop:6}}>Illustrative image pins · not surveyed directions</Text>
+            <Text style={styles.headerSubtitle}>Drag the aerial map or choose a location</Text><View style={{flexDirection:"row",gap:8,marginTop:10,flexWrap:"wrap"}}><TouchableOpacity style={styles.backButton} onPress={()=>setSelectedGroup(MAP_PINS[0])}><Text style={styles.backText}>Main gate</Text></TouchableOpacity><TouchableOpacity style={styles.backButton} onPress={()=>router.push("/campus-directory")}><Text style={styles.backText}>Directory</Text></TouchableOpacity><TouchableOpacity style={styles.backButton} onPress={()=>router.push("/missions")}><Text style={styles.backText}>Missions</Text></TouchableOpacity></View><ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{gap:7,paddingTop:9}}>{[...MAP_PINS,ADDITIONAL_SCENES].map(p=><TouchableOpacity key={p.id} onPress={()=>setSelectedGroup(p)} style={{padding:9,borderRadius:10,backgroundColor:"#181818",borderWidth:1,borderColor:"#52452A"}}><Text style={{color:"#FFF",fontSize:12}}>{p.name}</Text></TouchableOpacity>)}</ScrollView><Text style={{color:"#DDD",fontSize:10,marginTop:6}}>Illustrative image pins · not surveyed directions</Text>
           </LinearGradient>
         </View>
       )}
@@ -184,7 +189,7 @@ export default function ExploreScreen() {
                   onPress={() => open360View(sub)}
                 >
                   <View style={styles.modalItemLeft}>
-                    <Ionicons name="scan-outline" size={20} color="#D4AF37" />
+                    <Image source={sub.img} style={{width:60,height:44,borderRadius:8}} resizeMode="cover"/>
                     <Text style={styles.modalItemText}>{sub.name}</Text>
                   </View>
                   <Ionicons name="chevron-forward" size={18} color="#444" />
@@ -247,11 +252,11 @@ const styles = StyleSheet.create({
   modalContent: { backgroundColor: '#0F0F0F', borderTopLeftRadius: 25, borderTopRightRadius: 25, padding: 24, maxHeight: '55%', borderWidth: 1, borderColor: '#222' },
   modalHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 22 },
   modalTitle: { color: '#FFF', fontSize: 22, fontWeight: '900', letterSpacing: 0.3 },
-  modalSubtitle: { color: '#666', fontSize: 13, fontWeight: '600', marginTop: 2 },
+  modalSubtitle: { color: '#AAA', fontSize: 13, fontWeight: '600', marginTop: 2 },
   modalList: { marginBottom: 15 },
   modalItem: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', backgroundColor: '#161616', padding: 18, borderRadius: 16, marginBottom: 10, borderWidth: 1, borderColor: '#262626' },
-  modalItemLeft: { flexDirection: 'row', alignItems: 'center' },
-  modalItemText: { color: '#EEE', fontSize: 15, fontWeight: '700', marginLeft: 14 },
+  modalItemLeft: { flex:1,minWidth:0,flexDirection: 'row', alignItems: 'center' },
+  modalItemText: { flex:1,color: '#EEE', fontSize: 15, fontWeight: '700', marginLeft: 14 },
 
   // --- PANORAMIC 360 IMMERSIVE HUD ---
   panoramaImage: { justifyContent: 'center', alignItems: 'center' },
