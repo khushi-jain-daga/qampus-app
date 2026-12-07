@@ -1,0 +1,620 @@
+{
+  "skills": [
+    {
+      "id": "python",
+      "title": "Python & programming",
+      "icon": "code-slash-outline",
+      "color": "#34436A",
+      "tags": [
+        "coding"
+      ],
+      "provider": "CS50 Python",
+      "url": "https://cs50.harvard.edu/python/",
+      "steps": [
+        "Variables and control flow",
+        "Functions and collections",
+        "Files, errors and testing",
+        "Build a small command-line tool"
+      ]
+    },
+    {
+      "id": "web",
+      "title": "Web development",
+      "icon": "globe-outline",
+      "color": "#2D5149",
+      "tags": [
+        "coding",
+        "design"
+      ],
+      "provider": "CS50 Web",
+      "url": "https://cs50.harvard.edu/web/",
+      "steps": [
+        "HTML and CSS",
+        "JavaScript and APIs",
+        "Database-backed application",
+        "Test and publish a portfolio"
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI & machine learning",
+      "icon": "sparkles-outline",
+      "color": "#58405E",
+      "tags": [
+        "coding",
+        "research"
+      ],
+      "provider": "CS50 AI",
+      "url": "https://cs50.harvard.edu/ai/",
+      "steps": [
+        "Python foundations",
+        "Data preparation",
+        "Train and evaluate a model",
+        "Document limitations"
+      ]
+    },
+    {
+      "id": "iot",
+      "title": "Robotics & IoT",
+      "icon": "hardware-chip-outline",
+      "color": "#5D482E",
+      "tags": [
+        "robotics",
+        "engineering"
+      ],
+      "provider": "Arduino learning guides",
+      "url": "https://docs.arduino.cc/learn/",
+      "steps": [
+        "Sensors and digital signals",
+        "Read sensor measurements",
+        "Build a prototype",
+        "Test and document results"
+      ]
+    },
+    {
+      "id": "design",
+      "title": "Design & creativity",
+      "icon": "color-palette-outline",
+      "color": "#583D52",
+      "tags": [
+        "design",
+        "culture"
+      ],
+      "provider": "freeCodeCamp responsive design",
+      "url": "https://www.freecodecamp.org/news/responsive-web-design-certification-redesigned/",
+      "steps": [
+        "Sketch user needs",
+        "Create a wireframe",
+        "Build a responsive interface",
+        "Run a usability review"
+      ]
+    },
+    {
+      "id": "git",
+      "title": "Git & professional portfolio",
+      "icon": "git-branch-outline",
+      "color": "#384A63",
+      "tags": [
+        "coding",
+        "networking"
+      ],
+      "provider": "GitHub Skills",
+      "url": "https://skills.github.com/",
+      "steps": [
+        "Create a repository",
+        "Use branches and commits",
+        "Write a useful README",
+        "Showcase a completed project"
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Research & technical writing",
+      "icon": "flask-outline",
+      "color": "#4A4269",
+      "tags": [
+        "research",
+        "writing"
+      ],
+      "provider": "NPTEL introduction to research",
+      "url": "https://nptel.ac.in/courses/121106007",
+      "steps": [
+        "Formulate a research question",
+        "Review sources",
+        "Design a reproducible experiment",
+        "Write a limitations section"
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Entrepreneurship",
+      "icon": "rocket-outline",
+      "color": "#5F4830",
+      "tags": [
+        "startup",
+        "business"
+      ],
+      "provider": "JECRC Incubation Centre",
+      "url": "https://jecrcincubation.com/",
+      "steps": [
+        "Interview potential users",
+        "Define a problem and solution",
+        "Build a small prototype",
+        "Prepare a pitch"
+      ]
+    },
+    {
+      "id": "communication",
+      "title": "Communication & leadership",
+      "icon": "mic-outline",
+      "color": "#2D5149",
+      "tags": [
+        "communication",
+        "writing",
+        "networking"
+      ],
+      "provider": "JECRC clubs and communities",
+      "url": "https://jecrcuniversity.edu.in/clubs-communities/",
+      "steps": [
+        "Introduce yourself clearly",
+        "Prepare a short technical talk",
+        "Practice constructive feedback",
+        "Deliver a presentation"
+      ]
+    },
+    {
+      "id": "security",
+      "title": "Cybersecurity fundamentals",
+      "icon": "shield-checkmark-outline",
+      "color": "#34436A",
+      "tags": [
+        "coding",
+        "engineering"
+      ],
+      "provider": "CS50 introductory computer science",
+      "url": "https://cs50.harvard.edu/x/",
+      "steps": [
+        "Understand networks and permissions",
+        "Learn password and data protection",
+        "Review a sample app for risks",
+        "Document safe coding practices"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "portfolio",
+      "title": "Personal portfolio",
+      "level": "Beginner",
+      "skillIds": [
+        "web",
+        "git",
+        "design"
+      ],
+      "steps": [
+        "Sketch the layout",
+        "Implement responsive pages",
+        "Add project evidence",
+        "Test and document"
+      ]
+    },
+    {
+      "id": "sensor",
+      "title": "Smart irrigation prototype",
+      "level": "Intermediate",
+      "skillIds": [
+        "iot",
+        "python"
+      ],
+      "steps": [
+        "Define requirements",
+        "Read a moisture sensor safely",
+        "Test control logic in a small prototype",
+        "Record results and limitations"
+      ]
+    },
+    {
+      "id": "ml",
+      "title": "Plant disease classifier",
+      "level": "Advanced",
+      "skillIds": [
+        "python",
+        "ai",
+        "research"
+      ],
+      "steps": [
+        "Find a permitted dataset",
+        "Split training and test sets",
+        "Train and evaluate a baseline",
+        "Document errors and limitations"
+      ]
+    },
+    {
+      "id": "campus",
+      "title": "Campus opportunity finder",
+      "level": "Intermediate",
+      "skillIds": [
+        "web",
+        "git",
+        "research"
+      ],
+      "steps": [
+        "Design searchable data schema",
+        "Add source-linked entries",
+        "Build filter and save features",
+        "Test stale-date handling"
+      ]
+    },
+    {
+      "id": "startup",
+      "title": "Student startup validation",
+      "level": "Beginner",
+      "skillIds": [
+        "business",
+        "communication",
+        "design"
+      ],
+      "steps": [
+        "Interview willing users",
+        "Describe target problem",
+        "Prototype a solution",
+        "Present findings"
+      ]
+    },
+    {
+      "id": "audit",
+      "title": "Secure student app review",
+      "level": "Intermediate",
+      "skillIds": [
+        "security",
+        "web",
+        "git"
+      ],
+      "steps": [
+        "Map data flows",
+        "Review access rules in a local demo",
+        "Write tests for denied access",
+        "Document fixes"
+      ]
+    }
+  ],
+  "professional": [
+    {
+      "id": "profile",
+      "title": "Create a professional LinkedIn profile",
+      "xp": 30
+    },
+    {
+      "id": "headline",
+      "title": "Write an honest headline and About section",
+      "xp": 30
+    },
+    {
+      "id": "project",
+      "title": "Add a completed project with evidence",
+      "xp": 50
+    },
+    {
+      "id": "reflection",
+      "title": "Share a genuine technical learning reflection",
+      "xp": 40
+    },
+    {
+      "id": "readme",
+      "title": "Document a project on GitHub",
+      "xp": 40
+    },
+    {
+      "id": "article",
+      "title": "Write a useful technical article",
+      "xp": 80
+    },
+    {
+      "id": "internship",
+      "title": "Document an internship or volunteering experience",
+      "xp": 50
+    }
+  ],
+  "events": [
+    {
+      "id": "fact-413",
+      "title": "Rhythm festival",
+      "summary": "Technology, arts, sports and cultural competitions.",
+      "kind": "event",
+      "tags": [
+        "coding",
+        "sports",
+        "music",
+        "design"
+      ],
+      "state": "recurring_unconfirmed",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcuniversity.edu.in/life-at-ju/"
+    },
+    {
+      "id": "fact-414",
+      "title": "Innov8 technology festival",
+      "summary": "Software, hardware and gaming competitions.",
+      "kind": "event",
+      "tags": [
+        "coding",
+        "robotics",
+        "gaming"
+      ],
+      "state": "recurring_unconfirmed",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcuniversity.edu.in/life-at-ju/"
+    },
+    {
+      "id": "fact-415",
+      "title": "Wonder of Words 2026",
+      "summary": "Literary festival held 12–14 February 2026.",
+      "kind": "event",
+      "tags": [
+        "writing",
+        "communication"
+      ],
+      "state": "historical",
+      "start": "2026-02-12",
+      "end": "2026-02-14",
+      "url": "https://jecrcuniversity.edu.in/life-at-ju/"
+    },
+    {
+      "id": "fact-416",
+      "title": "Dandiya Raas",
+      "summary": "Campus Navratri cultural celebration.",
+      "kind": "event",
+      "tags": [
+        "dance",
+        "music"
+      ],
+      "state": "recurring_unconfirmed",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcuniversity.edu.in/life-at-ju/"
+    },
+    {
+      "id": "fact-417",
+      "title": "Freshers’ Evening",
+      "summary": "Welcome programme for new students.",
+      "kind": "event",
+      "tags": [
+        "networking",
+        "music",
+        "dance"
+      ],
+      "state": "recurring_unconfirmed",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcuniversity.edu.in/life-at-ju/"
+    },
+    {
+      "id": "fact-418",
+      "title": "JU Homecoming",
+      "summary": "Sports-oriented welcome and competition programme.",
+      "kind": "event",
+      "tags": [
+        "sports",
+        "networking"
+      ],
+      "state": "recurring_unconfirmed",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcuniversity.edu.in/life-at-ju/"
+    },
+    {
+      "id": "fact-419",
+      "title": "Kite Festival and Lohri",
+      "summary": "Cultural celebration listed on the campus life page.",
+      "kind": "event",
+      "tags": [
+        "culture",
+        "networking"
+      ],
+      "state": "recurring_unconfirmed",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcuniversity.edu.in/life-at-ju/"
+    },
+    {
+      "id": "fact-420",
+      "title": "IAESTE international technical exchange",
+      "summary": "Paid course-related international internships; current offers must be checked.",
+      "kind": "internship",
+      "tags": [
+        "coding",
+        "engineering",
+        "science",
+        "design",
+        "business",
+        "journalism"
+      ],
+      "state": "window_unknown",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcuniversity.edu.in/global-outreach-cell-iaeste-lc-jecrc/"
+    },
+    {
+      "id": "fact-421",
+      "title": "Semester exchange",
+      "summary": "International semester mobility pathway, subject to current eligibility.",
+      "kind": "exchange",
+      "tags": [
+        "study abroad",
+        "research",
+        "language"
+      ],
+      "state": "window_unknown",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcuniversity.edu.in/office-of-international-affairs/"
+    },
+    {
+      "id": "fact-422",
+      "title": "2+2 international pathway",
+      "summary": "Office describes articulation pathways; confirm partner programme and eligibility.",
+      "kind": "exchange",
+      "tags": [
+        "study abroad",
+        "engineering",
+        "business"
+      ],
+      "state": "window_unknown",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcuniversity.edu.in/office-of-international-affairs/"
+    },
+    {
+      "id": "fact-423",
+      "title": "International summer and winter schools",
+      "summary": "Short-term international study programmes.",
+      "kind": "exchange",
+      "tags": [
+        "study abroad",
+        "language",
+        "research"
+      ],
+      "state": "window_unknown",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcuniversity.edu.in/office-of-international-affairs/"
+    },
+    {
+      "id": "fact-424",
+      "title": "International university fair",
+      "summary": "University fair provides admissions and scholarship guidance.",
+      "kind": "event",
+      "tags": [
+        "study abroad",
+        "networking"
+      ],
+      "state": "recurring_unconfirmed",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcuniversity.edu.in/office-of-international-affairs/"
+    },
+    {
+      "id": "fact-425",
+      "title": "International test preparation",
+      "summary": "Guidance for IELTS, TOEFL, GRE and GMAT; confirm access and fees.",
+      "kind": "training",
+      "tags": [
+        "study abroad",
+        "language",
+        "communication"
+      ],
+      "state": "window_unknown",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcuniversity.edu.in/office-of-international-affairs/"
+    },
+    {
+      "id": "fact-426",
+      "title": "Startup incubation support",
+      "summary": "Startup mentoring and funding pathways; current application window unverified.",
+      "kind": "startup",
+      "tags": [
+        "startup",
+        "business",
+        "coding",
+        "robotics"
+      ],
+      "state": "window_unknown",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcincubation.com/"
+    },
+    {
+      "id": "fact-427",
+      "title": "Final-year internship pathway",
+      "summary": "University describes six-month internships across disciplines; cohort rules require confirmation.",
+      "kind": "internship",
+      "tags": [
+        "engineering",
+        "business",
+        "design",
+        "science",
+        "journalism",
+        "coding"
+      ],
+      "state": "window_unknown",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcuniversity.edu.in/placements/"
+    },
+    {
+      "id": "fact-428",
+      "title": "Non-technical placement preparation",
+      "summary": "University describes training for non-technical schools in aptitude, communication and professional skills.",
+      "kind": "training",
+      "tags": [
+        "communication",
+        "business",
+        "aptitude"
+      ],
+      "state": "window_unknown",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcuniversity.edu.in/placements/"
+    },
+    {
+      "id": "makerspace",
+      "title": "JU Makerspace workshops",
+      "summary": "Robotics, hardware and prototyping activities. Confirm the next workshop with the organizers.",
+      "kind": "community",
+      "tags": [
+        "robotics",
+        "engineering",
+        "coding"
+      ],
+      "state": "window_unknown",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcuniversity.edu.in/maker-space/"
+    },
+    {
+      "id": "cosec",
+      "title": "COSEC technical community",
+      "summary": "Peer learning and hands-on workshops. Confirm membership and event dates.",
+      "kind": "community",
+      "tags": [
+        "coding",
+        "security"
+      ],
+      "state": "window_unknown",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcuniversity.edu.in/clubs-communities/"
+    },
+    {
+      "id": "maverick",
+      "title": "Maverick photography community",
+      "summary": "Photography, creative learning and workshops. Confirm current activity.",
+      "kind": "community",
+      "tags": [
+        "design",
+        "culture"
+      ],
+      "state": "window_unknown",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcuniversity.edu.in/clubs-communities/"
+    },
+    {
+      "id": "literature",
+      "title": "Literature and speaking activities",
+      "summary": "Explore public speaking, writing and student-led activities.",
+      "kind": "community",
+      "tags": [
+        "writing",
+        "communication"
+      ],
+      "state": "window_unknown",
+      "start": null,
+      "end": null,
+      "url": "https://jecrcuniversity.edu.in/clubs-communities/"
+    }
+  ]
+}
