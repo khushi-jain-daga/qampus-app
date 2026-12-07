@@ -30,19 +30,21 @@ try{
   try{
    await page.goto(base,{waitUntil:"domcontentloaded"});
    await visible(page,"I am a Student");await screenshot(page,name+"-welcome");
-   await tap(page,"I am a Student");await visible(page,"Your university, beyond the classroom.");
+   await tap(page,"I am a Student");await visible(page,"Featured experiences");
    await screenshot(page,name+"-student");
-   await tap(page,"JU Calendar");await visible(page,"OFFICIAL CALENDAR · 2026–27");await screenshot(page,name+"-calendar");await tap(page,"Home");
+   await tap(page,"Know your university");await tap(page,"People");await visible(page,"Shri Arpit Agrawal");await screenshot(page,name+"-university");await tap(page,"Home");
+   await tap(page,"My demo profile");await visible(page,"Khushi Jain Daga");await tap(page,"Submit demo project");await visible(page,"Pending mentor review");await tap(page,"Teacher preview");await page.getByPlaceholder("Enter demo feedback").fill("A clear interactive demonstration.");await tap(page,"Mark demo reviewed");await visible(page,"Demo mentor reviewed");await tap(page,"Parent preview");await visible(page,"My child's profile");await visible(page,"Demo feedback: A clear interactive demonstration.");assert.equal(await page.getByText("Submit demo project",{exact:true}).filter({visible:true}).count(),0);await screenshot(page,name+"-demo-parent");await tap(page,"Student preview");await tap(page,"Home");
+   await tap(page,"Academics");await tap(page,"Calendar");await visible(page,"OFFICIAL CALENDAR · 2026–27");await screenshot(page,name+"-calendar");await tap(page,"Home");
    await tap(page,"Monthly skills");await visible(page,"Monthly skills");await screenshot(page,name+"-monthly");await tap(page,"Home");
    await tap(page,"Build projects");await visible(page,"Build from scratch");await tap(page,"Explore build guide");await visible(page,"03 · EXPECTED DELIVERABLE");await screenshot(page,name+"-projects");await tap(page,"Home");
    await tap(page,"Workshops & meetings");await visible(page,"CodeAthon & Quizathon");await screenshot(page,name+"-workshops");await tap(page,"Home");
-   await tap(page,"My planner");await visible(page,"Add a task");await page.getByPlaceholder("Task name").fill("Smoke test campus task");await page.getByPlaceholder("Due date YYYY-MM-DD (optional)").fill("2000-01-01");await tap(page,"Add task");await visible(page,"Smoke test campus task");await tap(page,"Home");await tap(page,"Academics");await visible(page,"My academic agenda");await visible(page,"Smoke test campus task");await tap(page,"Home");
-   await tap(page,"JECRC Connect");await visible(page,"Your campus. Your network.");await page.getByPlaceholder("Search leaders, clubs, startups, alumni...").fill("Dheemant");await visible(page,"Dheemant Agrawal Sir");await screenshot(page,name+"-connect");await tap(page,"Home");
-   await tap(page,"Learn & practice");await visible(page,"Learning studio");
+   await tap(page,"My planner");await visible(page,"Add a task");await page.getByPlaceholder("Task name").fill("Smoke test campus task");await page.getByPlaceholder("Due date YYYY-MM-DD (optional)").fill("2000-01-01");await tap(page,"Add task");await visible(page,"Smoke test campus task");await tap(page,"Home");await tap(page,"Academics");await tap(page,"Overview");await visible(page,"My academic agenda");await visible(page,"Smoke test campus task");await tap(page,"Home");
+   await tap(page,"Growth");await tap(page,"Portfolio");await visible(page,"Your campus. Your network.");await page.getByPlaceholder("Search leaders, clubs, startups, alumni...").fill("Dheemant");await visible(page,"Dheemant Agrawal Sir");await screenshot(page,name+"-connect");await tap(page,"Home");
+   await tap(page,"Learn");await visible(page,"Learning studio");await tap(page,"Certificates");await visible(page,"Build a recognized learning portfolio");await screenshot(page,name+"-certificates");await tap(page,"Overview");
    await tap(page,"My four-year journey");await visible(page,"Choose your direction");await tap(page,"AI & data");
    await visible(page,"SEMESTER 8");await screenshot(page,name+"-journey");
-   await tap(page,"Start practice");await visible(page,"Coding arena");await screenshot(page,name+"-coding");
-   await tap(page,"Learning studio");
+   await tap(page,"Overview");await tap(page,"Start practice");await visible(page,"Coding arena");await screenshot(page,name+"-coding");
+   await tap(page,"Learning studio");await tap(page,"Overview");
    await tap(page,"Mentor & linked performance");
    if(credentials){
     await signIn(page,"student_demo","student");
