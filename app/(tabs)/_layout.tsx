@@ -5,7 +5,7 @@ import {useRole} from "@/components/qampus-role";
 export default function TabLayout(){
  const {role}=useRole(),{width}=useWindowDimensions();
  const student=role==="Student",parent=role==="Parent",wide=width>=1060;
- return <Tabs initialRouteName="index" screenOptions={{headerShown:false,tabBarPosition:wide?"left":"bottom",tabBarActiveTintColor:"#E6BF68",tabBarInactiveTintColor:"#A7A8AE",tabBarActiveBackgroundColor:"#29251E",tabBarStyle:wide?{width:194,backgroundColor:"#141517",borderRightColor:"#32353A",paddingTop:20}:{backgroundColor:"#141517",borderTopColor:"#32353A"},tabBarLabelStyle:{fontSize:12,fontWeight:"700"}}}>
+ return <Tabs initialRouteName="index" screenOptions={{headerShown:false,tabBarPosition:wide?"left":"bottom",tabBarActiveTintColor:"#E8C58B",tabBarInactiveTintColor:"#B4C0D0",tabBarActiveBackgroundColor:"#3D352A",tabBarStyle:wide?{width:194,backgroundColor:"#142033",borderRightColor:"#344358",paddingTop:20}:{backgroundColor:"#142033",borderTopColor:"#344358"},tabBarLabelStyle:{fontSize:12,fontWeight:"700"}}}>
  <Tabs.Screen name="index" options={{title:"Home",tabBarIcon:({color})=><Ionicons name="home-outline" color={color} size={23}/>}}/>
  <Tabs.Screen name="academic" options={{title:parent?"Family":student?"Academics":"Teaching",href:undefined,tabBarIcon:({color})=><Ionicons name={parent?"people-outline":"school-outline"} color={color} size={23}/>}}/>
  <Tabs.Screen name="explore" options={{title:"Explore",href:student?null:undefined,tabBarIcon:({color})=><Ionicons name="compass-outline" color={color} size={23}/>}}/>
