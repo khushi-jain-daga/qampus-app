@@ -24,7 +24,7 @@ class QampusApiTests(unittest.TestCase):
         payload = response.json()
         self.assertEqual(payload["status"], "success")
         self.assertTrue(payload["response"]["text"])
-        self.assertEqual(payload["response"]["provider"], "local-knowledge")
+        self.assertEqual(payload["response"]["provider"], "selective-evidence")
 
     def test_free_room_query_reaches_room_intent(self):
         response = self.client.post(

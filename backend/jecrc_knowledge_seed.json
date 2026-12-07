@@ -1,7 +1,7 @@
 {
-  "schema_version": 6,
+  "schema_version": 7,
   "reviewed_on": "2026-12-07",
-  "method": "Curated facts and numeric values from official indexed JECRC pages inspected on review date; no private records. Historical and ambiguous policies are labeled. Landing page directory entries are not extracted documents. Curriculum tables are separately scoped to the named cohort and specialization. Text extraction flagged for visual review. Added public service routing records; recommended steps are QAMPUS guidance, not official workflow guarantees. Campus resources retain unknown locations/access where unavailable; opportunity programmes are not live vacancies.",
+  "method": "Curated facts and numeric values from official indexed JECRC pages inspected on review date; no private records. Historical and ambiguous policies are labeled. Landing page directory entries are not extracted documents. Curriculum tables are separately scoped to the named cohort and specialization. Text extraction flagged for visual review. Added public service routing records; recommended steps are QAMPUS guidance, not official workflow guarantees. Campus resources retain unknown locations/access where unavailable; opportunity programmes are not live vacancies. Third-party local listings are separately labeled; no current availability implied.",
   "sources": [
     {
       "id": "home",
@@ -585,6 +585,16 @@
       "access": "public page",
       "status": "web_source_reviewed",
       "note": "Indexed official page reviewed; verify live service availability."
+    },
+    {
+      "id": "local_places",
+      "title": "Public business listings, Vidhani and Ramchandrapura",
+      "url": "https://www.google.com/maps/search/?api=1&query=JECRC+University+Vidhani+Jaipur",
+      "category": "local_services",
+      "authority": "third-party map directory",
+      "reviewed_on": "2026-12-07",
+      "status": "directory_snapshot",
+      "note": "Listings inspected 7 December 2026; no distance, hours, stock, service or operating status verified."
     }
   ],
   "schools": [
@@ -8557,6 +8567,167 @@
       "campus": "Jaipur",
       "reviewed_on": "2026-12-07",
       "value": {}
+    },
+    {
+      "id": "fact-435",
+      "source_id": "local_places",
+      "title": "Balaji Medical and General Store",
+      "summary": "Third-party pharmacy listing: Nearby JECRC University, Sitapura, Vidhani, Jaipur, Rajasthan 303905, India. Confirm locally before visiting.",
+      "keywords": "pharmacy nearby local shop Balaji Medical and General Store",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "local_place",
+        "category": "pharmacy",
+        "address": "Nearby JECRC University, Sitapura, Vidhani, Jaipur, Rajasthan 303905, India",
+        "map_url": "https://www.google.com/maps/search/?api=1&query=Balaji%20Medical%20and%20General%20Store%2C%20Nearby%20JECRC%20University%2C%20Sitapura%2C%20Vidhani%2C%20Jaipur%2C%20Rajasthan%20303905%2C%20India"
+      }
+    },
+    {
+      "id": "fact-436",
+      "source_id": "local_places",
+      "title": "Jeevan mart",
+      "summary": "Third-party grocery listing: Chouraha, near Bombay Hospital, Tuwariyan Ki Dhani, Vidhani, Jaipur, Rajasthan 302022, India. Confirm locally before visiting.",
+      "keywords": "grocery nearby local shop Jeevan mart",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "local_place",
+        "category": "grocery",
+        "address": "Chouraha, near Bombay Hospital, Tuwariyan Ki Dhani, Vidhani, Jaipur, Rajasthan 302022, India",
+        "map_url": "https://www.google.com/maps/search/?api=1&query=Jeevan%20mart%2C%20Chouraha%2C%20near%20Bombay%20Hospital%2C%20Tuwariyan%20Ki%20Dhani%2C%20Vidhani%2C%20Jaipur%2C%20Rajasthan%20302022%2C%20India"
+      }
+    },
+    {
+      "id": "fact-437",
+      "source_id": "local_places",
+      "title": "Riddhi Siddhi Computers & Stationers",
+      "summary": "Third-party stationery listing: Shop CA 18, Sharma Boys Hostel, opposite Ryan International School, Ramchandrapura, Vidhani, Rajasthan 302022, India. Confirm locally before visiting.",
+      "keywords": "stationery nearby local shop Riddhi Siddhi Computers & Stationers",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "local_place",
+        "category": "stationery",
+        "address": "Shop CA 18, Sharma Boys Hostel, opposite Ryan International School, Ramchandrapura, Vidhani, Rajasthan 302022, India",
+        "map_url": "https://www.google.com/maps/search/?api=1&query=Riddhi%20Siddhi%20Computers%20%26%20Stationers%2C%20Shop%20CA%2018%2C%20Sharma%20Boys%20Hostel%2C%20opposite%20Ryan%20International%20School%2C%20Ramchandrapura%2C%20Vidhani%2C%20Rajasthan%20302022%2C%20India"
+      }
+    },
+    {
+      "id": "fact-438",
+      "source_id": "local_places",
+      "title": "Pradhan CAFE",
+      "summary": "Third-party food listing: Near JECRC University School of Law, Tuwariyan Ki Dhani, Vidhani, Rajasthan 302022, India. Confirm locally before visiting.",
+      "keywords": "food nearby local shop Pradhan CAFE",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "local_place",
+        "category": "food",
+        "address": "Near JECRC University School of Law, Tuwariyan Ki Dhani, Vidhani, Rajasthan 302022, India",
+        "map_url": "https://www.google.com/maps/search/?api=1&query=Pradhan%20CAFE%2C%20Near%20JECRC%20University%20School%20of%20Law%2C%20Tuwariyan%20Ki%20Dhani%2C%20Vidhani%2C%20Rajasthan%20302022%2C%20India"
+      }
+    },
+    {
+      "id": "fact-439",
+      "source_id": "local_places",
+      "title": "SHARMA PHOTO STATE & EMITRA",
+      "summary": "Third-party printing listing: CA 20, Sharma Hostel, RIICO Ramchandrapura Goner Road, opposite Ryan International School, Vidhani, Rajasthan 302022, India. Confirm locally before visiting.",
+      "keywords": "printing nearby local shop SHARMA PHOTO STATE & EMITRA",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "local_place",
+        "category": "printing",
+        "address": "CA 20, Sharma Hostel, RIICO Ramchandrapura Goner Road, opposite Ryan International School, Vidhani, Rajasthan 302022, India",
+        "map_url": "https://www.google.com/maps/search/?api=1&query=SHARMA%20PHOTO%20STATE%20%26%20EMITRA%2C%20CA%2020%2C%20Sharma%20Hostel%2C%20RIICO%20Ramchandrapura%20Goner%20Road%2C%20opposite%20Ryan%20International%20School%2C%20Vidhani%2C%20Rajasthan%20302022%2C%20India"
+      }
+    },
+    {
+      "id": "fact-440",
+      "source_id": "local_places",
+      "title": "Uncle ki Dukan",
+      "summary": "Third-party food listing: Near Genus Company and JECRC University, Tuwariyan Ki Dhani, Vidhani, Rajasthan 302022, India. Confirm locally before visiting.",
+      "keywords": "food nearby local shop Uncle ki Dukan",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "local_place",
+        "category": "food",
+        "address": "Near Genus Company and JECRC University, Tuwariyan Ki Dhani, Vidhani, Rajasthan 302022, India",
+        "map_url": "https://www.google.com/maps/search/?api=1&query=Uncle%20ki%20Dukan%2C%20Near%20Genus%20Company%20and%20JECRC%20University%2C%20Tuwariyan%20Ki%20Dhani%2C%20Vidhani%2C%20Rajasthan%20302022%2C%20India"
+      }
+    },
+    {
+      "id": "fact-441",
+      "source_id": "local_places",
+      "title": "HIMANSHU MEDICAL AND GENERAL STORE",
+      "summary": "Third-party pharmacy listing: Sanganer, Vidhani, Jaipur, Rajasthan 302022, India. Confirm locally before visiting.",
+      "keywords": "pharmacy nearby local shop HIMANSHU MEDICAL AND GENERAL STORE",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "local_place",
+        "category": "pharmacy",
+        "address": "Sanganer, Vidhani, Jaipur, Rajasthan 302022, India",
+        "map_url": "https://www.google.com/maps/search/?api=1&query=HIMANSHU%20MEDICAL%20AND%20GENERAL%20STORE%2C%20Sanganer%2C%20Vidhani%2C%20Jaipur%2C%20Rajasthan%20302022%2C%20India"
+      }
+    },
+    {
+      "id": "fact-442",
+      "source_id": "jic",
+      "title": "TIDE 2.0 incubation affiliation",
+      "summary": "JIC states that it is a MeitY-supported Group 2 incubation centre. Current grants and eligibility must be confirmed.",
+      "keywords": "startup entrepreneur incubation funding mentorship TIDE 2.0 incubation affiliation",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "startup_resource"
+      }
+    },
+    {
+      "id": "fact-443",
+      "source_id": "jic",
+      "title": "JIC startup portfolio",
+      "summary": "JIC publishes a portfolio of incubated companies. A portfolio listing is not a funding or admission offer.",
+      "keywords": "startup entrepreneur incubation funding mentorship JIC startup portfolio",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "startup_resource"
+      }
+    },
+    {
+      "id": "fact-444",
+      "source_id": "jic",
+      "title": "JIC founder support",
+      "summary": "JIC describes mentorship, industry connections and capital support. Availability and terms are not confirmed.",
+      "keywords": "startup entrepreneur incubation funding mentorship JIC founder support",
+      "status": "directory",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "startup_resource"
+      }
     }
   ],
   "curriculum": [

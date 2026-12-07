@@ -3,7 +3,7 @@ from . import jecrc_knowledge as k
 
 class KnowledgeTests(unittest.TestCase):
     def test_counts(self):
-        self.assertEqual(k.inventory()["counts"],{"sources":53,"schools":11,"fees":46,"facts":434,"curriculum":67})
+        self.assertEqual(k.inventory()["counts"],{"sources":54,"schools":11,"fees":46,"facts":444,"curriculum":67})
     def test_provenance(self):
         for table in ("schools","fees","facts","curriculum"):
             for x in k.DATA[table]:self.assertIn(x["source_id"],k.SOURCES)
