@@ -1,0 +1,17 @@
+import React,{useEffect,useState} from "react";
+import {AccessibilityInfo,AppState,ImageBackground,Platform,Pressable,Text,View} from "react-native";
+import {WebView} from "react-native-webview";
+import Constants from "expo-constants";
+import {useIsFocused} from "@react-navigation/native";
+import {Ionicons} from "@expo/vector-icons";
+import {C,Muted,openExternal} from "@/components/qampus-ui";
+const id="8AYOHVlOUUM";
+const embed="https://www.youtube-nocookie.com/embed/"+id+"?autoplay=1&mute=1&loop=1&playlist="+id+"&playsinline=1&rel=0&controls=1";
+export default function CampusHero({wide=false,enabled=true}:{wide?:boolean;enabled?:boolean}){
+ const focused=useIsFocused(),[motion,setMotion]=useState(false),[foreground,setForeground]=useState(AppState.currentState==="active"),[paused,setPaused]=useState(false),[failed,setFailed]=useState(false);
+ useEffect(()=>{let alive=true;AccessibilityInfo.isReduceMotionEnabled().then(v=>{if(alive)setMotion(!v)}).catch(()=>{});const m=AccessibilityInfo.addEventListener("reduceMotionChanged",v=>setMotion(!v));const a=AppState.addEventListener("change",s=>setForeground(s==="active"));return()=>{alive=false;m.remove();a.remove()}},[]);
+ const play=enabled&&focused&&foreground&&motion&&!paused&&!failed;
+ const packageId=Platform.OS==="android"?Constants.expoConfig?.android?.package:Constants.expoConfig?.ios?.bundleIdentifier;
+ const source={uri:embed,...(packageId?{headers:{Referer:"https://"+packageId.toLowerCase()+"/"}}:{})};
+ return <View style={{gap:5}}><View style={{height:wide?278:210,backgroundColor:"#141414",borderRadius:14,overflow:"hidden"}}>{play?Platform.OS==="web"?React.createElement("iframe",{title:"JECRC silent campus film",src:embed,allow:"autoplay; encrypted-media; fullscreen; picture-in-picture",allowFullScreen:true,referrerPolicy:"strict-origin-when-cross-origin",style:{width:"100%",height:"100%",border:0}}):<WebView source={source} allowsInlineMediaPlayback mediaPlaybackRequiresUserAction={false} allowsFullscreenVideo javaScriptEnabled originWhitelist={["https://www.youtube-nocookie.com","https://www.youtube.com"]} onError={()=>setFailed(true)} onHttpError={()=>setFailed(true)} onShouldStartLoadWithRequest={r=>r.url.startsWith("https://www.youtube-nocookie.com/")||r.url.startsWith("https://www.youtube.com/")||r.url==="about:blank"} style={{flex:1,backgroundColor:"#141414"}}/>:<ImageBackground source={require("@/assets/images/Drone-Image-JU.jpg")} resizeMode="cover" style={{flex:1,justifyContent:"flex-end",padding:12}}><Text style={{color:"#FFF",fontWeight:"800",backgroundColor:"rgba(0,0,0,.65)",alignSelf:"flex-start",padding:8,borderRadius:6}}>JECRC University · campus view</Text></ImageBackground>}</View><View style={{flexDirection:"row",alignItems:"center",justifyContent:"space-between",gap:8}}><Muted>{play?"Official campus film · muted by default":"Campus film paused / unavailable"}</Muted><Pressable accessibilityRole="button" accessibilityLabel={play?"Pause campus film":"Resume campus film"} onPress={()=>{if(play)setPaused(true);else{setPaused(false);setFailed(false);setMotion(true)}}} style={{padding:9,flexDirection:"row",alignItems:"center",gap:5}}><Ionicons name={play?"pause":"play"} size={18} color={C.gold}/><Text style={{color:C.gold,fontSize:12,fontWeight:"700"}}>{play?"Pause":"Play"}</Text></Pressable></View>{failed&&<Pressable accessibilityRole="link" onPress={()=>openExternal("https://www.youtube.com/watch?v="+id)}><Text style={{color:C.gold,fontSize:12}}>Open original campus film</Text></Pressable>}</View>
+}
