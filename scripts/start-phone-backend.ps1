@@ -1,11 +1,21 @@
 param([string]$BackendHost = "")
 $ErrorActionPreference = "Stop"
 Set-Location (Join-Path $PSScriptRoot "..")
-if (-not (Test-Path ".venv\Scripts\python.exe")) {
-    py -3.12 -m venv .venv
-    if ($LASTEXITCODE -ne 0) { throw "Install Python 3.12, then rerun." }
+$python = $null
+if ($env:VIRTUAL_ENV) {
+    $candidate = Join-Path $env:VIRTUAL_ENV "Scripts\python.exe"
+    if (Test-Path $candidate) { $python = $candidate }
 }
-$python = Join-Path (Get-Location) ".venv\Scripts\python.exe"
+if (-not $python -and (Test-Path ".venv\Scripts\python.exe")) {
+    $python = (Resolve-Path ".venv\Scripts\python.exe").Path
+}
+if (-not $python) {
+    $command = Get-Command python -ErrorAction SilentlyContinue
+    if (-not $command) { throw "Python is not available. Activate your existing environment or install a supported Python version." }
+    $python = $command.Source
+}
+& $python -c "import sys; assert sys.version_info >= (3, 10), 'Python 3.10+ required'; print(sys.executable)"
+if ($LASTEXITCODE -ne 0) { throw "A working Python 3.10+ interpreter is required." }
 & $python -m pip install -r backend/requirements.txt
 if ($LASTEXITCODE -ne 0) { throw "Backend dependency installation failed." }
 if (-not $BackendHost) {
