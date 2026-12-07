@@ -21,6 +21,10 @@ def fees():
 @router.get("/api/knowledge/search")
 def search(q:str=Query(min_length=1,max_length=300),category:Literal["fee","fact","school"]|None=None,session:str|None=Query(default=None,max_length=20)):
     return k.search(q,category,session)
+@router.get("/api/knowledge/curriculum")
+def curriculum(programme:str|None=Query(default=None,max_length=120),cohort:str|None=Query(default=None,max_length=20),semester:int|None=Query(default=None,ge=1,le=8)):
+    return k.curriculum(programme,cohort,semester)
+
 class Budget(BaseModel):
     record_id:str=Field(max_length=30)
     years:int=Field(ge=1,le=6)

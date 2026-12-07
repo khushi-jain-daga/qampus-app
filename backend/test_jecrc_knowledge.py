@@ -3,9 +3,9 @@ from . import jecrc_knowledge as k
 
 class KnowledgeTests(unittest.TestCase):
     def test_counts(self):
-        self.assertEqual(k.inventory()["counts"],{"sources":36,"schools":11,"fees":46,"facts":299})
+        self.assertEqual(k.inventory()["counts"],{"sources":43,"schools":11,"fees":46,"facts":381,"curriculum":67})
     def test_provenance(self):
-        for table in ("schools","fees","facts"):
+        for table in ("schools","fees","facts","curriculum"):
             for x in k.DATA[table]:self.assertIn(x["source_id"],k.SOURCES)
     def test_fee_arithmetic(self):
         for x in k.DATA["fees"]:
@@ -40,3 +40,18 @@ class KnowledgeTests(unittest.TestCase):
         self.assertEqual(sum(f.get("value",{}).get("type")=="faculty_directory" for f in k.DATA["facts"]),52)
     def test_programme_catalogue_count(self):
         self.assertEqual(sum(f.get("value",{}).get("type")=="programme_catalogue" for f in k.DATA["facts"]),105)
+
+    def test_curriculum_missing_scope(self):
+        self.assertEqual(k.curriculum()["decision"],"clarify")
+    def test_curriculum_wrong_cohort(self):
+        self.assertEqual(k.curriculum("B.Tech CSE Cyber Security (EC-Council)","2023-2027")["decision"],"abstain")
+    def test_curriculum_scope(self):
+        p=k.curriculum("B.Tech CSE Cyber Security (EC-Council)","2024-2028",7)
+        self.assertEqual(len(p["results"]),7)
+        self.assertEqual(sum(x["credits"] for x in p["results"]),15)
+    def test_curriculum_discrepancy(self):
+        p=k.curriculum("B.Tech CSE Cyber Security (EC-Council)","2024-2028",2)
+        self.assertEqual(p["decision"],"verify")
+        self.assertEqual(p["semester_totals"][0]["row_credit_sum"],23)
+    def test_council_roster_count(self):
+        self.assertEqual(sum(x.get("value",{}).get("type")=="council_membership" for x in k.DATA["facts"]),43)

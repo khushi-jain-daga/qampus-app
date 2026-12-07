@@ -15,7 +15,7 @@ def with_source(record):
     return {**record,"source":SOURCES[record["source_id"]]}
 
 def inventory():
-    return {"reviewed_on":DATA["reviewed_on"],"counts":{k:len(DATA[k]) for k in ("sources","schools","fees","facts")},"source_categories":dict(Counter(s["category"] for s in DATA["sources"])),"scope":DATA["method"]}
+    return {"reviewed_on":DATA["reviewed_on"],"counts":{k:len(DATA[k]) for k in ("sources","schools","fees","facts","curriculum")},"source_categories":dict(Counter(s["category"] for s in DATA["sources"])),"scope":DATA["method"]}
 
 def search(query, category=None, session=None, limit=10):
     q=tokens(query)
@@ -53,3 +53,14 @@ def compare_fee(record_id, years, annual_extra=0):
     if not isinstance(annual_extra,int) or not 0<=annual_extra<=10000000:raise ValueError("Invalid additional annual budget.")
     # N/A one-time fee is not assumed to be zero; total is explicitly conditional.
     return {"programme":with_source(f),"years":years,"annual_extra":annual_extra,"academic_subtotal":f["annual"]*years,"estimated_total":(f["annual"]+annual_extra)*years+f["one_time"] if f["one_time"] is not None else None,"assumptions":"Constant 2026–27 fee over selected duration; no scholarship, escalation or unlisted charges. User enters hostel and other expenses. N/A one-time fee remains unknown."}
+
+def curriculum(programme=None, cohort=None, semester=None):
+    """No extrapolation from one specialisation or cohort to another."""
+    if not programme or not cohort:
+        return {"decision":"clarify","message":"Select a programme and entry cohort; course schemes vary.","available":[{"programme":"B.Tech CSE Cyber Security (EC-Council)","cohort":"2024-2028"}],"results":[]}
+    rows=[r for r in DATA["curriculum"] if r["programme"].casefold()==programme.strip().casefold() and r["cohort"]==cohort and (semester is None or r["semester"]==semester)]
+    if not rows:
+        return {"decision":"abstain","message":"No matching verified-scope course structure in the current database.","results":[]}
+    summaries=[s for s in DATA["curriculum_semesters"] if semester is None or s["semester"]==semester]
+    conflict=any(s["status"]=="conflict" for s in summaries)
+    return {"decision":"verify" if conflict else "evidence_matches","message":"Printed semester-II total differs from individual credits; ask the academic office." if conflict else "Batch-specific source table; PDF visual verification still required.","results":[with_source(r) for r in rows],"semester_totals":summaries}
