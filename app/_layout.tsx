@@ -1,16 +1,3 @@
-import { Stack } from "expo-router";
-
-export default function RootLayout() {
-  return (
-    <Stack screenOptions={{ headerShown: false }}>
-      {/* 1. Loads your Home Dashboard */}
-      <Stack.Screen name="(tabs)" />
-
-      {/* 2. Loads your AI Chatbot */}
-      <Stack.Screen
-        name="chat"
-        options={{ headerShown: true, headerTitle: "Qampus AI" }}
-      />
-    </Stack>
-  );
-}
+import {Stack} from "expo-router";
+import {RoleProvider} from "@/components/qampus-role";
+export default function RootLayout(){return <RoleProvider><Stack screenOptions={{headerShown:false}}><Stack.Screen name="(tabs)"/><Stack.Screen name="chat"/><Stack.Screen name="services"/><Stack.Screen name="campus-tour" options={{headerShown:true,title:"Campus visual tour"}}/></Stack></RoleProvider>}
