@@ -1,7 +1,8 @@
 import React,{useEffect,useState} from "react";
 import {Image,View,Text,TextInput,ScrollView,Linking,Alert} from "react-native";
 import {SafeAreaView} from "react-native-safe-area-context";
-import {useLocalSearchParams,useRouter} from "expo-router";
+import {useLocalSearchParams,useRouter,Redirect} from "expo-router";
+import {useRole} from "@/components/qampus-role";
 import {C,s,Card,PageTitle,Muted,H2,Label,Button,Chip,Status,SourceLink,request,openExternal,money,type RecordItem} from "@/components/qampus-ui";
 import {qampusApiUrl} from "@/constants/api";
 function hostelPhoto(title:string){const t=title.toLowerCase();if(t.includes("green meadows"))return require("@/assets/images/unique-green-meadows.jpeg");if(t.includes("seasons park"))return require("@/assets/images/seasons-park.jpeg");if(t.includes("dreamers nest"))return require("@/assets/images/dreamers-nest.jpeg");if(t.includes("shree ram"))return require("@/assets/images/shree-ram-hostel.jpg");return null}
@@ -13,6 +14,13 @@ type Room={room_id:string;current_status:string;subject?:string};
 type Result={results:RecordItem[];message:string};
 const modeTitles:Record<string,string>={knowledge:"Academic intelligence",housing:"Living & accommodation",assist:"University services",career:"Career & opportunities",documents:"Document intelligence",connect:"Project collaboration",rooms:"Space intelligence"};
 export default function Services(){
+ const {role}=useRole();
+ const params=useLocalSearchParams<{mode?:string}>();
+ const mode=typeof params.mode==="string"?params.mode:"knowledge";
+ if(role==="Parent"&&!["knowledge","housing","assist"].includes(mode)||role==="Faculty"&&["career","connect"].includes(mode))return <Redirect href="/(tabs)"/>;
+ return <ServiceWorkspace key={role+":"+mode}/>;
+}
+function ServiceWorkspace(){
  const router=useRouter();const params=useLocalSearchParams<{mode?:string;room?:string}>();const mode=typeof params.mode==="string"?params.mode:"knowledge";
  const [loading,setLoading]=useState(false),[error,setError]=useState(""),[rows,setRows]=useState<RecordItem[]>([]),[housing,setHousing]=useState<Housing[]>([]),[opps,setOpps]=useState<Opportunity[]>([]),[profiles,setProfiles]=useState<Profile[]>([]),[profile,setProfile]=useState(""),[levels,setLevels]=useState<Record<string,number>>({}),[assessment,setAssessment]=useState<Assessment|null>(null),[message,setMessage]=useState(""),[query,setQuery]=useState(""),[budget,setBudget]=useState(""),[extra,setExtra]=useState("0"),[location,setLocation]=useState("all"),[gender,setGender]=useState("all"),[category,setCategory]=useState("all"),[room,setRoom]=useState(typeof params.room==="string"?params.room:"KAB 301"),[roomResult,setRoomResult]=useState<Room|null>(null),[fee,setFee]=useState<RecordItem|null>(null),[years,setYears]=useState(4),[estimate,setEstimate]=useState<{estimated_total:number|null;academic_subtotal:number;assumptions:string}|null>(null);
  async function run(job:()=>Promise<void>){if(loading)return;setLoading(true);setError("");try{await job()}catch{setError("Unable to complete request. Check the backend and retry.")}finally{setLoading(false)}}
