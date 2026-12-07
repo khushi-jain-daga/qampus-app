@@ -1,0 +1,72 @@
+[
+  {
+    "id": "portfolio",
+    "title": "Personal portfolio",
+    "level": "Beginner",
+    "stack": "HTML · CSS · JavaScript",
+    "brief": "Build a responsive personal website with real project evidence.",
+    "learn": "https://cs50.harvard.edu/web/weeks/0/",
+    "guide": "https://cs50.harvard.edu/web/projects/0/search/",
+    "deliverable": "A working responsive website with an accessible navigation and README."
+  },
+  {
+    "id": "sensor",
+    "title": "Smart irrigation prototype",
+    "level": "Intermediate",
+    "stack": "Arduino · sensors · control",
+    "brief": "Prototype a low-voltage moisture-monitoring system and test readings.",
+    "learn": "https://docs.arduino.cc/learn/",
+    "guide": "https://jecrcuniversity.edu.in/maker-space/",
+    "deliverable": "A sensor log, circuit diagram and demonstrated control behavior."
+  },
+  {
+    "id": "ml",
+    "title": "Plant disease classifier",
+    "level": "Advanced",
+    "stack": "Python · ML · evaluation",
+    "brief": "Train a baseline classifier using a permitted dataset and explain limitations.",
+    "learn": "https://cs50.harvard.edu/ai/",
+    "guide": "https://cs50.harvard.edu/ai/projects/",
+    "deliverable": "A reproducible notebook, held-out evaluation and error analysis."
+  },
+  {
+    "id": "campus",
+    "title": "Campus opportunity finder",
+    "level": "Intermediate",
+    "stack": "Web · Python · database",
+    "brief": "Create an original searchable campus event finder with dated sources.",
+    "learn": "https://cs50.harvard.edu/web/",
+    "guide": "https://cs50.harvard.edu/web/project/",
+    "deliverable": "A searchable app with source links, saved entries and stale-date tests."
+  },
+  {
+    "id": "startup",
+    "title": "Student startup validation",
+    "level": "Beginner",
+    "stack": "Research · product · design",
+    "brief": "Investigate a real campus problem and prototype a solution.",
+    "learn": "https://cs50.harvard.edu/x/",
+    "guide": "https://jecrcincubation.com/",
+    "deliverable": "An original prototype, anonymized user findings and pitch."
+  },
+  {
+    "id": "audit",
+    "title": "Secure student app review",
+    "level": "Intermediate",
+    "stack": "Web security · testing",
+    "brief": "Review an app you own or an authorized local demo for access-control issues.",
+    "learn": "https://cs50.harvard.edu/x/",
+    "guide": "https://owasp.org/www-project-top-ten/",
+    "deliverable": "Documented test cases, fixes and limitations."
+  },
+  {
+    "id": "python-tool",
+    "title": "Personal study utility",
+    "level": "Beginner",
+    "stack": "Python · files · testing",
+    "brief": "Create your own CLI study timer or flashcard manager.",
+    "learn": "https://cs50.harvard.edu/python/",
+    "guide": "https://cs50.harvard.edu/python/project/",
+    "deliverable": "A working program with tests and documentation."
+  }
+]
