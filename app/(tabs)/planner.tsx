@@ -4,10 +4,10 @@ import {SafeAreaView} from "react-native-safe-area-context";
 import * as FS from "expo-file-system/legacy";
 import {C,s,Card,PageTitle,H2,Muted,Button,request} from "@/components/qampus-ui";
 type NoticeResult={tasks:{line:number;evidence:string;status:string}[];dates:{value:string;line:number;evidence:string}[];guidance:string;limitations:string};
-type Task={id:string;title:string;due:string;done:boolean};
+export type Task={id:string;title:string;due:string;done:boolean};
 const KEY="qampus.planner.v1";
 const PATH=()=>FS.documentDirectory?FS.documentDirectory+KEY+".json":null;
-async function readTasks():Promise<Task[]>{let raw:string|null=null;if(Platform.OS==="web"){raw=typeof localStorage!=="undefined"?localStorage.getItem(KEY):null}else{const path=PATH();if(path&&(await FS.getInfoAsync(path)).exists)raw=await FS.readAsStringAsync(path)}if(!raw)return [];const parsed:unknown=JSON.parse(raw);return Array.isArray(parsed)?parsed.filter(x=>x&&typeof x.id==="string"&&typeof x.title==="string"&&typeof x.due==="string"&&typeof x.done==="boolean"):[]}
+export async function readTasks():Promise<Task[]>{let raw:string|null=null;if(Platform.OS==="web"){raw=typeof localStorage!=="undefined"?localStorage.getItem(KEY):null}else{const path=PATH();if(path&&(await FS.getInfoAsync(path)).exists)raw=await FS.readAsStringAsync(path)}if(!raw)return [];const parsed:unknown=JSON.parse(raw);return Array.isArray(parsed)?parsed.filter(x=>x&&typeof x.id==="string"&&typeof x.title==="string"&&typeof x.due==="string"&&typeof x.done==="boolean"):[]}
 async function saveTasks(rows:Task[]){const raw=JSON.stringify(rows);if(Platform.OS==="web"){if(typeof localStorage==="undefined")throw Error("Storage unavailable");localStorage.setItem(KEY,raw)}else{const path=PATH();if(!path)throw Error("Storage unavailable");await FS.writeAsStringAsync(path,raw)}}
 function validDate(v:string){if(!/^\d{4}-\d{2}-\d{2}$/.test(v))return false;const d=new Date(v+"T00:00:00Z");return !Number.isNaN(d.getTime())&&d.toISOString().slice(0,10)===v}
 export default function Planner(){const [tasks,setTasks]=useState<Task[]>([]),[title,setTitle]=useState(""),[due,setDue]=useState(""),[ready,setReady]=useState(false),[error,setError]=useState("");const queue=useRef(Promise.resolve());const [showNotice,setShowNotice]=useState(false);const [notice,setNotice]=useState(""),[analysis,setAnalysis]=useState<NoticeResult|null>(null),[busy,setBusy]=useState(false),[noticeError,setNoticeError]=useState("");
