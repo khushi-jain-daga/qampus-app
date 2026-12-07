@@ -1,0 +1,83 @@
+# QAMPUS 2.6 — demo runbook
+
+This is an independent university intelligence prototype. No private ERP access or official university authorization is claimed. Work is committed to major-project-v2. The default development branch is not a deployment.
+
+## Windows: get the latest code
+
+Use an existing clean checkout (preserve uncommitted work), or clone the public repository.
+
+```powershell
+git fetch origin
+git switch major-project-v2
+git pull --ff-only origin major-project-v2
+```
+
+## Terminal 1: backend from repository root
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r backend/requirements.txt
+$env:QAMPUS_ENABLE_LOCAL_ACCOUNTS="0"
+$env:QAMPUS_ENABLE_GENERATIVE_AI="false"
+python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --no-proxy-headers
+```
+
+Open http://127.0.0.1:8000/qampus for the web demonstration, http://127.0.0.1:8000/knowledge-admin for structural data audit, and http://127.0.0.1:8000/docs for OpenAPI. No LLM key required.
+
+## Terminal 2: browser version of native frontend
+
+```powershell
+npm ci
+$env:EXPO_PUBLIC_QAMPUS_API_URL="http://127.0.0.1:8000"
+npx expo start --web
+```
+
+For an Expo Go device on trusted local Wi-Fi, replace localhost in the frontend setting with the development computer's LAN IP and bind backend to that interface, with local account mode OFF. Restrict CORS to required browser origins for deployment. Do not expose local collaboration through a tunnel or use real student credentials. If needed, show the browser version on the same laptop instead.
+
+## Docker alternative for public-information backend only
+
+```powershell
+docker build -t qampus-demo .
+docker run --rm -p 127.0.0.1:8000:8000 qampus-demo
+```
+
+Docker recipe added, but image build must be verified before relying on it. It is not a hosted deployment.
+
+## Demonstration sequence and expected outcomes
+
+1. Home: switch student/parent/faculty personas. This is display preference only.
+2. Ask QAMPUS: query "Where is the life sciences research lab?" and open source evidence.
+3. Ask about a current viva deadline: expected abstention. Do not present fictional notices as real.
+4. Academic research demo: ask project deadline with branch unset, then CSE, then ECE; synthetic scope changes the answer.
+5. Academic fee estimator: choose a programme and duration; explain constant-fee assumption.
+6. Living: compare ten published hostel options by budget. No live vacancy.
+7. Assist: fee deducted twice; show relevant university support channel.
+8. Explore: browse facilities and public business listings. Map search only, not validated walking route.
+9. Career: self-rate skills and inspect gap tasks; illustrative, not employability prediction.
+10. Planner: paste a non-sensitive sample notice, inspect candidate action/date, copy to draft, manually confirm due date, save and complete.
+11. Knowledge health: show structural audit, known conflicting rules and dataset digest.
+12. Run tests and corpus evaluation; show measured results rather than claiming generalization.
+
+## Verification
+
+```powershell
+python -m unittest discover -s backend -t . -p "test_*.py" -v
+python -m backend.evaluate_retrieval
+python -m backend.knowledge_admin audit
+python -m backend.knowledge_graph --output local_data/demo-knowledge.sqlite
+npx tsc --noEmit
+npm run lint
+```
+
+Use a fresh SQLite export path each time. For the optional controlled collaboration demo, use loopback-only backend, no proxy, explicitly set QAMPUS_ENABLE_LOCAL_ACCOUNTS=1 and create fictional pseudonyms; disable immediately after. This is not production authentication.
+
+## Submission evidence checklist
+
+- [ ] Capture actual working home, assistant, planner, fee calculator and knowledge audit screenshots.
+- [ ] Verify mobile layout and navigation on a physical device or emulator.
+- [ ] Record the commit SHA and CI run, measured test count, evaluation failures and environment.
+- [ ] Finalize six-chapter report, diagrams, PPT and contribution statement using actual implementation.
+- [ ] Confirm required university submission and team details with mentor.
+
+Do not describe the public dataset as complete, the route graph as surveyed, the retrieval evaluation as independent, or the local account prototype as production-secure.
