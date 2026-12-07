@@ -10,11 +10,13 @@ import {totals,localDay} from "@/components/growth-engine";
 import {useRole} from "@/components/qampus-role";
 import {ERP_URL} from "@/constants/study-resources";
 import {CampusStories} from "@/components/ju-experience";
+import StudentHome from "@/components/student-home";
 import ju from "@/constants/ju-experience.json";
 const gold="#D4AF37";
 type Action={title:string;icon:IconName;action:()=>void;description?:string;accent?:string};
 type Room={room_id:string;current_status:string;subject?:string};
-export default function Home(){
+export default function Home(){const {role}=useRole();return role==="Student"?<StudentHome/>:<StakeholderHome/>}
+function StakeholderHome(){
  const router=useRouter(),{role,chooseAgain}=useRole(),{state}=useGrowth();const {width}=useWindowDimensions();const wide=width>=1060;
  const heroWidth=Math.min(wide?width-194:width,1160),heroHeight=wide?340:300,photoWidth=Math.max(1200,heroWidth);
  const panRef=useRef<ScrollView>(null),[reduceMotion,setReduceMotion]=useState(true);
