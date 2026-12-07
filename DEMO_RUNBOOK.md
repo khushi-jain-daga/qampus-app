@@ -81,3 +81,14 @@ Use a fresh SQLite export path each time. For the optional controlled collaborat
 - [ ] Confirm required university submission and team details with mentor.
 
 Do not describe the public dataset as complete, the route graph as surveyed, the retrieval evaluation as independent, or the local account prototype as production-secure.
+
+## Optional protected learning demo (local web only)
+From the repo root, create a fresh fictional learning DB:
+
+```powershell
+python -m backend.learning_store seed
+$env:QAMPUS_ENABLE_LEARNING_DEMO="1"
+python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --no-proxy-headers
+```
+
+The seed prints four randomly generated demo passwords once; keep them local. Start Expo web with the API URL http://127.0.0.1:8000 and port 8081. Home → Learn & Quest. Sign in as student_demo and solve original MCQs; sign out and sign in as parent_demo or teacher_demo to view only the linked student. Teacher can add one of the review options; student can revoke either link in Sharing. student_other is deliberately unlinked. To restore a fictional link after review: python -m backend.learning_store link parent_demo student_demo. No real student data, no tunnel or LAN backend access for this feature. Disable the feature after demo. The local account module is NOT production SSO and requires security review before any real-world rollout.

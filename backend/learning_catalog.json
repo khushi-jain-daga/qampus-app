@@ -1,0 +1,587 @@
+{
+  "scope": "QAMPUS-authored CSE placement preparation, not an official JECRC syllabus or past exam paper. Starter bank only.",
+  "topics": [
+    {
+      "id": "logic",
+      "title": "Programming & logic",
+      "prerequisites": [],
+      "semester": 1,
+      "note": "Trace a program before running it. Use variables, loops and conditions to decompose a problem.",
+      "questions": [
+        {
+          "id": "logic-1",
+          "prompt": "What is the final value of x after x=0; repeat 4 times: x=x+2?",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "10"
+          ],
+          "correct": 2,
+          "explanation": "Four additions of two give eight."
+        },
+        {
+          "id": "logic-2",
+          "prompt": "What is the purpose of a loop invariant?",
+          "options": [
+            "Track a property maintained by iterations",
+            "Increase memory automatically",
+            "Encrypt data",
+            "Skip all tests"
+          ],
+          "correct": 0,
+          "explanation": "An invariant remains true across iterations and helps prove correctness."
+        }
+      ]
+    },
+    {
+      "id": "complexity",
+      "title": "Complexity analysis",
+      "prerequisites": [
+        "logic"
+      ],
+      "semester": 1,
+      "note": "Big-O describes asymptotic upper growth; distinguish input size, time and auxiliary space.",
+      "questions": [
+        {
+          "id": "complexity-1",
+          "prompt": "Two nested loops each run n times. Worst-case growth?",
+          "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n²)"
+          ],
+          "correct": 3,
+          "explanation": "There are n × n iterations."
+        },
+        {
+          "id": "complexity-2",
+          "prompt": "What is the auxiliary space of an in-place scan using two counters?",
+          "options": [
+            "O(1)",
+            "O(n)",
+            "O(n²)",
+            "O(log n)"
+          ],
+          "correct": 0,
+          "explanation": "The number of counters does not grow with n."
+        }
+      ]
+    },
+    {
+      "id": "arrays",
+      "title": "Arrays & strings",
+      "prerequisites": [
+        "logic",
+        "complexity"
+      ],
+      "semester": 2,
+      "note": "Index access is constant time for an array; scanning is linear. Use two pointers for suitable ordered sequences.",
+      "questions": [
+        {
+          "id": "arrays-1",
+          "prompt": "Accessing an array at a known valid index normally costs?",
+          "options": [
+            "O(n)",
+            "O(1)",
+            "O(n log n)",
+            "O(n²)"
+          ],
+          "correct": 1,
+          "explanation": "Address offset is computed directly."
+        },
+        {
+          "id": "arrays-2",
+          "prompt": "Which approach checks a palindrome without storing a reversed copy?",
+          "options": [
+            "Two pointers",
+            "Heap sort",
+            "Breadth-first search",
+            "Hash all suffixes"
+          ],
+          "correct": 0,
+          "explanation": "Compare opposite ends while moving inward."
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "title": "Searching & sorting",
+      "prerequisites": [
+        "arrays"
+      ],
+      "semester": 2,
+      "note": "Binary search requires an ordered search space. Stable sorting preserves equal-key order.",
+      "questions": [
+        {
+          "id": "search-1",
+          "prompt": "Binary search on a sorted array halves the range. Complexity?",
+          "options": [
+            "O(n)",
+            "O(n²)",
+            "O(log n)",
+            "O(1) always"
+          ],
+          "correct": 2,
+          "explanation": "Halving repeatedly requires logarithmic iterations."
+        },
+        {
+          "id": "search-2",
+          "prompt": "Which property defines a stable sort?",
+          "options": [
+            "Equal keys keep their original relative order",
+            "It always uses constant space",
+            "It never compares values",
+            "It always runs in linear time"
+          ],
+          "correct": 0,
+          "explanation": "Stability refers to relative order among equal keys."
+        }
+      ]
+    },
+    {
+      "id": "hash",
+      "title": "Hash maps",
+      "prerequisites": [
+        "arrays"
+      ],
+      "semester": 2,
+      "note": "Hashing maps keys to buckets. Handle collisions and distinguish expected from worst-case costs.",
+      "questions": [
+        {
+          "id": "hash-1",
+          "prompt": "A frequency table for arbitrary words is naturally represented by?",
+          "options": [
+            "A stack only",
+            "A hash map",
+            "A binary search without storage",
+            "A fixed scalar"
+          ],
+          "correct": 1,
+          "explanation": "Keys are words and values are counts."
+        },
+        {
+          "id": "hash-2",
+          "prompt": "Why must a hash map handle collisions?",
+          "options": [
+            "Distinct keys can map to the same bucket",
+            "Keys are always sorted",
+            "Memory is infinite",
+            "Every key has a unique hash by definition"
+          ],
+          "correct": 0,
+          "explanation": "Finite bucket spaces can receive multiple keys."
+        }
+      ]
+    },
+    {
+      "id": "linked",
+      "title": "Linked lists",
+      "prerequisites": [
+        "arrays"
+      ],
+      "semester": 2,
+      "note": "Nodes store values and links. Traversal is sequential; inserting after a known node can be constant time.",
+      "questions": [
+        {
+          "id": "linked-1",
+          "prompt": "Insert after a known singly linked node costs?",
+          "options": [
+            "O(log n)",
+            "O(n²)",
+            "O(1)",
+            "O(n log n)"
+          ],
+          "correct": 2,
+          "explanation": "Only a constant number of links change."
+        },
+        {
+          "id": "linked-2",
+          "prompt": "Which technique detects a cycle using O(1) auxiliary space?",
+          "options": [
+            "Floyd slow and fast pointers",
+            "Sort all nodes",
+            "Copy all nodes into an array",
+            "Binary search"
+          ],
+          "correct": 0,
+          "explanation": "Two pointers moving at different speeds meet inside a cycle."
+        }
+      ]
+    },
+    {
+      "id": "stack",
+      "title": "Stacks & queues",
+      "prerequisites": [
+        "linked"
+      ],
+      "semester": 3,
+      "note": "Stacks are last-in first-out; queues are first-in first-out. Choose based on access order.",
+      "questions": [
+        {
+          "id": "stack-1",
+          "prompt": "Which structure naturally supports undo?",
+          "options": [
+            "Stack",
+            "Queue",
+            "Set",
+            "Heap only"
+          ],
+          "correct": 0,
+          "explanation": "The most recent operation is undone first."
+        },
+        {
+          "id": "stack-2",
+          "prompt": "Which order does a normal queue use?",
+          "options": [
+            "Largest first",
+            "LIFO",
+            "FIFO",
+            "Random"
+          ],
+          "correct": 2,
+          "explanation": "The earliest enqueued item is served first."
+        }
+      ]
+    },
+    {
+      "id": "recursion",
+      "title": "Recursion & backtracking",
+      "prerequisites": [
+        "logic",
+        "stack"
+      ],
+      "semester": 3,
+      "note": "Define a base case and a smaller subproblem. Backtracking explores and reverses choices.",
+      "questions": [
+        {
+          "id": "recursion-1",
+          "prompt": "What prevents unbounded recursion for a valid input?",
+          "options": [
+            "A base case and progress toward it",
+            "A global variable alone",
+            "A larger array",
+            "A print statement"
+          ],
+          "correct": 0,
+          "explanation": "Each call must approach a terminating case."
+        },
+        {
+          "id": "recursion-2",
+          "prompt": "Backtracking typically does what after exploring a choice?",
+          "options": [
+            "Deletes the algorithm",
+            "Restores state before trying the next choice",
+            "Always sorts input",
+            "Returns every answer immediately"
+          ],
+          "correct": 1,
+          "explanation": "Restoring state allows independent exploration of alternatives."
+        }
+      ]
+    },
+    {
+      "id": "trees",
+      "title": "Trees & BST",
+      "prerequisites": [
+        "recursion",
+        "search"
+      ],
+      "semester": 3,
+      "note": "Trees encode hierarchical relationships. In-order traversal of a valid BST yields sorted keys.",
+      "questions": [
+        {
+          "id": "trees-1",
+          "prompt": "Which traversal of a valid BST yields sorted keys?",
+          "options": [
+            "Preorder",
+            "Level order",
+            "Inorder",
+            "Postorder"
+          ],
+          "correct": 2,
+          "explanation": "Visit left subtree, node, then right subtree."
+        },
+        {
+          "id": "trees-2",
+          "prompt": "A tree with n vertices has how many edges?",
+          "options": [
+            "n",
+            "n−1",
+            "2n",
+            "n²"
+          ],
+          "correct": 1,
+          "explanation": "A connected acyclic graph has n−1 edges."
+        }
+      ]
+    },
+    {
+      "id": "heap",
+      "title": "Heaps & priority queues",
+      "prerequisites": [
+        "trees"
+      ],
+      "semester": 4,
+      "note": "A binary heap maintains a partial order and supports efficient insertion and priority removal.",
+      "questions": [
+        {
+          "id": "heap-1",
+          "prompt": "In a min-heap, what is at the root?",
+          "options": [
+            "Largest key",
+            "Median key",
+            "Smallest key",
+            "Last inserted key always"
+          ],
+          "correct": 2,
+          "explanation": "Heap order keeps the minimum at the root."
+        },
+        {
+          "id": "heap-2",
+          "prompt": "Removing the min of a binary heap typically takes?",
+          "options": [
+            "O(n²)",
+            "O(log n)",
+            "O(n log n)",
+            "O(n) always"
+          ],
+          "correct": 1,
+          "explanation": "Restore order by moving an element down the heap."
+        }
+      ]
+    },
+    {
+      "id": "graphs",
+      "title": "Graphs",
+      "prerequisites": [
+        "stack",
+        "trees"
+      ],
+      "semester": 4,
+      "note": "Represent graph adjacency explicitly. BFS explores layers and DFS explores along paths.",
+      "questions": [
+        {
+          "id": "graphs-1",
+          "prompt": "Shortest path by edge count in an unweighted graph uses?",
+          "options": [
+            "BFS",
+            "DFS always",
+            "Heap sort",
+            "Binary search"
+          ],
+          "correct": 0,
+          "explanation": "BFS visits vertices in increasing distance layers."
+        },
+        {
+          "id": "graphs-2",
+          "prompt": "With adjacency lists, full BFS costs?",
+          "options": [
+            "O(V²E)",
+            "O(V+E)",
+            "O(log V)",
+            "O(1)"
+          ],
+          "correct": 1,
+          "explanation": "Each vertex and adjacency entry is processed a bounded number of times."
+        }
+      ]
+    },
+    {
+      "id": "greedy",
+      "title": "Greedy algorithms",
+      "prerequisites": [
+        "search",
+        "heap"
+      ],
+      "semester": 5,
+      "note": "Choose a locally attractive step only when a proof shows it preserves an optimum.",
+      "questions": [
+        {
+          "id": "greedy-1",
+          "prompt": "For maximum non-overlapping intervals, choose next interval by?",
+          "options": [
+            "Latest start",
+            "Longest duration",
+            "Earliest finish",
+            "Random start"
+          ],
+          "correct": 2,
+          "explanation": "Earliest finish leaves the most room for later intervals."
+        },
+        {
+          "id": "greedy-2",
+          "prompt": "When is a greedy strategy justified?",
+          "options": [
+            "Whenever it is fast",
+            "When correctness can be established for the problem",
+            "When there is no input",
+            "When recursion is forbidden"
+          ],
+          "correct": 1,
+          "explanation": "A local choice needs a correctness argument."
+        }
+      ]
+    },
+    {
+      "id": "dp",
+      "title": "Dynamic programming",
+      "prerequisites": [
+        "recursion",
+        "arrays"
+      ],
+      "semester": 5,
+      "note": "Reuse overlapping subproblem results and define a state transition with base cases.",
+      "questions": [
+        {
+          "id": "dp-1",
+          "prompt": "Memoization primarily avoids?",
+          "options": [
+            "Repeated computation of the same state",
+            "All memory usage",
+            "All comparisons",
+            "Every recursive call"
+          ],
+          "correct": 0,
+          "explanation": "Cached state results can be reused."
+        },
+        {
+          "id": "dp-2",
+          "prompt": "For climbing stairs with moves 1 or 2, recurrence ways(n)?",
+          "options": [
+            "ways(n-1)+ways(n-2)",
+            "ways(n)*2",
+            "n²",
+            "ways(n-3) only"
+          ],
+          "correct": 0,
+          "explanation": "The last move came from one or two steps below."
+        }
+      ]
+    },
+    {
+      "id": "bits",
+      "title": "Bit manipulation",
+      "prerequisites": [
+        "logic"
+      ],
+      "semester": 6,
+      "note": "Use bitwise operations for integer masks. XOR cancels equal values.",
+      "questions": [
+        {
+          "id": "bits-1",
+          "prompt": "For any integer x, x XOR x equals?",
+          "options": [
+            "x",
+            "1",
+            "0",
+            "−1"
+          ],
+          "correct": 2,
+          "explanation": "Identical bits XOR to zero."
+        },
+        {
+          "id": "bits-2",
+          "prompt": "Which operation tests whether bit k is set?",
+          "options": [
+            "x | (1<<k) only",
+            "x & (1<<k)",
+            "x + k",
+            "x / k"
+          ],
+          "correct": 1,
+          "explanation": "Masking isolates bit k."
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "title": "Problem solving & interview practice",
+      "prerequisites": [
+        "graphs",
+        "greedy",
+        "dp",
+        "bits"
+      ],
+      "semester": 7,
+      "note": "Clarify constraints, explain an approach, test boundary cases, and justify complexity.",
+      "questions": [
+        {
+          "id": "design-1",
+          "prompt": "Before choosing an algorithm, what should be established?",
+          "options": [
+            "Input constraints and expected output",
+            "Only variable names",
+            "A random library",
+            "The final runtime without analysis"
+          ],
+          "correct": 0,
+          "explanation": "Constraints determine viable approaches."
+        },
+        {
+          "id": "design-2",
+          "prompt": "Which test helps expose an off-by-one error?",
+          "options": [
+            "Only one large random input",
+            "Boundary cases including empty or smallest valid input",
+            "No tests",
+            "Only average-size cases"
+          ],
+          "correct": 1,
+          "explanation": "Boundary inputs reveal incorrect indexing and termination."
+        }
+      ]
+    }
+  ],
+  "roadmap": [
+    {
+      "semester": 1,
+      "title": "Foundation",
+      "focus": "Programming, communication, Git, basic mathematics",
+      "milestone": "Build and document a small console application"
+    },
+    {
+      "semester": 2,
+      "title": "Core DSA",
+      "focus": "Arrays, sorting, hashing, linked lists",
+      "milestone": "Implement and test a small collection library"
+    },
+    {
+      "semester": 3,
+      "title": "CS fundamentals",
+      "focus": "Stacks, recursion, trees, OOP, DBMS",
+      "milestone": "Build a CRUD application with a relational database"
+    },
+    {
+      "semester": 4,
+      "title": "Development",
+      "focus": "Heaps, graphs, APIs, testing, web development",
+      "milestone": "Deploy a small application with a tested API"
+    },
+    {
+      "semester": 5,
+      "title": "Advanced problem solving",
+      "focus": "Greedy, dynamic programming, operating systems",
+      "milestone": "Compare algorithm implementations and complexity"
+    },
+    {
+      "semester": 6,
+      "title": "Specialization",
+      "focus": "Bit manipulation, networking, chosen career track",
+      "milestone": "Complete a domain-specific portfolio project"
+    },
+    {
+      "semester": 7,
+      "title": "Placement readiness",
+      "focus": "Interview problem solving, resume, mock interviews",
+      "milestone": "Prepare portfolio and practice timed assessments"
+    },
+    {
+      "semester": 8,
+      "title": "Transition to industry",
+      "focus": "Revision, targeted interview prep, project handover",
+      "milestone": "Complete capstone documentation and application tracker"
+    }
+  ]
+}

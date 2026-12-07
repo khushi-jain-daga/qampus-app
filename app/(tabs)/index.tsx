@@ -7,6 +7,7 @@ import {C,s,Card,Muted,H2,Label,Chip,request,type IconName} from "@/components/q
 import {useRole,type Role} from "@/components/qampus-role";
 type Tile={title:string;detail:string;icon:IconName;mode:string};
 const tiles:Tile[]=[
+{title:"Learn & Quest",detail:"DSA, resources, progress & mentor review",icon:"trophy-outline",mode:"learning"},
 {title:"Academic",detail:"Fees, policies & subjects",icon:"school-outline",mode:"knowledge"},
 {title:"Living",detail:"Compare accommodation",icon:"home-outline",mode:"housing"},
 {title:"Assist",detail:"Find university support",icon:"headset-outline",mode:"assist"},
@@ -15,11 +16,11 @@ const tiles:Tile[]=[
 {title:"Documents",detail:"Notice and report tools",icon:"document-text-outline",mode:"documents"},
 {title:"Connect",detail:"Local collaboration demo",icon:"people-outline",mode:"connect"},
 {title:"Spaces",detail:"Static classroom timetable",icon:"business-outline",mode:"rooms"}];
-const roleOrder:Record<Role,string[]>={Student:["knowledge","housing","assist","career","explore","documents","connect","rooms"],Parent:["housing","knowledge","assist","career","explore","documents","connect","rooms"],Faculty:["documents","knowledge","rooms","career","assist","connect","explore","housing"]};
+const roleOrder:Record<Role,string[]>={Student:["learning","knowledge","housing","assist","career","explore","documents","connect","rooms"],Parent:["learning","housing","knowledge","assist","career","explore","documents","connect","rooms"],Faculty:["learning","documents","knowledge","rooms","career","assist","connect","explore","housing"]};
 export default function Dashboard(){
  const router=useRouter();const {role,setRole}=useRole();const [inventory,setInventory]=useState<Record<string,number>|null>(null);
  useEffect(()=>{const c=new AbortController();request<{counts:Record<string,number>}>("/api/knowledge/inventory",undefined,c.signal).then(x=>setInventory(x.counts)).catch(()=>{});return()=>c.abort()},[]);
- function go(mode:string){if(mode==="explore")router.push("/(tabs)/explore");else router.push({pathname:"/services",params:{mode}})}
+ function go(mode:string){if(mode==="learning")router.push("/learning");else if(mode==="explore")router.push("/(tabs)/explore");else router.push({pathname:"/services",params:{mode}})}
  const ordered=[...tiles].sort((a,b)=>{const order=roleOrder[role];const ai=order.indexOf(a.mode),bi=order.indexOf(b.mode);return (ai<0?99:ai)-(bi<0?99:bi)});
  return <SafeAreaView style={s.screen} edges={["top"]}><ScrollView contentContainerStyle={{paddingBottom:30}}>
  <View style={styles.hero}><View style={s.row}><View style={{flex:1}}><Text style={styles.brand}>QAMPUS.</Text><Text style={styles.kicker}>INSTITUTIONAL INTELLIGENCE</Text></View><Pressable accessibilityLabel="Profile and preferences" onPress={()=>router.push("/(tabs)/profile")} style={styles.avatar}><Ionicons name="person-outline" color={C.white} size={22}/></Pressable></View>
