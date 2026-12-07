@@ -1,5 +1,6 @@
 import Constants from "expo-constants";
 import {Platform} from "react-native";
+import * as FS from "expo-file-system/legacy";
 function metroHost(){
  const raw=Constants.expoConfig?.hostUri||Constants.expoGoConfig?.debuggerHost||"";
  try{const hostname=new URL(raw.includes("://")?raw:"http://"+raw).hostname;return /^\d{1,3}(\.\d{1,3}){3}$/.test(hostname)&&!hostname.startsWith("127.")?hostname:""}catch{return ""}
@@ -19,3 +20,13 @@ export function setLocalApiUrl(value:string){
 }
 export function qampusApiUrl(path:string){return QAMPUS_API_URL+(path.startsWith("/")?path:"/"+path)}
 export const qampusApiHeaders:Record<string,string>={"Content-Type":"application/json"};
+
+const backendKey="qampus.backend.v1";
+export async function restoreBackendAddress(){
+ try{let raw:string|null=null;if(Platform.OS==="web"){if(typeof localStorage!=="undefined")raw=localStorage.getItem(backendKey)}else if(FS.documentDirectory){const path=FS.documentDirectory+backendKey;if((await FS.getInfoAsync(path)).exists)raw=await FS.readAsStringAsync(path)}if(raw)setLocalApiUrl(raw)}catch{/* invalid or unavailable saved configuration; use inferred URL */}
+}
+export async function persistBackendAddress(){
+ if(Platform.OS==="web"){if(typeof localStorage!=="undefined")localStorage.setItem(backendKey,QAMPUS_API_URL)}
+ else if(FS.documentDirectory)await FS.writeAsStringAsync(FS.documentDirectory+backendKey,QAMPUS_API_URL);
+ else throw Error("Backend address storage unavailable");
+}
