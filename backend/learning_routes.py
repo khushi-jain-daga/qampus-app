@@ -89,3 +89,25 @@ def links(user=Depends(auth)):
 def revoke(req:Revoke,user=Depends(auth)):
     try:store().revoke(user[0],req.viewer_id);return {"ok":True}
     except LearningError:raise HTTPException(403,"Students only")
+
+class ProjectSubmission(BaseModel):
+    title:str=Field(min_length=5,max_length=100)
+    outcome:str=Field(min_length=20,max_length=500)
+    evidence:str=Field(min_length=8,max_length=300)
+class ProjectReview(BaseModel):
+    decision:str=Field(max_length=12)
+    feedback:str=Field(min_length=10,max_length=500)
+@router.get("/projects/{student_id}")
+def projects(student_id:int,user=Depends(auth)):
+    try:return store().projects(user[0],student_id)
+    except LearningError:raise HTTPException(403,"Student not linked")
+@router.post("/projects")
+def submit_project(req:ProjectSubmission,user=Depends(auth)):
+    if user[0]["role"]!="student":raise HTTPException(403,"Students only")
+    try:return store().submit_project(user[0],req.title,req.outcome,req.evidence)
+    except LearningError as e:raise HTTPException(422,str(e))
+@router.post("/projects/{project_id}/review")
+def review_project(project_id:int,req:ProjectReview,user=Depends(auth)):
+    if user[0]["role"]!="teacher":raise HTTPException(403,"Teachers only")
+    try:return store().review_project(user[0],project_id,req.decision,req.feedback)
+    except LearningError as e:raise HTTPException(403,str(e))
