@@ -3,9 +3,8 @@ All identity and access links are provisioned by an operator locally. No public 
 """
 import argparse, hashlib, hmac, json, secrets, sqlite3, time
 from contextlib import contextmanager
-from datetime import datetime
+from datetime import datetime,timezone,timedelta
 from pathlib import Path
-from zoneinfo import ZoneInfo
 try:
     from .jecrc_knowledge import curriculum
 except ImportError:

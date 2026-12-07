@@ -95,3 +95,6 @@ The seed prints four randomly generated demo passwords once; keep them local. St
 
 ## Dashboard connection troubleshooting
 Open http://127.0.0.1:8000/api/knowledge/inventory directly in your browser. A JSON response containing counts confirms backend endpoint availability. If unavailable, check the backend terminal for startup exceptions. Restart Expo with `$env:EXPO_PUBLIC_QAMPUS_API_URL="http://127.0.0.1:8000"` and `npx expo start --web --port 8081 --clear`. Desktop navigation uses a left rail; phone uses bottom tabs. Preserve local app.json changes. Use only fictional protected learning accounts.
+
+## Mobile connection fix
+Use `ipconfig` on the laptop and find the Wi-Fi adapter IPv4, not the example address 192.168.1.5. Start backend with learning demo disabled and `--host 0.0.0.0` on trusted private Wi-Fi only. Open `http://YOUR_IPV4:8000/api/health` in the phone browser first. In QAMPUS Profile, enter the actual `http://YOUR_IPV4:8000` and Save & test connection. Session-only setting. Protected learning access remains laptop-loopback only. No need to install new packages for this update.
