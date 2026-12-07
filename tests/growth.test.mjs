@@ -12,3 +12,8 @@ import {readFileSync} from "node:fs";
 const network=JSON.parse(readFileSync(new URL("../constants/jecrc-network.json",import.meta.url),"utf8"));
 test("JECRC network has unique IDs and source URLs",()=>{assert.equal(new Set(network.map(x=>x.id)).size,network.length);assert.equal(new Set(network.map(x=>x.url)).size,network.length);assert.ok(network.length>=24);for(const x of network){assert.ok(x.name&&x.description&&x.tags&&x.reviewed);const u=new URL(x.url);assert.equal(u.protocol,"https:");assert.ok(/(^|\.)linkedin\.com$|(^|\.)jecrcuniversity\.edu\.in$/.test(u.hostname))}});
 test("JECRC leadership links are present",()=>{assert.ok(network.some(x=>x.id==="arpit"&&x.url.endsWith("/arpitjecrc")));assert.ok(network.some(x=>x.id==="dheemant"&&x.url.endsWith("/dheemantagrawal")))});
+
+import {journeyTracks,journeySteps} from "../components/growth-engine.ts";
+const growthCatalog=JSON.parse(readFileSync(new URL("../constants/growth-catalog.json",import.meta.url),"utf8"));
+test("all five journey tracks cover eight semesters and link to existing skills",()=>{assert.equal(journeyTracks.length,5);for(const track of journeyTracks){const rows=journeySteps(track);assert.deepEqual(rows.map(x=>x.semester),[1,2,3,4,5,6,7,8]);assert.ok(rows.every(x=>growthCatalog.skills.some(s=>s.id===x.skill)&&x.goal.length>0))}});
+test("unknown journey tracks have a safe software fallback",()=>assert.deepEqual(journeySteps("unknown"),journeySteps("Software")));
