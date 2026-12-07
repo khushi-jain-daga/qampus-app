@@ -1,0 +1,280 @@
+{
+  "calendarSource": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf",
+  "calendarScope": "2026–27 common semester scheme, excluding School of Law after first year and separate annual BPT scheme. Signed 6 Aug 2026; subject to revision.",
+  "dates": [
+    {
+      "id": "practicals",
+      "title": "Practical exams / preparatory leave",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "kind": "Academic",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "class-end",
+      "title": "Class work ends",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "kind": "Academic",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "odd-exams",
+      "title": "End-semester exams",
+      "start": "2026-12-15",
+      "end": "2026-12-30",
+      "kind": "Exam",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "convocation",
+      "title": "10th Convocation",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "kind": "Campus",
+      "url": "https://convocation.jecrcuniversity.edu.in/"
+    },
+    {
+      "id": "winter",
+      "title": "Winter break",
+      "start": "2026-12-31",
+      "end": "2027-01-17",
+      "kind": "Holiday",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "supplementary",
+      "title": "Supplementary exams",
+      "start": "2026-12-31",
+      "end": "2027-01-16",
+      "kind": "Exam",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "registration",
+      "title": "Even-semester registration",
+      "start": "2027-01-18",
+      "end": "2027-01-20",
+      "kind": "Academic",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "semester",
+      "title": "Even semester begins",
+      "start": "2027-01-18",
+      "end": "2027-01-18",
+      "kind": "Academic",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "results",
+      "title": "Odd-semester result declaration",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "kind": "Academic",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "mapping",
+      "title": "Subject change / mapping deadline",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "kind": "Academic",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "first",
+      "title": "First in-semester exam",
+      "start": "2027-02-22",
+      "end": "2027-02-27",
+      "kind": "Exam",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "rhythm",
+      "title": "Annual fest Rhythm",
+      "start": "2027-03-04",
+      "end": "2027-03-06",
+      "kind": "Campus",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "holi",
+      "title": "Holi break",
+      "start": "2027-03-20",
+      "end": "2027-03-23",
+      "kind": "Holiday",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "second",
+      "title": "Second in-semester exam",
+      "start": "2027-04-26",
+      "end": "2027-05-01",
+      "kind": "Exam",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "third",
+      "title": "Third in-semester exam",
+      "start": "2027-05-10",
+      "end": "2027-05-14",
+      "kind": "Exam",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "even-practicals",
+      "title": "Practical exams / preparatory leave",
+      "start": "2027-05-18",
+      "end": "2027-05-29",
+      "kind": "Exam",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "even-class-end",
+      "title": "Class work ends",
+      "start": "2027-05-26",
+      "end": "2027-05-26",
+      "kind": "Academic",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "even-exams",
+      "title": "End-semester exams",
+      "start": "2027-05-31",
+      "end": "2027-06-16",
+      "kind": "Exam",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "even-supplementary",
+      "title": "Supplementary exams",
+      "start": "2027-06-17",
+      "end": "2027-07-03",
+      "kind": "Exam",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "summer",
+      "title": "Summer break / summer semester",
+      "start": "2027-06-17",
+      "end": "2027-08-11",
+      "kind": "Holiday",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "even-results",
+      "title": "Even-semester result declaration",
+      "start": "2027-07-12",
+      "end": "2027-07-12",
+      "kind": "Academic",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    },
+    {
+      "id": "next-semester",
+      "title": "Next semester begins",
+      "start": "2027-08-17",
+      "end": "2027-08-17",
+      "kind": "Academic",
+      "url": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/08/Academic-Calendar-2026-27.pdf"
+    }
+  ],
+  "stories": [
+    {
+      "id": "rhythm26",
+      "title": "JU Rhythm 2026",
+      "kind": "Culture",
+      "date": "25–27 February 2026 · past festival",
+      "description": "Music, technology, sports and student-led creativity.",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/3.png",
+      "url": "https://jecrcuniversity.edu.in/life-at-ju/"
+    },
+    {
+      "id": "makers",
+      "title": "JU Makerspace",
+      "kind": "Innovation",
+      "date": "Archive · workshop dates vary",
+      "description": "Hands-on robotics, Arduino and prototype showcases.",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2025/06/IMG_7960-scaled.jpg",
+      "url": "https://jecrcuniversity.edu.in/maker-space/"
+    },
+    {
+      "id": "wow",
+      "title": "Wonder of Words",
+      "kind": "Culture",
+      "date": "12–14 February 2026 · past edition",
+      "description": "Literary festival and writing workshops. Photo from an earlier edition.",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2023/02/wow1.jpg",
+      "url": "https://jecrcuniversity.edu.in/life-at-ju/"
+    },
+    {
+      "id": "freshers",
+      "title": "Freshers’ Evening",
+      "kind": "Culture",
+      "date": "October 2025 · archive",
+      "description": "Celebrating student talent and welcoming new batches.",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/IMG_0945-scaled.jpg",
+      "url": "https://jecrcuniversity.edu.in/life-at-ju/"
+    },
+    {
+      "id": "homecoming",
+      "title": "JU Homecoming",
+      "kind": "Sports",
+      "date": "Archive · next date not announced",
+      "description": "Team sports, competition and campus community.",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/IMG_7750-scaled.jpg",
+      "url": "https://jecrcuniversity.edu.in/life-at-ju/"
+    }
+  ],
+  "workshops": [
+    {
+      "id": "codeathon",
+      "title": "CodeAthon & Quizathon",
+      "kind": "Coding",
+      "status": "Monthly challenges; confirm next session",
+      "url": "https://jecrcuniversity.edu.in/coding-eco-system-in-jecrc-university/"
+    },
+    {
+      "id": "forge",
+      "title": "FORGE Labs",
+      "kind": "Robotics",
+      "status": "Peer-led training; next date unconfirmed",
+      "url": "https://jecrcuniversity.edu.in/maker-space/"
+    },
+    {
+      "id": "buildwith",
+      "title": "Build With Us",
+      "kind": "Engineering",
+      "status": "Workshop series; check organizer",
+      "url": "https://jecrcuniversity.edu.in/maker-space/"
+    },
+    {
+      "id": "summer",
+      "title": "Summer with Makerspace",
+      "kind": "Technology",
+      "status": "Recurring learning initiative; date unconfirmed",
+      "url": "https://jecrcuniversity.edu.in/maker-space/"
+    },
+    {
+      "id": "jic",
+      "title": "Startup mentoring",
+      "kind": "Entrepreneurship",
+      "status": "Ask JIC about available sessions",
+      "url": "https://jecrcincubation.com/"
+    },
+    {
+      "id": "conference",
+      "title": "Research conferences",
+      "kind": "Research",
+      "status": "Official portal; check upcoming schedule",
+      "url": "https://conference.jecrcuniversity.edu.in/"
+    },
+    {
+      "id": "clubs",
+      "title": "Club meetings",
+      "kind": "Community",
+      "status": "Contact relevant community for meeting schedule",
+      "url": "https://jecrcuniversity.edu.in/clubs-communities/"
+    }
+  ]
+}
