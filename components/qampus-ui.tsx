@@ -3,7 +3,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { ActivityIndicator, Alert, Linking, Pressable, StyleSheet, Text, View, type ViewStyle } from "react-native";
 import { qampusApiHeaders, qampusApiUrl } from "@/constants/api";
 
-export const C={navy:"#E6BF68",navy2:"#29251E",ink:"#F8F6F2",muted:"#B4B6BD",bg:"#0A0A0A",white:"#181818",line:"#32353A",gold:"#E6BF68",goldLight:"#393125",green:"#75D5AD",red:"#F19A91"};
+export const C={navy:"#E8C58B",navy2:"#273449",ink:"#F7F4ED",muted:"#B4C0D0",bg:"#101724",white:"#192537",line:"#344358",gold:"#E8C58B",goldLight:"#3D352A",green:"#81D8B0",red:"#F4A6A9"};
 export type IconName=React.ComponentProps<typeof Ionicons>["name"];
 export type Source={id?:string;title?:string;url?:string;status?:string;reviewed_on?:string;page?:number;branch?:string;published?:string;deadline?:string};
 export type RecordItem={id:string;title?:string;programme?:string;name?:string;summary?:string;session?:string;status?:string;annual?:number;one_time?:number|null;duration_options?:number[];source?:Source;value?:{category?:string;building?:string|null;address?:string;map_url?:string;office?:string;email?:string|null;phone?:string|null;steps?:string[];included?:string;electricity?:string;kind?:string;tags?:string[]}};
