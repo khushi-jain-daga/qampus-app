@@ -1,0 +1,49 @@
+name: QAMPUS Android APK
+on:
+  push:
+    branches: [major-project-v2]
+    paths:
+      - '.github/workflows/android-apk.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      CI: "true"
+      EXPO_NO_TELEMETRY: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: android-actions/setup-android@v3
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npx expo prebuild --platform android --clean --no-install
+      - run: node scripts/configure-android-demo.mjs
+      - name: Build standalone bundled APK
+        working-directory: android
+        run: ./gradlew :app:assembleRelease --no-daemon
+      - name: Verify APK and record SHA-256
+        shell: bash
+        run: |
+          mkdir -p distribution
+          cp android/app/build/outputs/apk/release/app-release.apk distribution/QAMPUS-Android.apk
+          signer="$(find "$ANDROID_HOME/build-tools" -name apksigner -type f | sort -V | tail -1)"
+          "$signer" verify --verbose --print-certs distribution/QAMPUS-Android.apk
+          cd distribution
+          sha256sum QAMPUS-Android.apk > SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: QAMPUS-Android-installation
+          path: distribution/
+          if-no-files-found: error
+          retention-days: 14
