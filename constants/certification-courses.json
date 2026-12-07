@@ -7,7 +7,12 @@
     "level": "Beginner",
     "url": "https://cs50.harvard.edu/x/",
     "source": "https://cs50.harvard.edu/x/certificate/",
-    "credential": "Free CS50 certificate after required work; paid edX verification optional"
+    "credential": "Free CS50 certificate after required work; paid edX verification optional",
+    "certificate": "CS50 Certificate – Introduction to Computer Science",
+    "duration": "11 weeks of material",
+    "cost": "Free certificate",
+    "topics": "C, Python, SQL, algorithms, web development",
+    "requirements": "Ten problem sets and final project; meet the course passing requirements."
   },
   {
     "id": "cs50p",
@@ -16,8 +21,13 @@
     "category": "Programming",
     "level": "Beginner",
     "url": "https://cs50.harvard.edu/python/",
-    "source": "https://cs50.harvard.edu/python/faqs/",
-    "credential": "Free CS50 certificate after meeting completion requirements"
+    "source": "https://cs50.harvard.edu/python/certificate/",
+    "credential": "Free CS50 certificate after meeting completion requirements",
+    "certificate": "CS50 Certificate – Introduction to Programming with Python",
+    "duration": "10 weeks of material",
+    "cost": "Free certificate",
+    "topics": "Python, functions, exceptions, file I/O, testing",
+    "requirements": "Score at least 70% on each required problem and final project."
   },
   {
     "id": "cs50w",
@@ -26,8 +36,13 @@
     "category": "Web development",
     "level": "Intermediate",
     "url": "https://cs50.harvard.edu/web/",
-    "source": "https://cs50.harvard.edu/web/faqs/",
-    "credential": "Free CS50 certificate after completing required projects"
+    "source": "https://cs50.harvard.edu/web/certificate/",
+    "credential": "Free CS50 certificate after completing required projects",
+    "certificate": "CS50 Certificate – Web Programming with Python and JavaScript",
+    "duration": "9 weeks of material",
+    "cost": "Free certificate",
+    "topics": "Django, JavaScript, SQL, APIs, testing",
+    "requirements": "Complete and pass the required course projects and final project."
   },
   {
     "id": "cs50ai",
@@ -36,8 +51,13 @@
     "category": "AI & data",
     "level": "Advanced",
     "url": "https://cs50.harvard.edu/ai/",
-    "source": "https://cs50.harvard.edu/x/courses/",
-    "credential": "Free CS50 certificate route; confirm current course requirements"
+    "source": "https://cs50.harvard.edu/ai/certificate/",
+    "credential": "Free CS50 certificate route; confirm current course requirements",
+    "certificate": "CS50 Certificate – Introduction to Artificial Intelligence with Python",
+    "duration": "Self-paced",
+    "cost": "Free certificate",
+    "topics": "Search, knowledge, uncertainty, optimization, learning",
+    "requirements": "Complete all required projects and meet the published passing requirements."
   },
   {
     "id": "cs50sql",
@@ -46,8 +66,13 @@
     "category": "Databases",
     "level": "Beginner",
     "url": "https://cs50.harvard.edu/sql/",
-    "source": "https://cs50.harvard.edu/x/courses/",
-    "credential": "Free CS50 certificate route; confirm current course requirements"
+    "source": "https://cs50.harvard.edu/sql/certificate/",
+    "credential": "Free CS50 certificate route; confirm current course requirements",
+    "certificate": "CS50 Certificate – Introduction to Databases with SQL",
+    "duration": "Self-paced",
+    "cost": "Free certificate",
+    "topics": "Queries, joins, schema design, indexes",
+    "requirements": "Pass required problem sets and final project."
   },
   {
     "id": "fcc-web",
@@ -55,9 +80,14 @@
     "provider": "freeCodeCamp",
     "category": "Web development",
     "level": "Beginner",
-    "url": "https://www.freecodecamp.org/learn/",
+    "url": "https://www.freecodecamp.org/news/freecodecamps-new-responsive-web-design-certification-is-now-live",
     "source": "https://www.freecodecamp.org/news/freecodecamps-new-responsive-web-design-certification-is-now-live",
-    "credential": "Free provider certification; complete required work and exam"
+    "credential": "Free provider certification; complete required work and exam",
+    "certificate": "Responsive Web Design Certification",
+    "duration": "Self-paced",
+    "cost": "Free certification",
+    "topics": "HTML, CSS, accessibility, responsive layouts",
+    "requirements": "Complete required curriculum work and provider certification exam."
   },
   {
     "id": "fcc-js",
@@ -65,9 +95,14 @@
     "provider": "freeCodeCamp",
     "category": "Programming",
     "level": "Intermediate",
-    "url": "https://www.freecodecamp.org/learn/",
+    "url": "https://www.freecodecamp.org/news/freecodecamps-new-javascript-certification-is-now-live",
     "source": "https://www.freecodecamp.org/news/freecodecamps-new-javascript-certification-is-now-live",
-    "credential": "Free provider certification; exam uses desktop app"
+    "credential": "Free provider certification; exam uses desktop app",
+    "certificate": "JavaScript Certification",
+    "duration": "Self-paced",
+    "cost": "Free certification",
+    "topics": "JavaScript, logic, algorithms, interactive pages",
+    "requirements": "Complete required coursework and certification exam; desktop exam software required."
   },
   {
     "id": "fcc-db",
@@ -75,9 +110,14 @@
     "provider": "freeCodeCamp",
     "category": "Databases",
     "level": "Intermediate",
-    "url": "https://www.freecodecamp.org/learn/",
+    "url": "https://www.freecodecamp.org/news/freecodecamps-new-relational-databases-certification-is-now-live",
     "source": "https://www.freecodecamp.org/news/freecodecamps-new-relational-databases-certification-is-now-live",
-    "credential": "Free provider certification; complete required work and exam"
+    "credential": "Free provider certification; complete required work and exam",
+    "certificate": "Relational Databases Certification",
+    "duration": "Self-paced",
+    "cost": "Free certification",
+    "topics": "SQL, PostgreSQL, relational schemas, Bash",
+    "requirements": "Complete required coursework and certification exam."
   },
   {
     "id": "nptel",
@@ -87,6 +127,11 @@
     "level": "Various",
     "url": "https://nptel.ac.in/semester",
     "source": "https://nptel.ac.in/aboutus",
-    "credential": "Free learning; optional paid proctored certification exam. Select an active course and check its registration dates and eligibility."
+    "credential": "Free learning; optional paid proctored certification exam. Select an active course and check its registration dates and eligibility.",
+    "certificate": "Varies by individual NPTEL course",
+    "duration": "Course-specific",
+    "cost": "Paid exam",
+    "topics": "Engineering, sciences, management and more",
+    "requirements": "Choose a currently offered course and check its exam fee, dates and passing criteria."
   }
 ]
