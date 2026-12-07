@@ -1,10 +1,10 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { View, Text, StyleSheet, TouchableOpacity, ScrollView, ImageBackground, Dimensions, Image, Modal } from 'react-native';
+import { View, Text, StyleSheet, TouchableOpacity, ScrollView, ImageBackground, useWindowDimensions, Image, Modal } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
-import { useLocalSearchParams } from 'expo-router';
+import { useLocalSearchParams, useRouter } from 'expo-router';
 
-const { width, height } = Dimensions.get('window');
+
 
 // 1. SPATIAL GEOGRAPHY DATA STRUCTURE
 // Illustrative image-relative pins; no surveyed coordinates or routes.
@@ -70,6 +70,8 @@ const MAP_PINS = [
 ];
 
 export default function ExploreScreen() {
+  const router=useRouter();
+  const {width,height}=useWindowDimensions();
   const params=useLocalSearchParams<{scene?:string}>();
   const [viewMode, setViewMode] = useState<'MAP' | '360'>('MAP');
   const [activeSubLoc, setActiveSubLoc] = useState<any>(null);
@@ -82,11 +84,12 @@ export default function ExploreScreen() {
   useEffect(() => {
     if (viewMode === 'MAP') {
       // Small timeout allows the UI container to calculate its dimensions before animating
-      setTimeout(() => {
+      const timer=setTimeout(() => {
         // Smoothly pans right down to the Main Gate focus area on startup
         verticalScrollRef.current?.scrollTo({ y: 400, animated: true });
         horizontalScrollRef.current?.scrollTo({ x: 120, animated: true });
       }, 350);
+      return ()=>clearTimeout(timer);
     }
   }, [viewMode]);
 
@@ -150,9 +153,9 @@ export default function ExploreScreen() {
           </ScrollView>
 
           {/* Persistent Top Title HUD */}
-          <LinearGradient colors={['rgba(0,0,0,0.85)', 'transparent']} style={styles.topGradient}>
+          <LinearGradient pointerEvents="box-none" colors={['rgba(0,0,0,0.9)', 'transparent']} style={styles.topGradient}>
             <Text style={styles.headerTitle}>JECRC Campus Hub</Text>
-            <Text style={styles.headerSubtitle}>Drag to explore campus • Illustrative map</Text>
+            <Text style={styles.headerSubtitle}>Drag the aerial map or choose a location</Text><View style={{flexDirection:"row",gap:8,marginTop:10,flexWrap:"wrap"}}><TouchableOpacity style={styles.backButton} onPress={()=>setSelectedGroup(MAP_PINS[0])}><Text style={styles.backText}>Main gate</Text></TouchableOpacity><TouchableOpacity style={styles.backButton} onPress={()=>router.push("/campus-directory")}><Text style={styles.backText}>Directory</Text></TouchableOpacity><TouchableOpacity style={styles.backButton} onPress={()=>router.push("/missions")}><Text style={styles.backText}>Missions</Text></TouchableOpacity></View><ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{gap:7,paddingTop:9}}>{MAP_PINS.map(p=><TouchableOpacity key={p.id} onPress={()=>setSelectedGroup(p)} style={{padding:9,borderRadius:10,backgroundColor:"#181818",borderWidth:1,borderColor:"#52452A"}}><Text style={{color:"#FFF",fontSize:12}}>{p.name}</Text></TouchableOpacity>)}</ScrollView><Text style={{color:"#DDD",fontSize:10,marginTop:6}}>Illustrative image pins · not surveyed directions</Text>
           </LinearGradient>
         </View>
       )}
@@ -160,7 +163,7 @@ export default function ExploreScreen() {
       {/* ========================================= */}
       {/* BUILDING LOCATIONS BOTTOM SHEET INTERFACE */}
       {/* ========================================= */}
-      <Modal visible={!!selectedGroup} transparent={true} animationType="slide">
+      <Modal visible={!!selectedGroup} transparent={true} animationType="slide" onRequestClose={()=>setSelectedGroup(null)}>
         <View style={styles.modalOverlay}>
           <View style={styles.modalContent}>
             <View style={styles.modalHeader}>
@@ -199,7 +202,7 @@ export default function ExploreScreen() {
         <View style={StyleSheet.absoluteFillObject}>
           
           <ScrollView horizontal showsHorizontalScrollIndicator={false} bounces={false}>
-            <ImageBackground source={activeSubLoc.img} style={styles.panoramaImage} resizeMode="cover">
+            <ImageBackground source={activeSubLoc.img} style={[styles.panoramaImage,{height:height,width:width*3.6}]} resizeMode="cover">
                <View style={styles.panoramaHotspot}>
                  <Ionicons name="sparkles" size={20} color="#D4AF37" />
                  <Text style={styles.hotspotText}>{activeSubLoc.name}</Text>
@@ -231,7 +234,7 @@ const styles = StyleSheet.create({
   pinText: { color: '#FFF', fontSize: 11, fontWeight: '700', letterSpacing: 0.2 },
   
   // --- HUD HEADERS ---
-  topGradient: { position: 'absolute', top: 0, width: '100%', padding: 25, paddingTop: 55, zIndex: 20 },
+  topGradient: { position: 'absolute', top: 0, width: '100%', padding: 25, paddingTop: 20, zIndex: 20 },
   headerTitle: { color: '#FFF', fontSize: 26, fontWeight: '900', letterSpacing: 0.3 },
   headerSubtitle: { color: '#D4AF37', fontSize: 13, fontWeight: '600', marginTop: 3 },
   
@@ -251,7 +254,7 @@ const styles = StyleSheet.create({
   modalItemText: { color: '#EEE', fontSize: 15, fontWeight: '700', marginLeft: 14 },
 
   // --- PANORAMIC 360 IMMERSIVE HUD ---
-  panoramaImage: { height: height, width: width * 3.6, justifyContent: 'center', alignItems: 'center' },
+  panoramaImage: { justifyContent: 'center', alignItems: 'center' },
   panoramaHotspot: { backgroundColor: 'rgba(0,0,0,0.75)', paddingHorizontal: 16, paddingVertical: 12, borderRadius: 30, flexDirection: 'row', alignItems: 'center', borderWidth: 1, borderColor: '#D4AF37' },
   hotspotText: { color: '#FFF', marginLeft: 10, fontWeight: '800', fontSize: 15, letterSpacing: 0.3 }
 });

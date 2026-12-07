@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fact-053",
+    "title": "On-campus AC three-seated single-occupancy category",
+    "gender": "unspecified",
+    "location": "on-campus",
+    "price": 177000,
+    "first": 108000,
+    "second": 69000,
+    "electricity": "not specified",
+    "description": "Published accommodation fee; additional charges may apply.",
+    "url": "https://jecrcuniversity.edu.in/hostel-transportation-fee/"
+  },
+  {
+    "id": "fact-054",
+    "title": "On-campus non-AC three-seated single-occupancy category",
+    "gender": "unspecified",
+    "location": "on-campus",
+    "price": 147000,
+    "first": 90000,
+    "second": 57000,
+    "electricity": "not specified",
+    "description": "Published accommodation fee; additional charges may apply.",
+    "url": "https://jecrcuniversity.edu.in/hostel-transportation-fee/"
+  },
+  {
+    "id": "fact-055",
+    "title": "On-campus non-AC four-seated single-occupancy category",
+    "gender": "unspecified",
+    "location": "on-campus",
+    "price": 132000,
+    "first": 81000,
+    "second": 51000,
+    "electricity": "not specified",
+    "description": "Published accommodation fee; additional charges may apply.",
+    "url": "https://jecrcuniversity.edu.in/hostel-transportation-fee/"
+  },
+  {
+    "id": "fact-062",
+    "title": "Green Meadows boys double approved hostel fee",
+    "gender": "boys",
+    "location": "approved off-campus",
+    "price": 155000,
+    "first": 93000,
+    "second": 62000,
+    "electricity": "extra",
+    "description": "Typically accommodation, maintenance, mess and bus; confirm category-specific inclusions.",
+    "url": "https://jecrcuniversity.edu.in/jecrc-hostels/"
+  },
+  {
+    "id": "fact-063",
+    "title": "Seasons Park girls double approved hostel fee",
+    "gender": "girls",
+    "location": "approved off-campus",
+    "price": 165000,
+    "first": 99000,
+    "second": 66000,
+    "electricity": "extra",
+    "description": "Typically accommodation, maintenance, mess and bus; confirm category-specific inclusions.",
+    "url": "https://jecrcuniversity.edu.in/jecrc-hostels/"
+  },
+  {
+    "id": "fact-064",
+    "title": "Seasons Park girls triple approved hostel fee",
+    "gender": "girls",
+    "location": "approved off-campus",
+    "price": 150000,
+    "first": 90000,
+    "second": 60000,
+    "electricity": "extra",
+    "description": "Typically accommodation, maintenance, mess and bus; confirm category-specific inclusions.",
+    "url": "https://jecrcuniversity.edu.in/jecrc-hostels/"
+  },
+  {
+    "id": "fact-065",
+    "title": "Dreamers Nest girls double approved hostel fee",
+    "gender": "girls",
+    "location": "approved off-campus",
+    "price": 150000,
+    "first": 90000,
+    "second": 60000,
+    "electricity": "extra",
+    "description": "Typically accommodation, maintenance, mess and bus; confirm category-specific inclusions.",
+    "url": "https://jecrcuniversity.edu.in/jecrc-hostels/"
+  },
+  {
+    "id": "fact-066",
+    "title": "Dreamers Nest girls triple approved hostel fee",
+    "gender": "girls",
+    "location": "approved off-campus",
+    "price": 140000,
+    "first": 84000,
+    "second": 56000,
+    "electricity": "extra",
+    "description": "Typically accommodation, maintenance, mess and bus; confirm category-specific inclusions.",
+    "url": "https://jecrcuniversity.edu.in/jecrc-hostels/"
+  },
+  {
+    "id": "fact-067",
+    "title": "Shree Ram girls double approved hostel fee",
+    "gender": "girls",
+    "location": "approved off-campus",
+    "price": 160000,
+    "first": 96000,
+    "second": 64000,
+    "electricity": "extra",
+    "description": "Typically accommodation, maintenance, mess and bus; confirm category-specific inclusions.",
+    "url": "https://jecrcuniversity.edu.in/jecrc-hostels/"
+  },
+  {
+    "id": "fact-068",
+    "title": "Shree Ram girls triple approved hostel fee",
+    "gender": "girls",
+    "location": "approved off-campus",
+    "price": 145000,
+    "first": 87000,
+    "second": 58000,
+    "electricity": "extra",
+    "description": "Typically accommodation, maintenance, mess and bus; confirm category-specific inclusions.",
+    "url": "https://jecrcuniversity.edu.in/jecrc-hostels/"
+  }
+]
