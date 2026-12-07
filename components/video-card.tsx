@@ -1,0 +1,11 @@
+import React,{useState} from "react";
+import {Platform,View,Text,Pressable,Image} from "react-native";
+import {WebView} from "react-native-webview";
+import {Ionicons} from "@expo/vector-icons";
+import {C,s,Card,H2,Label,Muted,Button,openExternal} from "@/components/qampus-ui";
+export default function VideoCard({id,title,provider}:{id:string;title:string;provider:string}){
+ const [play,setPlay]=useState(false);
+ if(!/^[A-Za-z0-9_-]{11}$/.test(id))return null;
+ const watch="https://www.youtube.com/watch?v="+id,embed="https://www.youtube-nocookie.com/embed/"+id+"?playsinline=1&rel=0";
+ return <Card style={{padding:12}}><View style={{aspectRatio:16/9,backgroundColor:"#242424",borderRadius:12,overflow:"hidden"}}>{!play?<Pressable accessibilityRole="button" accessibilityLabel={"Play "+title} onPress={()=>setPlay(true)} style={{flex:1,justifyContent:"center",alignItems:"center"}}><Image source={{uri:"https://i.ytimg.com/vi/"+id+"/hqdefault.jpg"}} style={{position:"absolute",width:"100%",height:"100%"}} resizeMode="cover"/><View style={{backgroundColor:"#B52D38",borderRadius:28,padding:12}}><Ionicons name="play" color="#FFF" size={30}/></View></Pressable>:Platform.OS==="web"?React.createElement("iframe",{src:embed,title,allow:"encrypted-media; picture-in-picture; fullscreen",allowFullScreen:true,referrerPolicy:"strict-origin-when-cross-origin",style:{width:"100%",height:"100%",border:0}}):<WebView source={{uri:embed}} allowsFullscreenVideo allowsInlineMediaPlayback javaScriptEnabled originWhitelist={["https://www.youtube-nocookie.com","https://www.youtube.com"]} onShouldStartLoadWithRequest={r=>r.url.startsWith("https://www.youtube-nocookie.com/")||r.url.startsWith("https://www.youtube.com/")||r.url==="about:blank"} style={{backgroundColor:"#141414",flex:1}}/>}</View><Label>{provider.toUpperCase()}</Label><H2>{title}</H2><View style={s.row}><View style={{flex:1}}><Button title="Watch on YouTube" secondary onPress={()=>openExternal(watch)}/></View>{play&&<Pressable accessibilityRole="button" onPress={()=>setPlay(false)}><Text style={{color:C.gold,padding:10}}>Close player</Text></Pressable>}</View><Muted>Original provider video. Internet required; if embedded playback is unavailable, open YouTube.</Muted></Card>
+}
