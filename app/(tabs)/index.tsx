@@ -190,6 +190,10 @@ export default function AdvancedDashboard() {
           <Text style={{color:"#D4AF37",marginTop:10}}>Open workspace →</Text>
         </TouchableOpacity>
 
+        <TouchableOpacity style={{margin:16,padding:18,borderRadius:16,backgroundColor:"#192437",borderColor:"#D4AF37",borderWidth:1}} onPress={()=>Linking.openURL(qampusApiUrl("/knowledge-workspace")).catch(()=>Alert.alert("Connection error","Start the QAMPUS 2.2 backend and try again."))}>
+          <Text style={{color:"#D4AF37",fontSize:18,fontWeight:"bold"}}>JECRC Knowledge Engine</Text>
+          <Text style={{color:"#ddd",marginTop:6}}>Explore official-source information and compare academic costs.</Text>
+        </TouchableOpacity>
         {/* NOTIFICATION BULLETIN CARD - LINKED TO UNIVERSITY PORTAL */}
         <View style={styles.newsSection}>
           <TouchableOpacity

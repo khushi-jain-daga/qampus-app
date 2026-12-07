@@ -1,0 +1,1538 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-07",
+  "method": "Curated structured records from publicly indexed university pages. Cached snapshots may be stale. No login or private records.",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://jecrcuniversity.edu.in/",
+      "title": "University overview",
+      "category": "university",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "disclosure",
+      "url": "https://jecrcuniversity.edu.in/public-self-disclosure/",
+      "title": "Public self-disclosure",
+      "category": "governance",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "mandatory",
+      "url": "https://jecrcuniversity.edu.in/mandatory-disclosure/",
+      "title": "Mandatory disclosures",
+      "category": "governance",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "calendar",
+      "url": "https://jecrcuniversity.edu.in/academic-calendar/",
+      "title": "Academic calendar",
+      "category": "academics",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "downloads",
+      "url": "https://jecrcuniversity.edu.in/downloads/",
+      "title": "Official downloads",
+      "category": "academics",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "fee",
+      "url": "https://jecrcuniversity.edu.in/fee/",
+      "title": "Programme fee schedule 2026–27",
+      "category": "finance",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "scholarship",
+      "url": "https://jecrcuniversity.edu.in/scholarship/",
+      "title": "Scholarship policy",
+      "category": "finance",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "courses",
+      "url": "https://jecrcuniversity.edu.in/courses/",
+      "title": "Programme directory",
+      "category": "academics",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "engineering",
+      "url": "https://jecrcuniversity.edu.in/program/school-of-engineering-technology/",
+      "title": "Engineering school",
+      "category": "academics",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "admission",
+      "url": "https://jecrcuniversity.edu.in/important-instructions-students-of-application-and-admission/",
+      "title": "Admission instructions",
+      "category": "admission",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "faq",
+      "url": "https://jecrcuniversity.edu.in/faq/",
+      "title": "University FAQs",
+      "category": "university",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "hostels",
+      "url": "https://jecrcuniversity.edu.in/jecrc-hostels/",
+      "title": "Hostel directory",
+      "category": "residential",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "hostelrules",
+      "url": "https://jecrcuniversity.edu.in/hostel-facility/",
+      "title": "Hostel regulations",
+      "category": "residential",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "transport",
+      "url": "https://jecrcuniversity.edu.in/hostel-transportation-fee/",
+      "title": "Hostel and transport fees",
+      "category": "residential",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "library",
+      "url": "https://jecrcuniversity.edu.in/central-library/",
+      "title": "Library resources",
+      "category": "research",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "research",
+      "url": "https://jecrcuniversity.edu.in/research-at-jecrc-university/",
+      "title": "Research facilities",
+      "category": "research",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "clubs",
+      "url": "https://jecrcuniversity.edu.in/clubs-communities/",
+      "title": "Clubs and communities",
+      "category": "campus_life",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "students",
+      "url": "https://jecrcuniversity.edu.in/students/",
+      "title": "Student activities and facilities",
+      "category": "campus_life",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "life",
+      "url": "https://jecrcuniversity.edu.in/life-at-ju/",
+      "title": "Campus life",
+      "category": "campus_life",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "maker",
+      "url": "https://jecrcuniversity.edu.in/maker-space/",
+      "title": "Makerspace",
+      "category": "innovation",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "placements",
+      "url": "https://jecrcuniversity.edu.in/placements/",
+      "title": "Training and placement",
+      "category": "careers",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "partners",
+      "url": "https://jecrcuniversity.edu.in/corporate-connections-jecrc-university/",
+      "title": "Corporate connections",
+      "category": "careers",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "contact",
+      "url": "https://jecrcuniversity.edu.in/contact-us/",
+      "title": "Institutional contacts",
+      "category": "support",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "support",
+      "url": "https://sws.jecrcuniversity.edu.in/",
+      "title": "Single Window support portal",
+      "category": "support",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "convocation",
+      "url": "https://convocation.jecrcuniversity.edu.in/",
+      "title": "Convocation portal (conflicting cached versions; verify live)",
+      "category": "events",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "conflicting_snapshot",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "application",
+      "url": "https://jecrcuapplication.jecrcuniversity.edu.in/",
+      "title": "Admission application portal",
+      "category": "admission",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "careers",
+      "url": "https://jecrcuniversity.edu.in/careers/",
+      "title": "Institutional recruitment",
+      "category": "careers",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public landing page",
+      "status": "discovered",
+      "note": "Web-indexed source reviewed; not a live crawl."
+    }
+  ],
+  "schools": [
+    {
+      "id": "school-1",
+      "name": "School of Engineering and Technology",
+      "source_id": "disclosure",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "school-2",
+      "name": "School of Computer Applications",
+      "source_id": "disclosure",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "school-3",
+      "name": "Jaipur School of Business",
+      "source_id": "disclosure",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "school-4",
+      "name": "School of Hospitality",
+      "source_id": "disclosure",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "school-5",
+      "name": "Jaipur School of Mass Communication",
+      "source_id": "disclosure",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "school-6",
+      "name": "School of Sciences",
+      "source_id": "disclosure",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "school-7",
+      "name": "School of Law",
+      "source_id": "disclosure",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "school-8",
+      "name": "Jaipur School of Design",
+      "source_id": "disclosure",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "school-9",
+      "name": "School of Humanities and Social Sciences",
+      "source_id": "disclosure",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "school-10",
+      "name": "Jaipur School of Economics",
+      "source_id": "disclosure",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "school-11",
+      "name": "School of Allied Health Sciences",
+      "source_id": "disclosure",
+      "campus": "Jaipur"
+    }
+  ],
+  "fees": [
+    {
+      "id": "fee-01",
+      "school": "School of Engineering and Technology",
+      "programme": "B.Tech CSE",
+      "session": "2026-27",
+      "tuition": 174000,
+      "other": 71000,
+      "annual": 245000,
+      "one_time": 10000,
+      "first_installment": 132500,
+      "subsequent_installment": 122500,
+      "duration_options": [
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-02",
+      "school": "School of Engineering and Technology",
+      "programme": "B.Tech CSE AI and Data Science",
+      "session": "2026-27",
+      "tuition": 174000,
+      "other": 81000,
+      "annual": 255000,
+      "one_time": 10000,
+      "first_installment": 137500,
+      "subsequent_installment": 127500,
+      "duration_options": [
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-03",
+      "school": "School of Engineering and Technology",
+      "programme": "B.Tech CSE Industry Specializations",
+      "session": "2026-27",
+      "tuition": 174000,
+      "other": 101000,
+      "annual": 275000,
+      "one_time": 10000,
+      "first_installment": 147500,
+      "subsequent_installment": 137500,
+      "duration_options": [
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-04",
+      "school": "School of Engineering and Technology",
+      "programme": "B.Tech CSE Kalvium",
+      "session": "2026-27",
+      "tuition": 174000,
+      "other": 151000,
+      "annual": 325000,
+      "one_time": 10000,
+      "first_installment": 172500,
+      "subsequent_installment": 162500,
+      "duration_options": [
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-05",
+      "school": "School of Engineering and Technology",
+      "programme": "B.Tech CSE AI DevOps Cloud / FinTech AI",
+      "session": "2026-27",
+      "tuition": 174000,
+      "other": 116000,
+      "annual": 290000,
+      "one_time": 10000,
+      "first_installment": 155000,
+      "subsequent_installment": 145000,
+      "duration_options": [
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-06",
+      "school": "School of Engineering and Technology",
+      "programme": "B.Tech Civil / ECE / Mechanical",
+      "session": "2026-27",
+      "tuition": 91000,
+      "other": 84000,
+      "annual": 175000,
+      "one_time": 10000,
+      "first_installment": 97500,
+      "subsequent_installment": 87500,
+      "duration_options": [
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-07",
+      "school": "School of Engineering and Technology",
+      "programme": "B.Tech Lateral and Transfer CSE",
+      "session": "2026-27",
+      "tuition": 174000,
+      "other": 71000,
+      "annual": 245000,
+      "one_time": 10000,
+      "first_installment": 132500,
+      "subsequent_installment": 122500,
+      "duration_options": [
+        3
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-08",
+      "school": "School of Engineering and Technology",
+      "programme": "B.Tech Lateral and Transfer Civil / ME / ECE",
+      "session": "2026-27",
+      "tuition": 91000,
+      "other": 84000,
+      "annual": 175000,
+      "one_time": 10000,
+      "first_installment": 97500,
+      "subsequent_installment": 87500,
+      "duration_options": [
+        3
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-09",
+      "school": "School of Engineering and Technology",
+      "programme": "M.Tech CSE / Civil / ME / ECE",
+      "session": "2026-27",
+      "tuition": 45000,
+      "other": 30000,
+      "annual": 75000,
+      "one_time": 10000,
+      "first_installment": 47500,
+      "subsequent_installment": 37500,
+      "duration_options": [
+        2
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-10",
+      "school": "School of Computer Applications",
+      "programme": "BCA",
+      "session": "2026-27",
+      "tuition": 102500,
+      "other": 47500,
+      "annual": 150000,
+      "one_time": 10000,
+      "first_installment": 85000,
+      "subsequent_installment": 75000,
+      "duration_options": [
+        3,
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-11",
+      "school": "School of Computer Applications",
+      "programme": "BCA AI and Data Science",
+      "session": "2026-27",
+      "tuition": 102500,
+      "other": 57500,
+      "annual": 160000,
+      "one_time": 10000,
+      "first_installment": 90000,
+      "subsequent_installment": 80000,
+      "duration_options": [
+        3,
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-12",
+      "school": "School of Computer Applications",
+      "programme": "BCA Industry Specializations",
+      "session": "2026-27",
+      "tuition": 102500,
+      "other": 67500,
+      "annual": 170000,
+      "one_time": 10000,
+      "first_installment": 95000,
+      "subsequent_installment": 85000,
+      "duration_options": [
+        3,
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-13",
+      "school": "School of Computer Applications",
+      "programme": "BCA AI DevOps Cloud",
+      "session": "2026-27",
+      "tuition": 102500,
+      "other": 77500,
+      "annual": 180000,
+      "one_time": 10000,
+      "first_installment": 100000,
+      "subsequent_installment": 90000,
+      "duration_options": [
+        3,
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-14",
+      "school": "School of Computer Applications",
+      "programme": "MCA",
+      "session": "2026-27",
+      "tuition": 119500,
+      "other": 50500,
+      "annual": 170000,
+      "one_time": 10000,
+      "first_installment": 95000,
+      "subsequent_installment": 85000,
+      "duration_options": [
+        2
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-15",
+      "school": "School of Computer Applications",
+      "programme": "MCA AI and Data Science",
+      "session": "2026-27",
+      "tuition": 119500,
+      "other": 60500,
+      "annual": 180000,
+      "one_time": 10000,
+      "first_installment": 100000,
+      "subsequent_installment": 90000,
+      "duration_options": [
+        2
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-16",
+      "school": "School of Computer Applications",
+      "programme": "MCA Industry Specializations",
+      "session": "2026-27",
+      "tuition": 119500,
+      "other": 70500,
+      "annual": 190000,
+      "one_time": 10000,
+      "first_installment": 105000,
+      "subsequent_installment": 95000,
+      "duration_options": [
+        2
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-17",
+      "school": "Jaipur School of Business",
+      "programme": "BBA",
+      "session": "2026-27",
+      "tuition": 95000,
+      "other": 45000,
+      "annual": 140000,
+      "one_time": 10000,
+      "first_installment": 80000,
+      "subsequent_installment": 70000,
+      "duration_options": [
+        3,
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-18",
+      "school": "Jaipur School of Business",
+      "programme": "BBA BFSI / New Age Digital Marketing",
+      "session": "2026-27",
+      "tuition": 95000,
+      "other": 55000,
+      "annual": 150000,
+      "one_time": 10000,
+      "first_installment": 85000,
+      "subsequent_installment": 75000,
+      "duration_options": [
+        3,
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-19",
+      "school": "Jaipur School of Business",
+      "programme": "BBA Industry Specializations",
+      "session": "2026-27",
+      "tuition": 95000,
+      "other": 65000,
+      "annual": 160000,
+      "one_time": 10000,
+      "first_installment": 90000,
+      "subsequent_installment": 80000,
+      "duration_options": [
+        3,
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-20",
+      "school": "Jaipur School of Business",
+      "programme": "BBA FinTech Zell and Deloitte",
+      "session": "2026-27",
+      "tuition": 119500,
+      "other": 70500,
+      "annual": 190000,
+      "one_time": 10000,
+      "first_installment": 105000,
+      "subsequent_installment": 95000,
+      "duration_options": [
+        3,
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-21",
+      "school": "Jaipur School of Business",
+      "programme": "B.Com",
+      "session": "2026-27",
+      "tuition": 54000,
+      "other": 36000,
+      "annual": 90000,
+      "one_time": 10000,
+      "first_installment": 55000,
+      "subsequent_installment": 45000,
+      "duration_options": [
+        3,
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-22",
+      "school": "Jaipur School of Business",
+      "programme": "B.Com Capital Market",
+      "session": "2026-27",
+      "tuition": 65000,
+      "other": 35000,
+      "annual": 100000,
+      "one_time": 10000,
+      "first_installment": 60000,
+      "subsequent_installment": 50000,
+      "duration_options": [
+        3,
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-23",
+      "school": "Jaipur School of Business",
+      "programme": "MBA Dual",
+      "session": "2026-27",
+      "tuition": 186000,
+      "other": 64000,
+      "annual": 250000,
+      "one_time": 10000,
+      "first_installment": 135000,
+      "subsequent_installment": 125000,
+      "duration_options": [
+        2
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-24",
+      "school": "Jaipur School of Business",
+      "programme": "MBA Samatrix",
+      "session": "2026-27",
+      "tuition": 186000,
+      "other": 89000,
+      "annual": 275000,
+      "one_time": 10000,
+      "first_installment": 147500,
+      "subsequent_installment": 137500,
+      "duration_options": [
+        2
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-25",
+      "school": "Jaipur School of Business",
+      "programme": "MBA Imarticus and Deloitte",
+      "session": "2026-27",
+      "tuition": 167500,
+      "other": 132500,
+      "annual": 300000,
+      "one_time": 10000,
+      "first_installment": 160000,
+      "subsequent_installment": 150000,
+      "duration_options": [
+        2
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-26",
+      "school": "School of Hospitality",
+      "programme": "B.Sc Hospitality and Hotel Management",
+      "session": "2026-27",
+      "tuition": 70000,
+      "other": 30000,
+      "annual": 100000,
+      "one_time": 10000,
+      "first_installment": 60000,
+      "subsequent_installment": 50000,
+      "duration_options": [
+        3
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-27",
+      "school": "Jaipur School of Mass Communication",
+      "programme": "BA Journalism and Mass Communication",
+      "session": "2026-27",
+      "tuition": 65000,
+      "other": 35000,
+      "annual": 100000,
+      "one_time": 10000,
+      "first_installment": 60000,
+      "subsequent_installment": 50000,
+      "duration_options": [
+        3,
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-28",
+      "school": "Jaipur School of Mass Communication",
+      "programme": "MA Journalism and Mass Communication",
+      "session": "2026-27",
+      "tuition": 35000,
+      "other": 30000,
+      "annual": 65000,
+      "one_time": 10000,
+      "first_installment": 42500,
+      "subsequent_installment": 32500,
+      "duration_options": [
+        2
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-29",
+      "school": "School of Sciences",
+      "programme": "B.Sc Hons",
+      "session": "2026-27",
+      "tuition": 54000,
+      "other": 36000,
+      "annual": 90000,
+      "one_time": 10000,
+      "first_installment": 55000,
+      "subsequent_installment": 45000,
+      "duration_options": [
+        3,
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-30",
+      "school": "School of Sciences",
+      "programme": "M.Sc",
+      "session": "2026-27",
+      "tuition": 54000,
+      "other": 36000,
+      "annual": 90000,
+      "one_time": 10000,
+      "first_installment": 55000,
+      "subsequent_installment": 45000,
+      "duration_options": [
+        2
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-31",
+      "school": "School of Law",
+      "programme": "BA LLB / BBA LLB / BSc LLB",
+      "session": "2026-27",
+      "tuition": 133000,
+      "other": 67000,
+      "annual": 200000,
+      "one_time": 10000,
+      "first_installment": 110000,
+      "subsequent_installment": 100000,
+      "duration_options": [
+        5
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-32",
+      "school": "School of Law",
+      "programme": "LLM",
+      "session": "2026-27",
+      "tuition": 45000,
+      "other": 30000,
+      "annual": 75000,
+      "one_time": 10000,
+      "first_installment": 47500,
+      "subsequent_installment": 37500,
+      "duration_options": [
+        2
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-33",
+      "school": "Jaipur School of Design",
+      "programme": "B.Des Interior / Jewellery Design",
+      "session": "2026-27",
+      "tuition": 95000,
+      "other": 45000,
+      "annual": 140000,
+      "one_time": 10000,
+      "first_installment": 80000,
+      "subsequent_installment": 70000,
+      "duration_options": [
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-34",
+      "school": "Jaipur School of Design",
+      "programme": "B.Des Fashion Design",
+      "session": "2026-27",
+      "tuition": 121500,
+      "other": 53500,
+      "annual": 175000,
+      "one_time": 10000,
+      "first_installment": 97500,
+      "subsequent_installment": 87500,
+      "duration_options": [
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-35",
+      "school": "Jaipur School of Design",
+      "programme": "B.Des Game Arts and Animation",
+      "session": "2026-27",
+      "tuition": 107500,
+      "other": 117500,
+      "annual": 225000,
+      "one_time": 10000,
+      "first_installment": 122500,
+      "subsequent_installment": 112500,
+      "duration_options": [
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-36",
+      "school": "Jaipur School of Design",
+      "programme": "BVA Painting / Graphic",
+      "session": "2026-27",
+      "tuition": 95000,
+      "other": 45000,
+      "annual": 140000,
+      "one_time": 10000,
+      "first_installment": 80000,
+      "subsequent_installment": 70000,
+      "duration_options": [
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-37",
+      "school": "Jaipur School of Design",
+      "programme": "MVA Graphic Design",
+      "session": "2026-27",
+      "tuition": 95000,
+      "other": 45000,
+      "annual": 140000,
+      "one_time": 10000,
+      "first_installment": 80000,
+      "subsequent_installment": 70000,
+      "duration_options": [
+        2
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-38",
+      "school": "Jaipur School of Design",
+      "programme": "M.Des Interior Design",
+      "session": "2026-27",
+      "tuition": 98000,
+      "other": 42000,
+      "annual": 140000,
+      "one_time": 10000,
+      "first_installment": 80000,
+      "subsequent_installment": 70000,
+      "duration_options": [
+        2
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-39",
+      "school": "Jaipur School of Design",
+      "programme": "M.Des / M.Sc Fashion Design",
+      "session": "2026-27",
+      "tuition": 121500,
+      "other": 53500,
+      "annual": 175000,
+      "one_time": 10000,
+      "first_installment": 97500,
+      "subsequent_installment": 87500,
+      "duration_options": [
+        2
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-40",
+      "school": "Jaipur School of Design",
+      "programme": "M.Sc Interior Design / Jewellery / Graphic",
+      "session": "2026-27",
+      "tuition": 98000,
+      "other": 42000,
+      "annual": 140000,
+      "one_time": 10000,
+      "first_installment": 80000,
+      "subsequent_installment": 70000,
+      "duration_options": [
+        2
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-41",
+      "school": "School of Humanities and Social Sciences",
+      "programme": "BA English / Political / Psychology",
+      "session": "2026-27",
+      "tuition": 54000,
+      "other": 36000,
+      "annual": 90000,
+      "one_time": 10000,
+      "first_installment": 55000,
+      "subsequent_installment": 45000,
+      "duration_options": [
+        3,
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-42",
+      "school": "School of Humanities and Social Sciences",
+      "programme": "BA Liberal Studies",
+      "session": "2026-27",
+      "tuition": 54000,
+      "other": 46000,
+      "annual": 100000,
+      "one_time": 10000,
+      "first_installment": 60000,
+      "subsequent_installment": 50000,
+      "duration_options": [
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-43",
+      "school": "School of Humanities and Social Sciences",
+      "programme": "MA English / Political / Psychology / Public Policy",
+      "session": "2026-27",
+      "tuition": 51500,
+      "other": 38500,
+      "annual": 90000,
+      "one_time": 10000,
+      "first_installment": 55000,
+      "subsequent_installment": 45000,
+      "duration_options": [
+        2
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-44",
+      "school": "Jaipur School of Economics",
+      "programme": "BA Hons Economics",
+      "session": "2026-27",
+      "tuition": 54000,
+      "other": 36000,
+      "annual": 90000,
+      "one_time": 10000,
+      "first_installment": 55000,
+      "subsequent_installment": 45000,
+      "duration_options": [
+        3,
+        4
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-45",
+      "school": "Jaipur School of Economics",
+      "programme": "MA Economics",
+      "session": "2026-27",
+      "tuition": 51500,
+      "other": 38500,
+      "annual": 90000,
+      "one_time": 10000,
+      "first_installment": 55000,
+      "subsequent_installment": 45000,
+      "duration_options": [
+        2
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fee-46",
+      "school": "School of Allied Health Sciences",
+      "programme": "M.Sc Clinical Embryology",
+      "session": "2026-27",
+      "tuition": 137500,
+      "other": 162500,
+      "annual": 300000,
+      "one_time": null,
+      "first_installment": 150000,
+      "subsequent_installment": 150000,
+      "duration_options": [
+        2
+      ],
+      "source_id": "fee",
+      "currency": "INR",
+      "campus": "Jaipur"
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-01",
+      "source_id": "scholarship",
+      "title": "Scholarship renewal",
+      "summary": "Scholarship continuation depends on academic performance, attendance and absence of compartments; the stated CGPA minimum is 8.0. The page gives inconsistent wording at exactly 75% attendance; request official clarification.",
+      "keywords": "scholarship renewal attendance cgpa backlog",
+      "session": "2026-27",
+      "status": "conflict",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-02",
+      "source_id": "scholarship",
+      "title": "Merit scholarship",
+      "summary": "The published table lists 15% of tuition for 70–84.99% aggregate at 10+2 and 25% for 85% or above, subject to the programme and policy conditions.",
+      "keywords": "scholarship merit marks discount eligibility",
+      "session": "2026-27",
+      "status": "conditional",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-03",
+      "source_id": "scholarship",
+      "title": "Financial assistance exclusion",
+      "summary": "The scholarship page excludes students receiving education funding from government or other private organizations, subject to university decision.",
+      "keywords": "scholarship financial aid eligibility",
+      "session": "2026-27",
+      "status": "conditional",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-04",
+      "source_id": "library",
+      "title": "Student project archive",
+      "summary": "The library advertises an archive exceeding 4,000 B.Tech and M.Tech projects; access and reuse require library permission.",
+      "keywords": "library project archive thesis research",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-05",
+      "source_id": "library",
+      "title": "Research originality tools",
+      "summary": "The library lists Turnitin and iThenticate subscriptions for similarity checks. Ask the library or supervisor about access.",
+      "keywords": "plagiarism similarity turnitin ithenticate paper research",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-06",
+      "source_id": "library",
+      "title": "Research repositories",
+      "summary": "The library lists INFLIBNET and Shodhganga for research discovery.",
+      "keywords": "library research repository shodhganga inflibnet",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-07",
+      "source_id": "support",
+      "title": "No-dues and document requests",
+      "summary": "The Single Window portal is the official starting point for no-dues, document requests, queries and support.",
+      "keywords": "no dues certificate document grievance help",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-08",
+      "source_id": "support",
+      "title": "Student ERP assistance",
+      "summary": "The support portal provides guides for password reset, assignments, attendance and payments; QAMPUS cannot access individual records.",
+      "keywords": "erp password attendance fee payment assignment",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-09",
+      "source_id": "support",
+      "title": "Faculty ERP assistance",
+      "summary": "The support portal lists guides for attendance entry, assignments and class reporting.",
+      "keywords": "faculty teacher attendance reports assignments",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-10",
+      "source_id": "clubs",
+      "title": "JU Vogue",
+      "summary": "Fashion-focused student community.",
+      "keywords": "fashion club vogue student life",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-11",
+      "source_id": "clubs",
+      "title": "Literature Club",
+      "summary": "Literature and public-speaking activities, including open-mic events.",
+      "keywords": "literature club writing speaking open mic",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-12",
+      "source_id": "clubs",
+      "title": "Maverick",
+      "summary": "University media and photography club.",
+      "keywords": "media photography video club",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-13",
+      "source_id": "clubs",
+      "title": "Quintessence Crew",
+      "summary": "Student dance community.",
+      "keywords": "dance club quintessence cultural",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-14",
+      "source_id": "clubs",
+      "title": "Developer community",
+      "summary": "The university page describes its Google developer student community and technical workshops; verify current chapter branding and membership.",
+      "keywords": "coding developer hackathon workshop technical club",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-15",
+      "source_id": "clubs",
+      "title": "HackerEarth community",
+      "summary": "The clubs page lists a HackerEarth student community; confirm whether it is currently active.",
+      "keywords": "coding hackerearth technical club",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-16",
+      "source_id": "maker",
+      "title": "JU Makerspace",
+      "summary": "Student innovation and prototyping resource; the page describes robotics activities.",
+      "keywords": "robotics maker space prototype lab innovation",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-17",
+      "source_id": "placements",
+      "title": "Training and placement cell",
+      "summary": "The university describes career preparation, mentoring and industry engagement. Published outcomes are historical, not guarantees.",
+      "keywords": "placement recruiter career training job",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-18",
+      "source_id": "partners",
+      "title": "Industry collaborations",
+      "summary": "The university publishes corporate collaboration information; confirm programme-specific terms before relying on a partnership.",
+      "keywords": "industry corporate partnership certification",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-19",
+      "source_id": "hostels",
+      "title": "Hostel accommodation",
+      "summary": "University hostel directory includes on-campus and approved residential facilities; verify current availability directly.",
+      "keywords": "hostel pg residence accommodation room",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-20",
+      "source_id": "transport",
+      "title": "Hostel and transport charges",
+      "summary": "The official hostel and transport fee page is the starting point for current charge and rule verification.",
+      "keywords": "bus transport hostel fee charges",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-21",
+      "source_id": "faq",
+      "title": "Counselling support",
+      "summary": "The FAQ describes Mpower Cell counselling for students and faculty, in partnership with Aditya Birla Education Trust.",
+      "keywords": "counselling mental wellbeing mpower support",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-22",
+      "source_id": "calendar",
+      "title": "School-wise academic calendar",
+      "summary": "The 2026–27 calendar index lists separate downloads by school and separate law-year calendars. Individual dates have not yet been extracted.",
+      "keywords": "calendar semester exam holidays dates schedule",
+      "session": "2026-27",
+      "status": "directory",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-23",
+      "source_id": "downloads",
+      "title": "Circulars and documents",
+      "summary": "The downloads index lists current and historical notices, policies and examination-related documents. Check the exact document and session.",
+      "keywords": "circular notice exam policy downloads",
+      "session": null,
+      "status": "directory",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-24",
+      "source_id": "disclosure",
+      "title": "Faculty directories",
+      "summary": "Public self-disclosure links school-wise faculty profiles and academic leadership.",
+      "keywords": "faculty professor dean hod department directory",
+      "session": null,
+      "status": "directory",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-25",
+      "source_id": "disclosure",
+      "title": "Governance documents",
+      "summary": "Disclosure links statutes, ordinances, institutional development plan, annual reports and governance bodies.",
+      "keywords": "governance statutes ordinances institutional development annual report",
+      "session": null,
+      "status": "directory",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-26",
+      "source_id": "disclosure",
+      "title": "Recognition documents",
+      "summary": "The university disclosure links accreditation and UGC recognition certificates. Verify their validity periods in the certificates.",
+      "keywords": "naac ugc accreditation recognition ranking",
+      "session": null,
+      "status": "directory",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-27",
+      "source_id": "research",
+      "title": "Research facilities",
+      "summary": "The university research page describes cross-disciplinary facilities; individual lab inventories have not been extracted.",
+      "keywords": "research lab publication patent facility",
+      "session": null,
+      "status": "directory",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-28",
+      "source_id": "application",
+      "title": "Admission application",
+      "summary": "The official application portal is linked from the university website. This record does not establish whether applications are currently open.",
+      "keywords": "admission apply application registration",
+      "session": null,
+      "status": "directory",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-29",
+      "source_id": "convocation",
+      "title": "Convocation date verification",
+      "summary": "Indexed copies of the official portal disagree on the event edition and date. Verify directly with the university before making plans.",
+      "keywords": "convocation degree ceremony registration date",
+      "session": "2026",
+      "status": "conflict",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-30",
+      "source_id": "contact",
+      "title": "University contact directory",
+      "summary": "Use the official directory to identify the relevant university office; do not assume a private contact or response time.",
+      "keywords": "contact office administration help",
+      "session": null,
+      "status": "directory",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-31",
+      "source_id": "students",
+      "title": "Campus student activities",
+      "summary": "The student information page describes extracurricular clubs, professional chapters and dining facilities.",
+      "keywords": "students mess dining clubs sports",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur"
+    },
+    {
+      "id": "fact-32",
+      "source_id": "life",
+      "title": "Campus life directory",
+      "summary": "The campus life page provides links to cultural and technical activities.",
+      "keywords": "campus life events fest activity",
+      "session": null,
+      "status": "directory",
+      "campus": "Jaipur"
+    }
+  ]
+}
