@@ -78,5 +78,15 @@
     "url": "https://www.freecodecamp.org/learn/",
     "source": "https://www.freecodecamp.org/news/freecodecamps-new-relational-databases-certification-is-now-live",
     "credential": "Free provider certification; complete required work and exam"
+  },
+  {
+    "id": "nptel",
+    "title": "NPTEL / SWAYAM semester certification courses",
+    "provider": "NPTEL · IITs and IISc",
+    "category": "Multidisciplinary",
+    "level": "Various",
+    "url": "https://nptel.ac.in/semester",
+    "source": "https://nptel.ac.in/aboutus",
+    "credential": "Free learning; optional paid proctored certification exam. Select an active course and check its registration dates and eligibility."
   }
 ]
