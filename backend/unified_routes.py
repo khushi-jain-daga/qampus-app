@@ -36,3 +36,9 @@ def research_evaluation():
     except ImportError:
         from evaluate_retrieval import evaluate
     return evaluate()
+
+try:
+    from .study_scheduler import router as study_router
+except ImportError:
+    from study_scheduler import router as study_router
+router.include_router(study_router)
