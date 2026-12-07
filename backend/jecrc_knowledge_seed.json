@@ -1,7 +1,7 @@
 {
-  "schema_version": 4,
+  "schema_version": 5,
   "reviewed_on": "2026-12-07",
-  "method": "Curated facts and numeric values from official indexed JECRC pages inspected on review date; no private records. Historical and ambiguous policies are labeled. Landing page directory entries are not extracted documents. Curriculum tables are separately scoped to the named cohort and specialization. Text extraction flagged for visual review.",
+  "method": "Curated facts and numeric values from official indexed JECRC pages inspected on review date; no private records. Historical and ambiguous policies are labeled. Landing page directory entries are not extracted documents. Curriculum tables are separately scoped to the named cohort and specialization. Text extraction flagged for visual review. Added public service routing records; recommended steps are QAMPUS guidance, not official workflow guarantees.",
   "sources": [
     {
       "id": "home",
@@ -475,6 +475,61 @@
       "access": "public page or document",
       "status": "web_source_reviewed",
       "note": "Indexed official page inspected; publication and roster dates may be unknown."
+    },
+    {
+      "id": "fee_guide",
+      "url": "https://sws.jecrcuniversity.edu.in/fee-payment.php",
+      "title": "Official ERP fee-payment guide",
+      "category": "support",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public page",
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected; confirm current operational information before use."
+    },
+    {
+      "id": "od_guide",
+      "url": "https://sws.jecrcuniversity.edu.in/erp-od-apply.php",
+      "title": "Official on-duty application guide",
+      "category": "support",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public page",
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected; confirm current operational information before use."
+    },
+    {
+      "id": "erss",
+      "url": "https://www.mha.gov.in/emergency-response-support-system-erss",
+      "title": "National emergency response system",
+      "category": "safety",
+      "authority": "Government of India",
+      "reviewed_on": "2026-12-07",
+      "access": "public page",
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected; confirm current operational information before use."
+    },
+    {
+      "id": "student_help",
+      "url": "https://ntf.education.gov.in/student-support-resources/",
+      "title": "National student support helplines",
+      "category": "safety",
+      "authority": "Government of India",
+      "reviewed_on": "2026-12-07",
+      "access": "public page",
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected; confirm current operational information before use."
+    },
+    {
+      "id": "innovation",
+      "url": "https://jecrcuniversity.edu.in/research-innovation/",
+      "title": "Research and innovation ecosystem",
+      "category": "innovation",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public page",
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected; confirm current operational information before use."
     }
   ],
   "schools": [
@@ -1988,7 +2043,13 @@
         "annual_inr": 172000,
         "registration_inr": 5000,
         "first_installment_inr": 108000,
-        "second_installment_inr": 69000
+        "second_installment_inr": 69000,
+        "housing_type": "on-campus",
+        "gender": "unspecified",
+        "months": 10,
+        "ac": true,
+        "electricity": "not specified",
+        "included": "Published accommodation fee; additional charges may apply."
       },
       "campus": "Jaipur",
       "reviewed_on": "2026-12-07"
@@ -2005,7 +2066,13 @@
         "annual_inr": 142000,
         "registration_inr": 5000,
         "first_installment_inr": 90000,
-        "second_installment_inr": 57000
+        "second_installment_inr": 57000,
+        "housing_type": "on-campus",
+        "gender": "unspecified",
+        "months": 10,
+        "ac": false,
+        "electricity": "not specified",
+        "included": "Published accommodation fee; additional charges may apply."
       },
       "campus": "Jaipur",
       "reviewed_on": "2026-12-07"
@@ -2022,7 +2089,13 @@
         "annual_inr": 127000,
         "registration_inr": 5000,
         "first_installment_inr": 81000,
-        "second_installment_inr": 51000
+        "second_installment_inr": 51000,
+        "housing_type": "on-campus",
+        "gender": "unspecified",
+        "months": 10,
+        "ac": false,
+        "electricity": "not specified",
+        "included": "Published accommodation fee; additional charges may apply."
       },
       "campus": "Jaipur",
       "reviewed_on": "2026-12-07"
@@ -2121,7 +2194,12 @@
         "first_installment_inr": 93000,
         "second_installment_inr": 62000,
         "months": 10,
-        "registration_inr": null
+        "registration_inr": null,
+        "housing_type": "approved off-campus",
+        "gender": "boys",
+        "ac": null,
+        "electricity": "extra",
+        "included": "Typically accommodation, maintenance, mess and bus; confirm category-specific inclusions."
       },
       "campus": "Jaipur",
       "reviewed_on": "2026-12-07"
@@ -2139,7 +2217,12 @@
         "first_installment_inr": 99000,
         "second_installment_inr": 66000,
         "months": 10,
-        "registration_inr": null
+        "registration_inr": null,
+        "housing_type": "approved off-campus",
+        "gender": "girls",
+        "ac": null,
+        "electricity": "extra",
+        "included": "Typically accommodation, maintenance, mess and bus; confirm category-specific inclusions."
       },
       "campus": "Jaipur",
       "reviewed_on": "2026-12-07"
@@ -2157,7 +2240,12 @@
         "first_installment_inr": 90000,
         "second_installment_inr": 60000,
         "months": 10,
-        "registration_inr": null
+        "registration_inr": null,
+        "housing_type": "approved off-campus",
+        "gender": "girls",
+        "ac": null,
+        "electricity": "extra",
+        "included": "Typically accommodation, maintenance, mess and bus; confirm category-specific inclusions."
       },
       "campus": "Jaipur",
       "reviewed_on": "2026-12-07"
@@ -2175,7 +2263,12 @@
         "first_installment_inr": 90000,
         "second_installment_inr": 60000,
         "months": 10,
-        "registration_inr": null
+        "registration_inr": null,
+        "housing_type": "approved off-campus",
+        "gender": "girls",
+        "ac": null,
+        "electricity": "extra",
+        "included": "Typically accommodation, maintenance, mess and bus; confirm category-specific inclusions."
       },
       "campus": "Jaipur",
       "reviewed_on": "2026-12-07"
@@ -2193,7 +2286,12 @@
         "first_installment_inr": 84000,
         "second_installment_inr": 56000,
         "months": 10,
-        "registration_inr": null
+        "registration_inr": null,
+        "housing_type": "approved off-campus",
+        "gender": "girls",
+        "ac": null,
+        "electricity": "extra",
+        "included": "Typically accommodation, maintenance, mess and bus; confirm category-specific inclusions."
       },
       "campus": "Jaipur",
       "reviewed_on": "2026-12-07"
@@ -2211,7 +2309,12 @@
         "first_installment_inr": 96000,
         "second_installment_inr": 64000,
         "months": 10,
-        "registration_inr": null
+        "registration_inr": null,
+        "housing_type": "approved off-campus",
+        "gender": "girls",
+        "ac": null,
+        "electricity": "extra",
+        "included": "Typically accommodation, maintenance, mess and bus; confirm category-specific inclusions."
       },
       "campus": "Jaipur",
       "reviewed_on": "2026-12-07"
@@ -2229,7 +2332,12 @@
         "first_installment_inr": 87000,
         "second_installment_inr": 58000,
         "months": 10,
-        "registration_inr": null
+        "registration_inr": null,
+        "housing_type": "approved off-campus",
+        "gender": "girls",
+        "ac": null,
+        "electricity": "extra",
+        "included": "Typically accommodation, maintenance, mess and bus; confirm category-specific inclusions."
       },
       "campus": "Jaipur",
       "reviewed_on": "2026-12-07"
@@ -7125,6 +7233,553 @@
       "session": null,
       "campus": "Jaipur",
       "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-382",
+      "source_id": "contact",
+      "title": "Accounts office",
+      "summary": "Fees, receipts and payment disputes: accounts@jecrcu.edu.in.",
+      "keywords": "accounts fee payment receipt dispute duplicate transaction refund",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "fee deducted twice",
+          "double payment",
+          "fee dispute",
+          "payment receipt",
+          "duplicate payment",
+          "refund"
+        ],
+        "office": "Accounts office",
+        "email": "accounts@jecrcu.edu.in",
+        "steps": [
+          "Keep payment references and receipts privately.",
+          "Contact Accounts and use the official support portal if needed."
+        ],
+        "urgent": false,
+        "phone": null
+      }
+    },
+    {
+      "id": "fact-383",
+      "source_id": "fee_guide",
+      "title": "ERP payment not reflected",
+      "summary": "The official guide advises allowing 24 hours after a deduction without confirmation before contacting support.",
+      "keywords": "erp payment failed money deducted not reflected pending",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "payment not reflected",
+          "amount deducted",
+          "payment pending",
+          "payment failed",
+          "fee not updated"
+        ],
+        "office": "ERP fee-payment support",
+        "email": null,
+        "steps": [
+          "Save the transaction reference privately.",
+          "If money was deducted without confirmation, check status rather than paying again; the university guide advises allowing 24 hours.",
+          "Use the official support portal if unresolved."
+        ],
+        "urgent": false,
+        "phone": null
+      }
+    },
+    {
+      "id": "fact-384",
+      "source_id": "contact",
+      "title": "Admissions office",
+      "summary": "Published admissions office email: admission@jecrcu.edu.in; toll-free 1800-120-5616.",
+      "keywords": "admission application eligibility admission counselling",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "admission",
+          "apply to university",
+          "eligibility",
+          "admission enquiry"
+        ],
+        "office": "Admissions office",
+        "email": "admission@jecrcu.edu.in",
+        "steps": [
+          "Check the programme and admission session on the official site.",
+          "Contact the admissions office for current intake and eligibility."
+        ],
+        "urgent": false,
+        "phone": "1800-120-5616"
+      }
+    },
+    {
+      "id": "fact-385",
+      "source_id": "contact",
+      "title": "Registrar office",
+      "summary": "Institutional contact: registrar@jecrcu.edu.in.",
+      "keywords": "registrar administration institutional records",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "registrar",
+          "official university letter",
+          "administration office"
+        ],
+        "office": "Registrar office",
+        "email": "registrar@jecrcu.edu.in",
+        "steps": [
+          "Explain the administrative request.",
+          "Ask the office which formal process and documents apply."
+        ],
+        "urgent": false,
+        "phone": null
+      }
+    },
+    {
+      "id": "fact-386",
+      "source_id": "support",
+      "title": "Student documents service",
+      "summary": "Single Window links to requests for transcripts, certificates and other university documents.",
+      "keywords": "transcript degree certificate marksheet migration document",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "transcript",
+          "degree certificate",
+          "migration certificate",
+          "bonafide certificate",
+          "marksheet",
+          "document request"
+        ],
+        "office": "Student Service Portal",
+        "email": null,
+        "steps": [
+          "Open the official student service link from Single Window.",
+          "Confirm the specific document requirements, charges and delivery process there."
+        ],
+        "urgent": false,
+        "phone": null
+      }
+    },
+    {
+      "id": "fact-387",
+      "source_id": "support",
+      "title": "Graduate clearance service",
+      "summary": "Single Window links to online no-dues application and status tracking.",
+      "keywords": "no dues clearance graduate alumni",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "no dues",
+          "no-dues",
+          "graduation clearance"
+        ],
+        "office": "Student No Dues",
+        "email": null,
+        "steps": [
+          "Use the official no-dues link.",
+          "Check applicability and outstanding clearances in the official portal."
+        ],
+        "urgent": false,
+        "phone": null
+      }
+    },
+    {
+      "id": "fact-388",
+      "source_id": "contact",
+      "title": "Examination office",
+      "summary": "Controller of Examinations contact: coe@jecrcu.edu.in; deputy office: deputy.coe@jecrcu.edu.in.",
+      "keywords": "exam result revaluation exam correction",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "exam result",
+          "revaluation",
+          "exam form",
+          "result correction",
+          "exam issue"
+        ],
+        "office": "Controller of Examinations",
+        "email": "coe@jecrcu.edu.in",
+        "steps": [
+          "Identify the examination and relevant session.",
+          "Ask the office for the applicable published procedure and dates."
+        ],
+        "urgent": false,
+        "phone": null
+      }
+    },
+    {
+      "id": "fact-389",
+      "source_id": "support",
+      "title": "Hostel support",
+      "summary": "Single Window accepts hostel concerns through its support query form.",
+      "keywords": "hostel maintenance room complaint water electricity",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "hostel complaint",
+          "room maintenance",
+          "water problem",
+          "hostel wifi",
+          "hostel problem",
+          "electricity problem"
+        ],
+        "office": "Hostel support",
+        "email": null,
+        "steps": [
+          "For immediate safety issues, contact on-site staff or emergency services.",
+          "For routine concerns, raise a query in the official support portal."
+        ],
+        "urgent": false,
+        "phone": null
+      }
+    },
+    {
+      "id": "fact-390",
+      "source_id": "support",
+      "title": "Transport support",
+      "summary": "Single Window accepts transport-related queries.",
+      "keywords": "bus route pickup transport complaint bus pass",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "bus route",
+          "pickup point",
+          "transport complaint",
+          "bus pass",
+          "transport problem"
+        ],
+        "office": "Transport support",
+        "email": null,
+        "steps": [
+          "Ask transport support for the currently operating route and available seats.",
+          "Do not assume timings or stops from old listings."
+        ],
+        "urgent": false,
+        "phone": null
+      }
+    },
+    {
+      "id": "fact-391",
+      "source_id": "support",
+      "title": "ERP and IT help",
+      "summary": "Single Window lists ERP and IT support.",
+      "keywords": "erp password login account wifi",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "erp login",
+          "forgot password",
+          "password reset",
+          "erp problem",
+          "it support"
+        ],
+        "office": "ERP / IT support",
+        "email": null,
+        "steps": [
+          "Use official account recovery or support links.",
+          "Never enter an ERP password into QAMPUS."
+        ],
+        "urgent": false,
+        "phone": null
+      }
+    },
+    {
+      "id": "fact-392",
+      "source_id": "od_guide",
+      "title": "On-duty application",
+      "summary": "The university guide distinguishes lecture-specific Normal OD from full-day Special OD.",
+      "keywords": "od leave on duty attendance official activity",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "on duty",
+          "od application",
+          "special od",
+          "normal od",
+          "od leave"
+        ],
+        "office": "Official OD guide",
+        "email": null,
+        "steps": [
+          "Choose lecture-specific or full-day OD in the official ERP.",
+          "Provide the reason and applicable supporting evidence in the official form.",
+          "Approval is not guaranteed."
+        ],
+        "urgent": false,
+        "phone": null
+      }
+    },
+    {
+      "id": "fact-393",
+      "source_id": "contact",
+      "title": "Career placement office",
+      "summary": "Official institutional email: tpo@jecrcu.edu.in.",
+      "keywords": "placement training recruitment career internship",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "placement",
+          "campus recruitment",
+          "career training",
+          "placement drive"
+        ],
+        "office": "Training and Placement Office",
+        "email": "tpo@jecrcu.edu.in",
+        "steps": [
+          "Request the current placement process and applicable eligibility.",
+          "Confirm application windows directly; this is not a live vacancy feed."
+        ],
+        "urgent": false,
+        "phone": null
+      }
+    },
+    {
+      "id": "fact-394",
+      "source_id": "iaeste",
+      "title": "International technical internships",
+      "summary": "JECRC's IAESTE local committee facilitates international technical internships.",
+      "keywords": "international internship abroad student exchange iaeste",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "iaeste",
+          "international internship",
+          "internship abroad",
+          "student exchange"
+        ],
+        "office": "IAESTE local committee",
+        "email": null,
+        "steps": [
+          "Review the official IAESTE page.",
+          "Ask the local committee about current eligibility and available opportunities."
+        ],
+        "urgent": false,
+        "phone": null
+      }
+    },
+    {
+      "id": "fact-395",
+      "source_id": "innovation",
+      "title": "Entrepreneurship support",
+      "summary": "University research and innovation pages identify incubation and startup support initiatives.",
+      "keywords": "startup incubation entrepreneur prototype mentor",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "startup",
+          "incubation",
+          "entrepreneurship",
+          "business idea",
+          "startup mentor"
+        ],
+        "office": "JECRC incubation ecosystem",
+        "email": null,
+        "steps": [
+          "Review the official innovation information.",
+          "Confirm intake, mentorship and grant conditions with the centre."
+        ],
+        "urgent": false,
+        "phone": null
+      }
+    },
+    {
+      "id": "fact-396",
+      "source_id": "contact",
+      "title": "Research office",
+      "summary": "Published research office email: dean.research@jecrcu.edu.in.",
+      "keywords": "phd research supervisor publication research office",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "research office",
+          "phd enquiry",
+          "research guidance",
+          "research supervisor"
+        ],
+        "office": "Dean Research",
+        "email": "dean.research@jecrcu.edu.in",
+        "steps": [
+          "Identify your research area and request.",
+          "Ask the research office about applicable procedures."
+        ],
+        "urgent": false,
+        "phone": null
+      }
+    },
+    {
+      "id": "fact-397",
+      "source_id": "faq",
+      "title": "Counselling service discovery",
+      "summary": "The FAQ describes campus counselling support; appointment availability is not verified.",
+      "keywords": "counselling wellbeing mental health stress",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "counselling",
+          "counseling",
+          "mental health support",
+          "counsellor",
+          "counselor"
+        ],
+        "office": "Campus counselling information",
+        "email": null,
+        "steps": [
+          "Use the university FAQ or contact the campus for current access arrangements.",
+          "In immediate danger call 112."
+        ],
+        "urgent": false,
+        "phone": null
+      }
+    },
+    {
+      "id": "fact-398",
+      "source_id": "disclosure",
+      "title": "Student grievance redressal",
+      "summary": "Public self-disclosure lists the Student Grievance Redressal Committee and Ombudsperson.",
+      "keywords": "student grievance complaint ombudsperson sgrc",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "grievance",
+          "ombudsperson",
+          "sgrc",
+          "formal complaint"
+        ],
+        "office": "Student grievance directory",
+        "email": null,
+        "steps": [
+          "Review the university's published grievance channel.",
+          "Use the authorized procedure rather than sharing private details in QAMPUS."
+        ],
+        "urgent": false,
+        "phone": null
+      }
+    },
+    {
+      "id": "fact-399",
+      "source_id": "student_help",
+      "title": "Anti-ragging assistance",
+      "summary": "Government student support resources list the national anti-ragging number 1800-180-5522.",
+      "keywords": "ragging harassment hazing anti ragging",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "ragging",
+          "hazing",
+          "anti ragging"
+        ],
+        "office": "National anti-ragging helpline",
+        "email": null,
+        "steps": [
+          "Call 1800-180-5522 for anti-ragging support.",
+          "If in immediate danger, call 112. University anti-ragging details are on the contact page."
+        ],
+        "urgent": true,
+        "phone": "1800-180-5522"
+      }
+    },
+    {
+      "id": "fact-400",
+      "source_id": "erss",
+      "title": "National emergency assistance",
+      "summary": "India's emergency number 112 connects emergency response services.",
+      "keywords": "emergency fire ambulance police immediate danger",
+      "status": "reported",
+      "session": null,
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07",
+      "value": {
+        "type": "service_route",
+        "phrases": [
+          "emergency",
+          "ambulance",
+          "fire emergency",
+          "immediate danger",
+          "medical emergency",
+          "serious injury",
+          "unconscious"
+        ],
+        "office": "Emergency response — 112",
+        "email": null,
+        "steps": [
+          "If someone is in immediate danger or needs emergency medical assistance, call 112 now.",
+          "QAMPUS is not an emergency response service and does not dispatch help."
+        ],
+        "urgent": true,
+        "phone": "112"
+      }
     }
   ],
   "curriculum": [
