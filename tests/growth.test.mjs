@@ -7,3 +7,8 @@ test("toggle saved entry",()=>assert.deepEqual(toggle(toggle([],"a"),"a"),[]));
 test("interest ranking and historical ordering",()=>assert.deepEqual(rankEvents([{id:"a",tags:[],state:"window_unknown"},{id:"b",tags:["coding"],state:"window_unknown"},{id:"c",tags:["coding"],state:"historical"}],["coding"]).map(x=>x.id),["b","a","c"]));
 test("evidence HTTPS only",()=>{assert.equal(validEvidence("https://github.com/example"),true);assert.equal(validEvidence("javascript:alert(1)"),false);assert.equal(validEvidence("https://user:pass@example.com"),false)});
 test("India day boundary",()=>assert.equal(localDay(new Date("2026-12-07T19:00:00Z")),"2026-12-08"));
+
+import {readFileSync} from "node:fs";
+const network=JSON.parse(readFileSync(new URL("../constants/jecrc-network.json",import.meta.url),"utf8"));
+test("JECRC network has unique IDs and source URLs",()=>{assert.equal(new Set(network.map(x=>x.id)).size,network.length);assert.equal(new Set(network.map(x=>x.url)).size,network.length);assert.ok(network.length>=24);for(const x of network){assert.ok(x.name&&x.description&&x.tags&&x.reviewed);const u=new URL(x.url);assert.equal(u.protocol,"https:");assert.ok(/(^|\.)linkedin\.com$|(^|\.)jecrcuniversity\.edu\.in$/.test(u.hostname))}});
+test("JECRC leadership links are present",()=>{assert.ok(network.some(x=>x.id==="arpit"&&x.url.endsWith("/arpitjecrc")));assert.ok(network.some(x=>x.id==="dheemant"&&x.url.endsWith("/dheemantagrawal")))});
