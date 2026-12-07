@@ -39,6 +39,16 @@ class QampusApiTests(unittest.TestCase):
                 self.assertIn("muted autoplay loop", player.text)
                 self.assertNotIn("youtube", player.text)
 
+    def test_research_evaluation(self):
+        response = self.client.get("/api/research/evaluation")
+        self.assertEqual(response.status_code, 200)
+        data = response.json()
+        self.assertGreater(data["cases"], 0)
+        self.assertEqual(data["cases"], len(data["details"]))
+        self.assertEqual(data["joint_correct"], sum(row["joint_ok"] for row in data["details"]))
+        self.assertLessEqual(data["selective_evidence_hits"], data["evidence_cases"])
+        self.assertIn("curated", data["scope"])
+
     def test_known_chat_query(self):
         response = self.client.post("/api/chat", json={"query": "Java syllabus"})
         self.assertEqual(response.status_code, 200)
