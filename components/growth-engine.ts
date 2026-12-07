@@ -1,6 +1,6 @@
 export type Activity={id:string;label:string;category:"Skill"|"Project"|"Professional"|"Reflection";xp:number;day:string;evidence?:string};
 export type Application={id:string;company:string;status:"Saved"|"Applied"|"Interview"|"Offer"|"Closed"};
-export type GrowthState={activities:Activity[];saved:string[];interests:string[];applications:Application[];showSampleProgress?:boolean;vivaDemo?:VivaDemo;certificationPlans?:string[];monthlySkills?:Record<string,string>;journey?:{semester:number;track:string}};
+export type GrowthState={activities:Activity[];saved:string[];interests:string[];applications:Application[];savedLectures?:string[];showSampleProgress?:boolean;vivaDemo?:VivaDemo;certificationPlans?:string[];monthlySkills?:Record<string,string>;journey?:{semester:number;track:string}};
 export const emptyGrowth:GrowthState={activities:[],saved:[],interests:[],applications:[]};
 export function localDay(date=new Date()){const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Kolkata",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(date);return ["year","month","day"].map(t=>parts.find(p=>p.type===t)?.value).join("-")}
 export function addActivity(state:GrowthState,event:Activity):GrowthState{if(state.activities.some(a=>a.id===event.id)||state.activities.length>=1000||!event.id||!Number.isInteger(event.xp)||event.xp<0||event.xp>100)return state;return {...state,activities:[event,...state.activities]}}
