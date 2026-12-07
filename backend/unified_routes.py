@@ -27,3 +27,12 @@ def destination(record_id:str=Query(max_length=40)):
     d=n.destination(record_id)
     if not d:raise HTTPException(404,"Unknown destination")
     return d
+
+@router.get("/api/research/evaluation")
+def research_evaluation():
+    # Fixed public regression cases only; no personal records or arbitrary workloads.
+    try:
+        from .evaluate_retrieval import evaluate
+    except ImportError:
+        from evaluate_retrieval import evaluate
+    return evaluate()
