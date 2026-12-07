@@ -6,7 +6,7 @@ import {Ionicons} from "@expo/vector-icons";
 import {C,request} from "@/components/qampus-ui";
 import {qampusApiUrl} from "@/constants/api";
 export default function CampusMotion({height,enabled=true}:{height:number;enabled?:boolean}){
- const focused=useIsFocused(),[reduced,setReduced]=useState(true),[paused,setPaused]=useState(false),[active,setActive]=useState(AppState.currentState==="active"||Platform.OS==="web"),[available,setAvailable]=useState(false),[failed,setFailed]=useState(false);
+ const focused=useIsFocused(),[reduced,setReduced]=useState(true),[paused,setPaused]=useState(false),[active,setActive]=useState(AppState.currentState!=="background"&&AppState.currentState!=="inactive"),[available,setAvailable]=useState(false),[failed,setFailed]=useState(false);
  useEffect(()=>{let live=true;AccessibilityInfo.isReduceMotionEnabled().then(v=>{if(live)setReduced(v)}).catch(()=>{});const sub=AccessibilityInfo.addEventListener("reduceMotionChanged",setReduced);const app=AppState.addEventListener("change",v=>setActive(v==="active"));return()=>{live=false;sub.remove();app.remove()}},[]);
  useEffect(()=>{if(!focused||!enabled)return;const controller=new AbortController();setFailed(false);request<{available:boolean}>("/api/media/campus",undefined,controller.signal).then(x=>{if(!controller.signal.aborted)setAvailable(x.available)}).catch(()=>{if(!controller.signal.aborted)setAvailable(false)});return()=>controller.abort()},[focused,enabled]);
  const playing=available&&enabled&&focused&&active&&!reduced&&!paused&&!failed,player=qampusApiUrl("/api/media/campus-player");
