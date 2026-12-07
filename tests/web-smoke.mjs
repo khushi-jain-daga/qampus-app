@@ -32,6 +32,8 @@ try{
    await visible(page,"I am a Student");await screenshot(page,name+"-welcome");
    await tap(page,"I am a Student");await visible(page,"Make today count.");
    await screenshot(page,name+"-student");
+   await tap(page,"My planner");await visible(page,"Add a task");await page.getByPlaceholder("Task name").fill("Smoke test campus task");await page.getByPlaceholder("Due date YYYY-MM-DD (optional)").fill("2000-01-01");await tap(page,"Add task");await visible(page,"Smoke test campus task");await tap(page,"Home");await visible(page,"Smoke test campus task");
+   await tap(page,"JECRC Connect");await visible(page,"Your campus. Your network.");await page.getByPlaceholder("Search leaders, clubs, startups, alumni...").fill("Dheemant");await visible(page,"Dheemant Agrawal Sir");await screenshot(page,name+"-connect");await tap(page,"Home");
    await tap(page,"Learn & practice");await visible(page,"Learning studio");
    await tap(page,"My four-year journey");await visible(page,"Choose your direction");await tap(page,"AI & data");
    await visible(page,"SEMESTER 8");await screenshot(page,name+"-journey");
@@ -47,7 +49,7 @@ try{
     await tap(page,"Submit for mentor review");await visible(page,"AWAITING REVIEW");await screenshot(page,name+"-student-project");
     await tap(page,"Sign out");
    }
-   await role(page,"Teacher");await visible(page,"Your teaching essentials");await screenshot(page,name+"-teacher");
+   await role(page,"Teacher");await visible(page,"Your teaching essentials");assert.equal(await page.getByText("Learn",{exact:true}).count(),0);await screenshot(page,name+"-teacher");
    await tap(page,"Teaching workspace");await visible(page,"Teaching essentials");
    await tap(page,"Curriculum library");await visible(page,"Course library");await tap(page,"Teaching workspace");await visible(page,"Teaching essentials");
    await tap(page,"Assigned student progress");
@@ -57,7 +59,7 @@ try{
     await page.getByPlaceholder("Specific feedback (10+ characters)").fill("The demo outcome is clear and reproducible.");
     await tap(page,"Mark reviewed · award 50 XP");await visible(page,"MENTOR REVIEWED");await screenshot(page,name+"-teacher-review");await tap(page,"Sign out");
    }
-   await role(page,"Parent");await visible(page,"Your family essentials");await screenshot(page,name+"-parent");
+   await role(page,"Parent");await visible(page,"Your family essentials");assert.equal(await page.getByText("Growth",{exact:true}).count(),0);await screenshot(page,name+"-parent");
    await tap(page,"Family workspace");await visible(page,"Plan and support");
    await tap(page,"Linked child progress");
    if(credentials){await signIn(page,"parent_demo","parent");await tap(page,"Projects");await visible(page,"MENTOR REVIEWED");assert.equal(await page.getByText("Submit for mentor review",{exact:true}).count(),0);assert.equal(await page.getByText("Review this project",{exact:true}).count(),0);await screenshot(page,name+"-parent-review")}
