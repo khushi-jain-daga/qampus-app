@@ -24,3 +24,12 @@ const people=JSON.parse(readFileSync(new URL("../constants/university-people.jso
 test("university directory source and portrait integrity",()=>{assert.ok(people.length>=40);assert.equal(new Set(people.map(x=>x.id)).size,people.length);for(const p of people){assert.ok(p.name&&p.designation&&p.category);assert.equal(new URL(p.url).hostname,"jecrcuniversity.edu.in");if(p.image)assert.equal(new URL(p.image).hostname,"jecrcuniversity.edu.in")}});
 const certs=JSON.parse(readFileSync(new URL("../constants/certification-courses.json",import.meta.url),"utf8"));
 test("certificate plans include provider requirements and unique IDs",()=>{assert.equal(new Set(certs.map(c=>c.id)).size,certs.length);assert.ok(certs.length>=9);for(const c of certs){assert.equal(new URL(c.url).protocol,"https:");assert.equal(new URL(c.source).protocol,"https:");assert.ok(c.credential)}});
+
+import {findDestinations,destinations} from "../components/campus-search-engine.ts";
+test("campus command search ranks exact titles, synonyms and prefixes",()=>{
+ assert.equal(findDestinations("LinkedIn")[0].id,"network");
+ assert.equal(findDestinations("JU Calendar")[0].id,"calendar");
+ assert.equal(findDestinations("certific")[0].id,"certificates");
+ assert.equal(findDestinations("zzqxzz").length,0);
+ assert.equal(new Set(destinations.map(d=>d.id)).size,destinations.length);
+});
