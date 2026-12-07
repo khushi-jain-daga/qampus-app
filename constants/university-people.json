@@ -1,0 +1,383 @@
+{
+  "checked": "2026-12-08",
+  "note": "Names and roles are published listings, not a live personnel register. Academic Council and school pages may differ; confirm current appointments with the university. Missing portraits are intentionally not substituted.",
+  "people": [
+    {
+      "id": "ju-0",
+      "name": "Shri Amit Agrawal",
+      "designation": "Vice Chairperson",
+      "category": "Leadership",
+      "url": "https://jecrcuniversity.edu.in/leadership/",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Shri-Amit-Agrawal-scaled.jpeg"
+    },
+    {
+      "id": "ju-1",
+      "name": "Shri Arpit Agrawal",
+      "designation": "Vice Chairperson",
+      "category": "Leadership",
+      "url": "https://jecrcuniversity.edu.in/leadership/",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Arpit-Sir-scaled-e1777807993762.jpeg"
+    },
+    {
+      "id": "ju-2",
+      "name": "Shri Dheemant Agrawal",
+      "designation": "Director – Digital Strategies & Student Affairs",
+      "category": "Leadership",
+      "url": "https://jecrcuniversity.edu.in/leadership/",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Dheemant-Sir-scaled-e1778064090596.jpg"
+    },
+    {
+      "id": "ju-3",
+      "name": "Ms. Dhruvi Agrawal",
+      "designation": "Director, People and Culture",
+      "category": "Leadership",
+      "url": "https://jecrcuniversity.edu.in/leadership/",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Ms._Dhruvi_Agrawal.jpg"
+    },
+    {
+      "id": "ju-4",
+      "name": "Prof. Victor Gambhir",
+      "designation": "President",
+      "category": "Leadership",
+      "url": "https://jecrcuniversity.edu.in/leadership/",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Prof.-Victor-Gambhir.png"
+    },
+    {
+      "id": "ju-5",
+      "name": "Shri S. L. Agrawal",
+      "designation": "Registrar",
+      "category": "Leadership",
+      "url": "https://jecrcuniversity.edu.in/leadership/",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Shri-S.-L.-Agrawal-scaled.jpg"
+    },
+    {
+      "id": "ju-6",
+      "name": "Shri O.P. Agrawal",
+      "designation": "Chancellor / Chairperson",
+      "category": "Leadership",
+      "url": "https://jecrcuniversity.edu.in/public-self-disclosure/",
+      "image": ""
+    },
+    {
+      "id": "ju-7",
+      "name": "Prof. (Dr.) Naveen Hemrajani",
+      "designation": "Dean – School of Engineering & Technology",
+      "category": "Deans",
+      "url": "https://jecrcuniversity.edu.in/program/school-of-engineering-technology/",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2023/01/2701.jpg"
+    },
+    {
+      "id": "ju-8",
+      "name": "Dr. Deepak Dembla",
+      "designation": "Dean – School of Computer Applications",
+      "category": "Deans",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-9",
+      "name": "Dr. Widhi Dubey",
+      "designation": "Dean – School of Sciences",
+      "category": "Deans",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-10",
+      "name": "Dr. Renu Pareek",
+      "designation": "Dean – Jaipur School of Business",
+      "category": "Deans",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-11",
+      "name": "Dr. Vishal Jain",
+      "designation": "Dean – School of Allied Health Sciences",
+      "category": "Deans",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-12",
+      "name": "Dr. Narendra Kaushik",
+      "designation": "Dean – Jaipur School of Mass Communication",
+      "category": "Deans",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-13",
+      "name": "Dr. Manish Shrivastava",
+      "designation": "Dean – School of Hotel Management",
+      "category": "Deans",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-14",
+      "name": "Ms. Shivani Kaushik",
+      "designation": "Dean – Jaipur School of Design",
+      "category": "Deans",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-15",
+      "name": "Dr. Namita Jain",
+      "designation": "Dean – School of Law",
+      "category": "Deans",
+      "url": "https://jecrcuniversity.edu.in/programs/",
+      "image": ""
+    },
+    {
+      "id": "ju-16",
+      "name": "Prof. (Dr.) Shalini Saxena",
+      "designation": "Dean – School of Humanities & Social Sciences",
+      "category": "Deans",
+      "url": "https://jecrcuniversity.edu.in/programs/",
+      "image": ""
+    },
+    {
+      "id": "ju-17",
+      "name": "Dr. Dinesh Sethi",
+      "designation": "HoD – Electronics & Communication Engineering",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-18",
+      "name": "Dr. Kanishk Sharma",
+      "designation": "HoD – Mechanical Engineering",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-19",
+      "name": "Dr. Sonali Pandey",
+      "designation": "HoD – Botany",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-20",
+      "name": "Dr. Ekta Menghani",
+      "designation": "HoD – Biotechnology",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-21",
+      "name": "Dr. Sonu Pareek",
+      "designation": "HoD – Chemistry",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-22",
+      "name": "Dr. Jagdev Singh",
+      "designation": "HoD – Mathematics",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-23",
+      "name": "Dr. Varsha Gupta",
+      "designation": "HoD – Microbiology",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-24",
+      "name": "Dr. Pranav Saxena",
+      "designation": "HoD – Physics",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-25",
+      "name": "Dr. Rajesh Yadav",
+      "designation": "HoD – Zoology",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-26",
+      "name": "Dr. Ruchi Goyal",
+      "designation": "HoD – Business Administration",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-27",
+      "name": "Dr. Namita Jain",
+      "designation": "HoD – Law",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-28",
+      "name": "Mr. Shailendra Pratap Singh Bhati",
+      "designation": "HoD – Journalism & Mass Communication",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-29",
+      "name": "Dr. Ruchida Barman",
+      "designation": "HoD – English",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-30",
+      "name": "Dr. Ravinder Kaur",
+      "designation": "HoD – Economics",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-31",
+      "name": "Dr. Anju Gupta",
+      "designation": "HoD – Political Science",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-32",
+      "name": "Dr. Manisha Tiwari",
+      "designation": "HoD – Psychology",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-33",
+      "name": "Dr. Bhavana Sharma",
+      "designation": "HoD – Computer Science",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-34",
+      "name": "Mr. Shekhar",
+      "designation": "HoD – Computer Applications",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-35",
+      "name": "Mr. Anirudh Sharma",
+      "designation": "HoD – Civil Engineering",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-36",
+      "name": "Dr. Sunita Yadav",
+      "designation": "HoD – Design",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-37",
+      "name": "Dr. Ritu Dixit",
+      "designation": "HoD – MBA",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-38",
+      "name": "Ms. Vaishnavi Hitendra Thakre",
+      "designation": "HoD – Forensic Science",
+      "category": "HoDs",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-39",
+      "name": "Dr. Vivek Anand",
+      "designation": "Dean – Academics",
+      "category": "Academic offices",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-40",
+      "name": "Dr. Sanjay Sharma",
+      "designation": "Dean – Research",
+      "category": "Academic offices",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-41",
+      "name": "Dr. Sapna Sharma",
+      "designation": "Dean – ISR",
+      "category": "Academic offices",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-42",
+      "name": "Dr. Ruchi Seth",
+      "designation": "Director – IQAC",
+      "category": "Academic offices",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-43",
+      "name": "Dr. K M Singh",
+      "designation": "Controller of Examinations",
+      "category": "Academic offices",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    },
+    {
+      "id": "ju-44",
+      "name": "Dr. Ram Rattan",
+      "designation": "Pro-President",
+      "category": "Academic offices",
+      "url": "https://jecrcuniversity.edu.in/ju-academic-council/",
+      "image": ""
+    }
+  ],
+  "videos": [
+    {
+      "id": "8AYOHVlOUUM",
+      "title": "JECRC campus aerial tour",
+      "provider": "JECRC University"
+    },
+    {
+      "id": "_euKolJzlzg",
+      "title": "New campus tour",
+      "provider": "JECRC University"
+    },
+    {
+      "id": "nLRL_NcnK-4",
+      "title": "Introduction to Programming with Python",
+      "provider": "freeCodeCamp · CS50"
+    }
+  ]
+}
