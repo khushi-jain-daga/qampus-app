@@ -142,5 +142,77 @@
     "url": "https://jecrcuniversity.edu.in/leadership/",
     "tags": "Leadership, official source",
     "reviewed": "2026-12-08"
+  },
+  {
+    "id": "placement",
+    "name": "Training & Placement Cell",
+    "category": "Career",
+    "description": "Placement preparation, training and published recruitment information",
+    "url": "https://jecrcuniversity.edu.in/placements/",
+    "tags": "Placements, career",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "internships",
+    "name": "Internships at JECRC",
+    "category": "Career",
+    "description": "University information on experiential learning and internships",
+    "url": "https://jecrcuniversity.edu.in/internships/",
+    "tags": "Internships, experience",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "clubs",
+    "name": "Clubs & Communities",
+    "category": "Community",
+    "description": "Official directory for cultural and technical communities",
+    "url": "https://jecrcuniversity.edu.in/clubs-communities/",
+    "tags": "Clubs, volunteering, culture",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "oia",
+    "name": "Office of International Affairs",
+    "category": "Career",
+    "description": "University information on global education and exchange",
+    "url": "https://jecrcuniversity.edu.in/office-of-international-affairs/",
+    "tags": "International, exchange",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "research",
+    "name": "Research at JECRC",
+    "category": "Technology",
+    "description": "Research facilities and academic collaborations",
+    "url": "https://jecrcuniversity.edu.in/research-at-jecrc-university/",
+    "tags": "Research, labs, innovation",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "library",
+    "name": "Central Library",
+    "category": "University",
+    "description": "University library and digital learning resources",
+    "url": "https://jecrcuniversity.edu.in/central-library/",
+    "tags": "Reading, learning, research",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "sports",
+    "name": "Sports at JU",
+    "category": "Community",
+    "description": "University sports and athletic activities",
+    "url": "https://jecrcuniversity.edu.in/sports-at-ju/",
+    "tags": "Fitness, sports, teamwork",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "industry",
+    "name": "Corporate Connections",
+    "category": "Career",
+    "description": "University information about industry partnerships",
+    "url": "https://jecrcuniversity.edu.in/corporate-connections-jecrc-university/",
+    "tags": "Industry, certifications, career",
+    "reviewed": "2026-12-08"
   }
 ]
