@@ -98,3 +98,53 @@ Open http://127.0.0.1:8000/api/knowledge/inventory directly in your browser. A J
 
 ## Mobile connection fix
 Use `ipconfig` on the laptop and find the Wi-Fi adapter IPv4, not the example address 192.168.1.5. Start backend with learning demo disabled and `--host 0.0.0.0` on trusted private Wi-Fi only. Open `http://YOUR_IPV4:8000/api/health` in the phone browser first. In QAMPUS Profile, enter the actual `http://YOUR_IPV4:8000` and Save & test connection. Session-only setting. Protected learning access remains laptop-loopback only. No need to install new packages for this update.
+
+
+## End-to-end viva: mentor-reviewed projects (2026-12-08)
+
+This demonstration uses a separate disposable SQLite database with fictional accounts.
+Do not use real university records. Start the backend on loopback only, with the
+protected learning demo explicitly enabled. These commands assume a Windows
+PowerShell terminal at the repository root and an installed virtual environment.
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+$env:QAMPUS_LEARNING_DB="local_data/viva-demo.sqlite"
+$env:QAMPUS_ENABLE_LEARNING_DEMO="1"
+$env:QAMPUS_ENABLE_LOCAL_ACCOUNTS="0"
+$env:QAMPUS_ENABLE_GENERATIVE_AI="false"
+python -m backend.learning_store --db $env:QAMPUS_LEARNING_DB seed
+python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --no-proxy-headers
+```
+
+Use a new database filename if the seed command reports that the file is already initialized.
+Keep the generated passwords private. In a second PowerShell terminal:
+
+```powershell
+$env:EXPO_PUBLIC_QAMPUS_API_URL="http://127.0.0.1:8000"
+npx expo start --web --port 8081 --clear
+```
+
+1. Select Student, open Learning studio > Mentor & linked performance (or Profile >
+   Student demo sign-in), sign in as student_demo, and open Projects.
+2. Submit a fictional project with a descriptive outcome and a safe public evidence
+   URL. Observe pending status and no project reward.
+3. Sign out, return Home, switch to Teacher, open Assigned student progress, and
+   sign in as teacher_demo. Open Projects for the assigned student.
+4. Request revision with specific feedback. Sign out and switch to Student.
+   Open Projects, select Revise submission, improve the outcome, and resubmit using
+   the same evidence URL.
+5. Switch to Teacher again and mark the pending submission reviewed with feedback.
+   The database awards 50 XP exactly once.
+6. Switch to Parent, sign in as parent_demo, and inspect the linked student's
+   Projects and Progress. No submission or review action is shown.
+7. Optionally demonstrate that an unlinked student is inaccessible, and that student
+   revocation removes a parent's access. Restore links only if needed for the demo.
+
+The mentor decision is a fictional human-review event, not official university
+certification. URL syntax is checked; linked evidence content is not automatically
+verified. The project submission view is backed by the local SQLite database.
+Personal Growth Passport and the authenticated learning XP remain separate.
+Stop the loopback backend after the demonstration. For a phone on Wi-Fi, restart
+with the protected learning demo disabled and follow the public-information LAN
+instructions above.
