@@ -8,11 +8,12 @@ import {Ionicons} from "@expo/vector-icons";
 import {ActivityIndicator,ImageBackground,Modal,Pressable,ScrollView,StyleSheet,Text,View,useWindowDimensions} from "react-native";
 import {SafeAreaView} from "react-native-safe-area-context";
 import {LinearGradient} from "expo-linear-gradient";
+import QampusBrand from "@/components/qampus-brand";
 import {GrowthProvider} from "@/components/growth-provider";
 import {RoleProvider,useRole,type Role} from "@/components/qampus-role";
 export default function RootLayout(){const [loaded,error]=useFonts(Ionicons.font);const [backendReady,setBackendReady]=useState(false);useEffect(()=>{restoreBackendAddress().finally(()=>setBackendReady(true))},[]);if((!loaded&&!error)||!backendReady)return <View style={{flex:1,backgroundColor:"#101113",alignItems:"center",justifyContent:"center"}}><ActivityIndicator color="#E6BF68"/></View>;return <RoleProvider><GrowthProvider><WorkspaceNavigator/><WelcomeGate/></GrowthProvider></RoleProvider>}
 
-function WorkspaceNavigator(){const {role}=useRole();return <><StatusBar style="light"/><Stack screenOptions={{headerShown:false}}><Stack.Screen name="(tabs)"/><Stack.Screen name="chat"/><Stack.Screen name="services"/><Stack.Screen name="learning"/><Stack.Screen name="university"/><Stack.Screen name="campus-story"/><Stack.Screen name="viva-demo"/><Stack.Protected guard={role==="Student"}><Stack.Screen name="code-arena"/><Stack.Screen name="missions"/></Stack.Protected><Stack.Screen name="course-library"/><Stack.Screen name="campus-directory" options={{headerShown:true,title:"Campus directory",headerStyle:{backgroundColor:"#101113"},headerTintColor:"#E6BF68"}}/><Stack.Screen name="campus-tour" options={{headerShown:true,title:"Campus visual tour",headerStyle:{backgroundColor:"#101113"},headerTintColor:"#E6BF68"}}/></Stack></>}
+function WorkspaceNavigator(){const {role}=useRole();return <><StatusBar style="light"/><Stack screenOptions={{headerShown:false}}><Stack.Screen name="(tabs)"/><Stack.Screen name="chat"/><Stack.Screen name="campus-search"/><Stack.Screen name="services"/><Stack.Screen name="learning"/><Stack.Screen name="university"/><Stack.Screen name="campus-story"/><Stack.Screen name="viva-demo"/><Stack.Protected guard={role==="Student"}><Stack.Screen name="code-arena"/><Stack.Screen name="missions"/></Stack.Protected><Stack.Screen name="course-library"/><Stack.Screen name="campus-directory" options={{headerShown:true,title:"Campus directory",headerStyle:{backgroundColor:"#101113"},headerTintColor:"#E6BF68"}}/><Stack.Screen name="campus-tour" options={{headerShown:true,title:"Campus visual tour",headerStyle:{backgroundColor:"#101113"},headerTintColor:"#E6BF68"}}/></Stack></>}
 
 const GOLD="#D4AF37";
 const choices:{role:Role;name:string;subtitle:string;icon:React.ComponentProps<typeof Ionicons>["name"]}[]=[
@@ -32,7 +33,7 @@ function WelcomeGate(){
  <ImageBackground source={require("@/assets/images/Drone-Image-JU.jpg")} resizeMode="cover" style={[intro.image,wide?{flex:1,minHeight:520}:{height:Math.min(310,Math.max(210,height*.34))}]} imageStyle={{borderRadius:20}}>
  <LinearGradient colors={["rgba(0,0,0,.15)","rgba(0,0,0,.28)","#100C09"]} locations={[0,.38,1]} style={intro.hero}>
  <View style={intro.badge}><Text style={intro.badgeText}>JECRC · CAMPUS PROTOTYPE</Text></View>
- <View style={{gap:8}}><Text style={intro.brand}>QAMPUS</Text><Text style={intro.tagline}>YOUR CAMPUS.{"\n"}YOUR FUTURE.</Text><Text style={intro.sub}>A Live Intelligence Hub</Text></View>
+ <View style={{gap:8}}><QampusBrand/><Text style={intro.tagline}>YOUR CAMPUS.{"\n"}YOUR FUTURE.</Text><Text style={intro.sub}>A Live Intelligence Hub</Text></View>
  </LinearGradient></ImageBackground>
  <View style={[intro.panel,wide&&{flex:1,paddingHorizontal:32,justifyContent:"center"}]}>
  <Text style={intro.eyebrow}>WELCOME TO QAMPUS</Text>
@@ -52,7 +53,6 @@ const intro=StyleSheet.create({
  hero:{flex:1,padding:22,justifyContent:"space-between"},
  badge:{alignSelf:"flex-start",backgroundColor:GOLD,borderRadius:5,paddingHorizontal:9,paddingVertical:6},
  badgeText:{color:"#171109",fontWeight:"900",fontSize:10,letterSpacing:.8},
- brand:{color:"#FFF",fontSize:42,fontWeight:"900",letterSpacing:2},
  tagline:{color:"#FFF",fontSize:25,lineHeight:29,fontWeight:"800",letterSpacing:.8},
  sub:{color:GOLD,fontSize:13,fontWeight:"700"},
  panel:{gap:12,paddingHorizontal:4,paddingBottom:6},
