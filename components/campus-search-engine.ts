@@ -21,7 +21,7 @@ export const destinations=[
 {id:"documents",title:"Notice intelligence",group:"Services",terms:"document analysis extract deadlines report"}
 ] as const;
 export type DestinationId=typeof destinations[number]["id"];
-const tokens=(x:string)=>x.toLowerCase().match(/[a-z0-9]+/g)||[];
+const tokens=(x:string):string[]=>x.toLowerCase().match(/[a-z0-9]+/g)||[];
 export function findDestinations(query:string){
  const q=[...new Set(tokens(query))];
  if(!q.length)return destinations.slice(0,6);
