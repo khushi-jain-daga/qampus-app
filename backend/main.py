@@ -48,6 +48,11 @@ except ImportError:
     from unified_routes import router as unified_router
     from selective_retrieval import answer as evidence_answer
 app.include_router(unified_router)
+try:
+    from .connect_routes import router as connect_router
+except ImportError:
+    from connect_routes import router as connect_router
+app.include_router(connect_router)
 
 configured_origins = [
     origin.strip()

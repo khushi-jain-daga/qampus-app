@@ -202,6 +202,10 @@ export default function AdvancedDashboard() {
           <Text style={{color:"#D4AF37",fontSize:18,fontWeight:"bold"}}>QAMPUS Explore &amp; Career</Text>
           <Text style={{color:"#ddd",marginTop:6}}>Find resources, discover opportunities and assess skill gaps.</Text>
         </TouchableOpacity>
+        <TouchableOpacity style={{margin:16,padding:18,borderRadius:16,backgroundColor:"#193956",borderColor:"#D4AF37",borderWidth:1}} onPress={()=>Linking.openURL(qampusApiUrl("/qampus")).catch(()=>Alert.alert("Connection error","Start the QAMPUS 2.5 backend and try again."))}>
+          <Text style={{color:"#D4AF37",fontSize:20,fontWeight:"bold"}}>QAMPUS Intelligence Hub</Text>
+          <Text style={{color:"#ddd",marginTop:6}}>One workspace for evidence search, discovery and local collaboration.</Text>
+        </TouchableOpacity>
         {/* NOTIFICATION BULLETIN CARD - LINKED TO UNIVERSITY PORTAL */}
         <View style={styles.newsSection}>
           <TouchableOpacity

@@ -49,3 +49,9 @@ app-example
 __pycache__/
 *.py[cod]
 .venv/
+
+# QAMPUS local prototype records (never commit)
+local_data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
