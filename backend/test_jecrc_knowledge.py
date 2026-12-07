@@ -3,7 +3,7 @@ from . import jecrc_knowledge as k
 
 class KnowledgeTests(unittest.TestCase):
     def test_counts(self):
-        self.assertEqual(k.inventory()["counts"],{"sources":27,"schools":11,"fees":46,"facts":32})
+        self.assertEqual(k.inventory()["counts"],{"sources":33,"schools":11,"fees":46,"facts":137})
     def test_provenance(self):
         for table in ("schools","fees","facts"):
             for x in k.DATA[table]:self.assertIn(x["source_id"],k.SOURCES)
@@ -25,3 +25,13 @@ class KnowledgeTests(unittest.TestCase):
         self.assertEqual(k.search("B.Tech CSE","fee","2027-28")["decision"],"abstain")
     def test_fee_rank(self):
         self.assertEqual(k.search("B.Tech CSE","fee")["results"][0]["id"],"fee-01")
+
+    def test_hostel_installments(self):
+        for f in k.DATA["facts"]:
+            v=f.get("value",{})
+            if "first_installment_inr" in v:
+                self.assertEqual(v["first_installment_inr"]+v["second_installment_inr"],v["annual_inr"]+(v.get("registration_inr") or 0))
+    def test_refund_conflict(self):
+        self.assertEqual(k.search("academic admission withdrawal refund","fact")["decision"],"verify")
+    def test_lab_locations(self):
+        self.assertTrue(any("Nyay Bhawan" in f["summary"] for f in k.search("life sciences research lab","fact")["results"]))

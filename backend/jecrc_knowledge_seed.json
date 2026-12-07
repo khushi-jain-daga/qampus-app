@@ -1,7 +1,7 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "reviewed_on": "2026-12-07",
-  "method": "Curated structured records from publicly indexed university pages. Cached snapshots may be stale. No login or private records.",
+  "method": "Curated facts and numeric values from official indexed JECRC pages inspected on review date; no private records. Historical and ambiguous policies are labeled. Landing page directory entries are not extracted documents.",
   "sources": [
     {
       "id": "home",
@@ -55,8 +55,8 @@
       "authority": "official university website",
       "reviewed_on": "2026-12-07",
       "access": "public landing page",
-      "status": "discovered",
-      "note": "Web-indexed source reviewed; not a live crawl."
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected on review date; index snapshot may be older."
     },
     {
       "id": "fee",
@@ -66,8 +66,8 @@
       "authority": "official university website",
       "reviewed_on": "2026-12-07",
       "access": "public landing page",
-      "status": "discovered",
-      "note": "Web-indexed source reviewed; not a live crawl."
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected on review date; index snapshot may be older."
     },
     {
       "id": "scholarship",
@@ -77,8 +77,8 @@
       "authority": "official university website",
       "reviewed_on": "2026-12-07",
       "access": "public landing page",
-      "status": "discovered",
-      "note": "Web-indexed source reviewed; not a live crawl."
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected on review date; index snapshot may be older."
     },
     {
       "id": "courses",
@@ -110,8 +110,8 @@
       "authority": "official university website",
       "reviewed_on": "2026-12-07",
       "access": "public landing page",
-      "status": "discovered",
-      "note": "Web-indexed source reviewed; not a live crawl."
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected on review date; index snapshot may be older."
     },
     {
       "id": "faq",
@@ -132,8 +132,8 @@
       "authority": "official university website",
       "reviewed_on": "2026-12-07",
       "access": "public landing page",
-      "status": "discovered",
-      "note": "Web-indexed source reviewed; not a live crawl."
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected on review date; index snapshot may be older."
     },
     {
       "id": "hostelrules",
@@ -154,8 +154,8 @@
       "authority": "official university website",
       "reviewed_on": "2026-12-07",
       "access": "public landing page",
-      "status": "discovered",
-      "note": "Web-indexed source reviewed; not a live crawl."
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected on review date; index snapshot may be older."
     },
     {
       "id": "library",
@@ -165,8 +165,8 @@
       "authority": "official university website",
       "reviewed_on": "2026-12-07",
       "access": "public landing page",
-      "status": "discovered",
-      "note": "Web-indexed source reviewed; not a live crawl."
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected on review date; index snapshot may be older."
     },
     {
       "id": "research",
@@ -176,8 +176,8 @@
       "authority": "official university website",
       "reviewed_on": "2026-12-07",
       "access": "public landing page",
-      "status": "discovered",
-      "note": "Web-indexed source reviewed; not a live crawl."
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected on review date; index snapshot may be older."
     },
     {
       "id": "clubs",
@@ -187,8 +187,8 @@
       "authority": "official university website",
       "reviewed_on": "2026-12-07",
       "access": "public landing page",
-      "status": "discovered",
-      "note": "Web-indexed source reviewed; not a live crawl."
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected on review date; index snapshot may be older."
     },
     {
       "id": "students",
@@ -231,8 +231,8 @@
       "authority": "official university website",
       "reviewed_on": "2026-12-07",
       "access": "public landing page",
-      "status": "discovered",
-      "note": "Web-indexed source reviewed; not a live crawl."
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected on review date; index snapshot may be older."
     },
     {
       "id": "partners",
@@ -264,8 +264,8 @@
       "authority": "official university website",
       "reviewed_on": "2026-12-07",
       "access": "public landing page",
-      "status": "discovered",
-      "note": "Web-indexed source reviewed; not a live crawl."
+      "status": "web_source_reviewed",
+      "note": "Official indexed page inspected on review date; index snapshot may be older."
     },
     {
       "id": "convocation",
@@ -299,6 +299,72 @@
       "access": "public landing page",
       "status": "discovered",
       "note": "Web-indexed source reviewed; not a live crawl."
+    },
+    {
+      "id": "refund",
+      "url": "https://jecrcuniversity.edu.in/refund-policy/",
+      "title": "Admission withdrawal and refund",
+      "category": "finance",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public page",
+      "status": "web_source_reviewed",
+      "note": "Retrieved via indexed official page; confirm current live policy before acting."
+    },
+    {
+      "id": "campus",
+      "url": "https://jecrcuniversity.edu.in/jecrc-university-campus/",
+      "title": "Jaipur campus profile",
+      "category": "university",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public page",
+      "status": "web_source_reviewed",
+      "note": "Retrieved via indexed official page; confirm current live policy before acting."
+    },
+    {
+      "id": "facilities",
+      "url": "https://jecrcuniversity.edu.in/gymnasium-cafeteria-medical-facility/",
+      "title": "Campus dining, gym and medical facilities",
+      "category": "campus_life",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public page",
+      "status": "web_source_reviewed",
+      "note": "Retrieved via indexed official page; confirm current live policy before acting."
+    },
+    {
+      "id": "sport",
+      "url": "https://jecrcuniversity.edu.in/sport-facility/",
+      "title": "Sports and JU VERVE",
+      "category": "campus_life",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public page",
+      "status": "web_source_reviewed",
+      "note": "Retrieved via indexed official page; confirm current live policy before acting."
+    },
+    {
+      "id": "iaeste",
+      "url": "https://jecrcuniversity.edu.in/global-outreach-cell-iaeste-lc-jecrc/",
+      "title": "International internships",
+      "category": "careers",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public page",
+      "status": "web_source_reviewed",
+      "note": "Retrieved via indexed official page; confirm current live policy before acting."
+    },
+    {
+      "id": "meeligibility",
+      "url": "https://jecrcuniversity.edu.in/admission/b-tech-mechanical-engineering-lt-edutech/",
+      "title": "Mechanical Engineering L&T EduTech eligibility",
+      "category": "admission",
+      "authority": "official university website",
+      "reviewed_on": "2026-12-07",
+      "access": "public page",
+      "status": "web_source_reviewed",
+      "note": "Retrieved via indexed official page; confirm current live policy before acting."
     }
   ],
   "schools": [
@@ -1228,7 +1294,7 @@
       "id": "fact-02",
       "source_id": "scholarship",
       "title": "Merit scholarship",
-      "summary": "The published table lists 15% of tuition for 70–84.99% aggregate at 10+2 and 25% for 85% or above, subject to the programme and policy conditions.",
+      "summary": "UG/B.Tech merit: 70–84.99% qualifying aggregate gives 15% tuition discount; 85%+ gives 25%, subject to policy.",
       "keywords": "scholarship merit marks discount eligibility",
       "session": "2026-27",
       "status": "conditional",
@@ -1278,7 +1344,7 @@
       "id": "fact-07",
       "source_id": "support",
       "title": "No-dues and document requests",
-      "summary": "The Single Window portal is the official starting point for no-dues, document requests, queries and support.",
+      "summary": "Single Window support portal handles no-dues (pass-out students only), documents and support queries.",
       "keywords": "no dues certificate document grievance help",
       "session": null,
       "status": "reported",
@@ -1533,6 +1599,1374 @@
       "session": null,
       "status": "directory",
       "campus": "Jaipur"
+    },
+    {
+      "id": "fact-033",
+      "source_id": "scholarship",
+      "title": "JEE Main scholarship band",
+      "summary": "General-category JEE Main 2026 percentile 85–89.99: 15% of tuition for B.Tech.",
+      "keywords": "jee percentile merit tuition",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "percentile_min": 85,
+        "percentile_max": 89.99,
+        "tuition_discount_percent": 15
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-034",
+      "source_id": "scholarship",
+      "title": "JEE Main upper scholarship band",
+      "summary": "The stated upper band is strictly above 90 percentile, with 25% tuition discount. Exactly 90 needs confirmation.",
+      "keywords": "jee percentile 90 scholarship merit",
+      "session": "2026-27",
+      "status": "conflict",
+      "value": {
+        "percentile_gt": 90,
+        "tuition_discount_percent": 25
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-035",
+      "source_id": "scholarship",
+      "title": "CAT scholarship band",
+      "summary": "MBA: CAT 2025 percentile 40–59.99 gives 15% of tuition.",
+      "keywords": "cat mba merit scholarship",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "percentile_min": 40,
+        "percentile_max": 59.99,
+        "tuition_discount_percent": 15
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-036",
+      "source_id": "scholarship",
+      "title": "CAT upper scholarship band",
+      "summary": "MBA: CAT 2025 percentile above 60 gives 25% of tuition; exact 60 is not specified.",
+      "keywords": "cat mba 60 scholarship",
+      "session": "2026-27",
+      "status": "conflict",
+      "value": {
+        "percentile_gt": 60,
+        "tuition_discount_percent": 25
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-037",
+      "source_id": "scholarship",
+      "title": "Additional scholarship categories",
+      "summary": "A one-time 10% tuition benefit is listed for specified NCC, alumni, sibling, employee, family and eligible sports categories; confirm evidence requirements.",
+      "keywords": "additional sibling alumni ncc sports single girl scholarship",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "tuition_discount_percent": 10,
+        "one_time": true
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-038",
+      "source_id": "scholarship",
+      "title": "Scholarship combination limit",
+      "summary": "For merit bands 1–4, the higher eligible award applies rather than summing awards.",
+      "keywords": "combine multiple merit discount",
+      "session": "2026-27",
+      "status": "conditional",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-039",
+      "source_id": "scholarship",
+      "title": "Scholarship annual review",
+      "summary": "Awards are reviewed after the even semester; lost awards may be restored following a later qualifying review.",
+      "keywords": "review restoration scholarship even semester",
+      "session": "2026-27",
+      "status": "conditional",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-040",
+      "source_id": "scholarship",
+      "title": "Scholarship disciplinary withdrawal",
+      "summary": "Withdrawal for established misconduct is not reversible through later academic improvement.",
+      "keywords": "discipline misconduct scholarship",
+      "session": "2026-27",
+      "status": "conditional",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-041",
+      "source_id": "admission",
+      "title": "B.Tech admission preference",
+      "summary": "Priority order: JEE Main 2026, relevant CUET-UG 2026, then Class XII aggregate for remaining places.",
+      "keywords": "admission engineering jee cuet merit preference",
+      "session": "2026-27",
+      "status": "conditional",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-042",
+      "source_id": "admission",
+      "title": "PG admission preference",
+      "summary": "Applicable CUET-PG 2026 results take priority over qualifying examination merit.",
+      "keywords": "postgraduate pg cuet admission merit",
+      "session": "2026-27",
+      "status": "conditional",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-043",
+      "source_id": "admission",
+      "title": "Provisional admission evidence deadline",
+      "summary": "Eligibility proof was due 31 October 2026; noncompliance can cancel admission without refund.",
+      "keywords": "admission provisional proof eligibility deadline",
+      "session": "2026-27",
+      "status": "historical",
+      "value": {
+        "date": "2026-10-31"
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-044",
+      "source_id": "admission",
+      "title": "Admission cutoff",
+      "summary": "Published cutoff: 31 August 2026, subject to authorized extension.",
+      "keywords": "admission last date cutoff",
+      "session": "2026-27",
+      "status": "historical",
+      "value": {
+        "date": "2026-08-31"
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-045",
+      "source_id": "admission",
+      "title": "Eligibility marks relaxation",
+      "summary": "Five-percentage-point relaxation listed for women, SC, ST and Rajasthan OBC non-creamy-layer candidates.",
+      "keywords": "admission eligibility relaxation marks",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "percentage_points": 5
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-046",
+      "source_id": "admission",
+      "title": "NRI seats",
+      "summary": "The page states 15% of programme seats reserved for NRIs.",
+      "keywords": "nri admission seats reservation",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "percent": 15
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-047",
+      "source_id": "admission",
+      "title": "Transfer scholarship exclusion",
+      "summary": "Transfer and lateral-entry admissions are excluded from the scholarship scheme.",
+      "keywords": "lateral transfer scholarship",
+      "session": "2026-27",
+      "status": "conditional",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-048",
+      "source_id": "admission",
+      "title": "Attendance minimum",
+      "summary": "At least 75% attendance per subject in odd, even and summer semesters is required; otherwise detention may apply.",
+      "keywords": "attendance exam detained subject minimum",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "percent": 75
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-049",
+      "source_id": "admission",
+      "title": "Attendance exceptional relaxation",
+      "summary": "Up to 10 percentage points may be relaxed by competent authorities on valid grounds; not automatic.",
+      "keywords": "attendance exemption relaxation dean hod",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "max_percentage_points": 10
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-050",
+      "source_id": "admission",
+      "title": "Hospitalization evidence",
+      "summary": "Medical documents should be submitted within seven days of discharge for hospitalization-based relaxation.",
+      "keywords": "attendance medical hospital discharge papers",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "days": 7
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-051",
+      "source_id": "admission",
+      "title": "Attendance tracking",
+      "summary": "Student and parent ERP accounts provide attendance details; separate shortage notices are not promised.",
+      "keywords": "parent erp attendance shortage notice",
+      "session": "2026-27",
+      "status": "conditional",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-052",
+      "source_id": "meeligibility",
+      "title": "Mechanical L&T programme entry",
+      "summary": "Class XII aggregate minimum 60%, with English, Physics, Mathematics and one specified science or vocational subject passed.",
+      "keywords": "mechanical engineering eligibility lt edutech subjects",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "aggregate_min_percent": 60
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-053",
+      "source_id": "transport",
+      "title": "On-campus AC three-seated single-occupancy category",
+      "summary": "Annual ₹172000; first ₹108000, second ₹69000; ₹5000 registration included in first. GST extra if applicable.",
+      "keywords": "hostel accommodation room cost fee installment",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "annual_inr": 172000,
+        "registration_inr": 5000,
+        "first_installment_inr": 108000,
+        "second_installment_inr": 69000
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-054",
+      "source_id": "transport",
+      "title": "On-campus non-AC three-seated single-occupancy category",
+      "summary": "Annual ₹142000; first ₹90000, second ₹57000; ₹5000 registration included in first. GST extra if applicable.",
+      "keywords": "hostel accommodation room cost fee installment",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "annual_inr": 142000,
+        "registration_inr": 5000,
+        "first_installment_inr": 90000,
+        "second_installment_inr": 57000
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-055",
+      "source_id": "transport",
+      "title": "On-campus non-AC four-seated single-occupancy category",
+      "summary": "Annual ₹127000; first ₹81000, second ₹51000; ₹5000 registration included in first. GST extra if applicable.",
+      "keywords": "hostel accommodation room cost fee installment",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "annual_inr": 127000,
+        "registration_inr": 5000,
+        "first_installment_inr": 81000,
+        "second_installment_inr": 51000
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-056",
+      "source_id": "transport",
+      "title": "UG hostel allotment duration",
+      "summary": "UG hostel allotment is limited to two years or four semesters; availability required.",
+      "keywords": "hostel undergraduate duration allotment",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "years": 2,
+        "semesters": 4
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-057",
+      "source_id": "transport",
+      "title": "Hostel fee coverage",
+      "summary": "Charges cover ten months; summer-semester accommodation is separately priced.",
+      "keywords": "hostel summer months fee",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "months": 10
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-058",
+      "source_id": "transport",
+      "title": "Hosteller gym charge",
+      "summary": "Optional gym use costs ₹1,000 per semester, non-refundable.",
+      "keywords": "hostel gym fee semester",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "inr_per_semester": 1000
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-059",
+      "source_id": "transport",
+      "title": "Bus annual charge",
+      "summary": "Annual bus charge ₹55,000; installments ₹33,000 and ₹22,000; GST may apply.",
+      "keywords": "bus transportation fee cost installment",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "annual_inr": 55000,
+        "first_installment_inr": 33000,
+        "second_installment_inr": 22000
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-060",
+      "source_id": "transport",
+      "title": "Bus seat and route limitation",
+      "summary": "Bus access depends on available seats and designated pickup points; routes need direct confirmation.",
+      "keywords": "transport bus routes stops seat",
+      "session": "2026-27",
+      "status": "conditional",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-061",
+      "source_id": "transport",
+      "title": "Residential and transport commitment",
+      "summary": "Midyear non-use does not ordinarily cancel the second installment. Distinct admission-withdrawal rules exist.",
+      "keywords": "hostel bus cancel refund second installment",
+      "session": "2026-27",
+      "status": "conditional",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-062",
+      "source_id": "hostels",
+      "title": "Green Meadows boys double approved hostel fee",
+      "summary": "Ten-month charge ₹155000; installments ₹93000 and ₹62000. Registration split unspecified.",
+      "keywords": "off campus approved hostel room fee accommodation",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "annual_inr": 155000,
+        "first_installment_inr": 93000,
+        "second_installment_inr": 62000,
+        "months": 10,
+        "registration_inr": null
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-063",
+      "source_id": "hostels",
+      "title": "Seasons Park girls double approved hostel fee",
+      "summary": "Ten-month charge ₹165000; installments ₹99000 and ₹66000. Registration split unspecified.",
+      "keywords": "off campus approved hostel room fee accommodation",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "annual_inr": 165000,
+        "first_installment_inr": 99000,
+        "second_installment_inr": 66000,
+        "months": 10,
+        "registration_inr": null
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-064",
+      "source_id": "hostels",
+      "title": "Seasons Park girls triple approved hostel fee",
+      "summary": "Ten-month charge ₹150000; installments ₹90000 and ₹60000. Registration split unspecified.",
+      "keywords": "off campus approved hostel room fee accommodation",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "annual_inr": 150000,
+        "first_installment_inr": 90000,
+        "second_installment_inr": 60000,
+        "months": 10,
+        "registration_inr": null
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-065",
+      "source_id": "hostels",
+      "title": "Dreamers Nest girls double approved hostel fee",
+      "summary": "Ten-month charge ₹150000; installments ₹90000 and ₹60000. Registration split unspecified.",
+      "keywords": "off campus approved hostel room fee accommodation",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "annual_inr": 150000,
+        "first_installment_inr": 90000,
+        "second_installment_inr": 60000,
+        "months": 10,
+        "registration_inr": null
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-066",
+      "source_id": "hostels",
+      "title": "Dreamers Nest girls triple approved hostel fee",
+      "summary": "Ten-month charge ₹140000; installments ₹84000 and ₹56000. Registration split unspecified.",
+      "keywords": "off campus approved hostel room fee accommodation",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "annual_inr": 140000,
+        "first_installment_inr": 84000,
+        "second_installment_inr": 56000,
+        "months": 10,
+        "registration_inr": null
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-067",
+      "source_id": "hostels",
+      "title": "Shree Ram girls double approved hostel fee",
+      "summary": "Ten-month charge ₹160000; installments ₹96000 and ₹64000. Registration split unspecified.",
+      "keywords": "off campus approved hostel room fee accommodation",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "annual_inr": 160000,
+        "first_installment_inr": 96000,
+        "second_installment_inr": 64000,
+        "months": 10,
+        "registration_inr": null
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-068",
+      "source_id": "hostels",
+      "title": "Shree Ram girls triple approved hostel fee",
+      "summary": "Ten-month charge ₹145000; installments ₹87000 and ₹58000. Registration split unspecified.",
+      "keywords": "off campus approved hostel room fee accommodation",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "annual_inr": 145000,
+        "first_installment_inr": 87000,
+        "second_installment_inr": 58000,
+        "months": 10,
+        "registration_inr": null
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-069",
+      "source_id": "hostels",
+      "title": "Approved hostel network",
+      "summary": "The university lists four on-campus and four approved off-campus hostels, approximately 6–7 km radius for off-campus facilities.",
+      "keywords": "hostel location approved off campus",
+      "session": null,
+      "status": "reported",
+      "value": {
+        "on_campus": 4,
+        "off_campus": 4
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-070",
+      "source_id": "hostels",
+      "title": "Approved hostel transport",
+      "summary": "Off-campus shuttle service is advertised; confirm operating schedule.",
+      "keywords": "hostel shuttle connectivity",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-071",
+      "source_id": "hostels",
+      "title": "Approved hostel facilities",
+      "summary": "The directory describes furnished rooms, Wi-Fi, meals and security arrangements; amenities vary.",
+      "keywords": "hostel wifi meals security furnished",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-072",
+      "source_id": "hostels",
+      "title": "Unique Green Meadows location",
+      "summary": "Sitapura, Beelwa Kalan, Jaipur; see official directory for address.",
+      "keywords": "hostel address location off campus",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-073",
+      "source_id": "hostels",
+      "title": "Dreamers Nest location",
+      "summary": "Ramchandrapura, Vidhani, Jaipur; see official directory for address.",
+      "keywords": "hostel address location off campus",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-074",
+      "source_id": "hostels",
+      "title": "Seasons Park location",
+      "summary": "Vidhani Choraha, Jagatpura, Jaipur; see official directory for address.",
+      "keywords": "hostel address location off campus",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-075",
+      "source_id": "hostels",
+      "title": "Shree Ram Hostel location",
+      "summary": "Tuwariyan Ki Dhani, Vidhani, Jaipur; see official directory for address.",
+      "keywords": "hostel address location off campus",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-076",
+      "source_id": "refund",
+      "title": "Academic admission withdrawal refund",
+      "summary": "Full refund through 30 September 2026; up to ₹1,000 deduction through 31 October. The same page also lists class-start deductions: seek written clarification.",
+      "keywords": "refund academic withdrawal cancellation fees",
+      "session": "2026-27",
+      "status": "conflict",
+      "value": {
+        "full_refund_through": "2026-09-30",
+        "processing_fee_max_inr": 1000,
+        "processing_period_end": "2026-10-31"
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-077",
+      "source_id": "refund",
+      "title": "Late withdrawal refund",
+      "summary": "The date-based rule states no academic refund after 31 October 2026; separate class-start table also appears on the page.",
+      "keywords": "late refund admission withdrawal october",
+      "session": "2026-27",
+      "status": "conflict",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-078",
+      "source_id": "refund",
+      "title": "Bus withdrawal deduction",
+      "summary": "Admission-withdrawal schedule lists ₹3,000, ₹5,000, ₹10,000 or ₹20,000 deductions depending on timing; after 30 days of classes, no refund.",
+      "keywords": "bus refund cancellation deduction",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "deductions_inr": [
+          3000,
+          5000,
+          10000,
+          20000
+        ]
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-079",
+      "source_id": "refund",
+      "title": "Hostel withdrawal deduction",
+      "summary": "Timing-based admission withdrawal deductions: ₹5,000 or 10%, 20%, 50% of annual fee; no refund after 30 days of classes.",
+      "keywords": "hostel withdrawal refund deduction",
+      "session": "2026-27",
+      "status": "conditional",
+      "value": {
+        "fixed_inr": 5000,
+        "percent_options": [
+          10,
+          20,
+          50
+        ]
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-080",
+      "source_id": "library",
+      "title": "Physical books",
+      "summary": "University-reported library figure: 43,130. Date of count unspecified.",
+      "keywords": "library books print library",
+      "session": null,
+      "status": "reported",
+      "value": {
+        "count": 43130,
+        "minimum": false
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-081",
+      "source_id": "library",
+      "title": "E-books",
+      "summary": "University-reported library figure: 17,277. Date of count unspecified.",
+      "keywords": "library ebooks digital library",
+      "session": null,
+      "status": "reported",
+      "value": {
+        "count": 17277,
+        "minimum": false
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-082",
+      "source_id": "library",
+      "title": "E-journals",
+      "summary": "University-reported library figure: 24,758. Date of count unspecified.",
+      "keywords": "library journals library electronic",
+      "session": null,
+      "status": "reported",
+      "value": {
+        "count": 24758,
+        "minimum": false
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-083",
+      "source_id": "library",
+      "title": "Magazines",
+      "summary": "University-reported library figure: 32. Date of count unspecified.",
+      "keywords": "library magazines library",
+      "session": null,
+      "status": "reported",
+      "value": {
+        "count": 32,
+        "minimum": false
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-084",
+      "source_id": "library",
+      "title": "Library buildings",
+      "summary": "University-reported library figure: 2. Date of count unspecified.",
+      "keywords": "library library buildings campus",
+      "session": null,
+      "status": "reported",
+      "value": {
+        "count": 2,
+        "minimum": false
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-085",
+      "source_id": "library",
+      "title": "Library seats (at least)",
+      "summary": "University-reported library figure: 500+. Date of count unspecified.",
+      "keywords": "library library seating capacity",
+      "session": null,
+      "status": "reported",
+      "value": {
+        "count": 500,
+        "minimum": true
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-086",
+      "source_id": "library",
+      "title": "DELNET",
+      "summary": "Library resource discovery network; listed by the central library. Access may depend on subscription.",
+      "keywords": "library digital resource research",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-087",
+      "source_id": "library",
+      "title": "SCC Online",
+      "summary": "Legal case research resource; listed by the central library. Access may depend on subscription.",
+      "keywords": "library digital resource research",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-088",
+      "source_id": "library",
+      "title": "NDLI",
+      "summary": "National Digital Library of India; listed by the central library. Access may depend on subscription.",
+      "keywords": "library digital resource research",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-089",
+      "source_id": "library",
+      "title": "Knowledge Hub",
+      "summary": "Virtual library resource; listed by the central library. Access may depend on subscription.",
+      "keywords": "library digital resource research",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-090",
+      "source_id": "support",
+      "title": "No-dues eligibility",
+      "summary": "Online no-dues application is designated for graduates/pass-out students.",
+      "keywords": "no dues passed out alumni",
+      "session": null,
+      "status": "conditional",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-091",
+      "source_id": "support",
+      "title": "Document and transcript service",
+      "summary": "Student Service Portal handles documents, transcripts and certificates.",
+      "keywords": "transcript degree certificate request",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-092",
+      "source_id": "support",
+      "title": "Support query categories",
+      "summary": "Support form handles hostel, transport, ERP and IT concerns.",
+      "keywords": "query complaint grievance support IT",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-093",
+      "source_id": "clubs",
+      "title": "Abhivyakti",
+      "summary": "Drama and acting. Current recruitment or activity dates not verified.",
+      "keywords": "club community theatre acting",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-094",
+      "source_id": "clubs",
+      "title": "Swaraag",
+      "summary": "Music and group practice. Current recruitment or activity dates not verified.",
+      "keywords": "club community music singing instruments",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-095",
+      "source_id": "clubs",
+      "title": "Terra",
+      "summary": "Environmental awareness. Current recruitment or activity dates not verified.",
+      "keywords": "club community environment sustainability",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-096",
+      "source_id": "clubs",
+      "title": "Amicus Curie",
+      "summary": "Legal learning activities. Current recruitment or activity dates not verified.",
+      "keywords": "club community law legal",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-097",
+      "source_id": "clubs",
+      "title": "Elation",
+      "summary": "Practical exposure and personal development. Current recruitment or activity dates not verified.",
+      "keywords": "club community personality development",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-098",
+      "source_id": "clubs",
+      "title": "3C Catchy Cultural Club",
+      "summary": "Cultural programmes and leadership. Current recruitment or activity dates not verified.",
+      "keywords": "club community cultural dandiya",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-099",
+      "source_id": "clubs",
+      "title": "DOTT",
+      "summary": "Design collaboration. Current recruitment or activity dates not verified.",
+      "keywords": "club community design graphic industrial",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-100",
+      "source_id": "clubs",
+      "title": "Gladiators",
+      "summary": "Competitive gaming. Current recruitment or activity dates not verified.",
+      "keywords": "club community esports gaming",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-101",
+      "source_id": "clubs",
+      "title": "Renegade",
+      "summary": "Rap, hip-hop and beatboxing. Current recruitment or activity dates not verified.",
+      "keywords": "club community rap music",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-102",
+      "source_id": "clubs",
+      "title": "JU Eagles",
+      "summary": "Sports and fitness. Current recruitment or activity dates not verified.",
+      "keywords": "club community sports fitness",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-103",
+      "source_id": "clubs",
+      "title": "Vidblend",
+      "summary": "Filmmaking and editing. Current recruitment or activity dates not verified.",
+      "keywords": "club community video filmmaking",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-104",
+      "source_id": "clubs",
+      "title": "Amazon Student Community",
+      "summary": "Technical peer learning. Current recruitment or activity dates not verified.",
+      "keywords": "club community amazon technology",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-105",
+      "source_id": "clubs",
+      "title": "Microsoft Student Community",
+      "summary": "Technical learning and ambassador activities. Current recruitment or activity dates not verified.",
+      "keywords": "club community microsoft hackathon",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-106",
+      "source_id": "clubs",
+      "title": "Google Crowdsource",
+      "summary": "AI, ML and open-source learning. Current recruitment or activity dates not verified.",
+      "keywords": "club community google machine learning",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-107",
+      "source_id": "clubs",
+      "title": "CodeChef JU",
+      "summary": "Competitive programming. Current recruitment or activity dates not verified.",
+      "keywords": "club community codechef coding",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-108",
+      "source_id": "clubs",
+      "title": "Coding Ninjas JU",
+      "summary": "Coding practice and career learning. Current recruitment or activity dates not verified.",
+      "keywords": "club community coding ninjas",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-109",
+      "source_id": "clubs",
+      "title": "COSEC",
+      "summary": "Development and competitive coding; founded 2017. Current recruitment or activity dates not verified.",
+      "keywords": "club community cosec app web game",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-110",
+      "source_id": "clubs",
+      "title": "Dev Crest",
+      "summary": "AI, data science and software projects. Current recruitment or activity dates not verified.",
+      "keywords": "club community devcrest bootcamp",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-111",
+      "source_id": "campus",
+      "title": "Jaipur campus address",
+      "summary": "Plot IS-2036–2039, Ramchandrapura Industrial Area, Vidhani, Sitapura Extension, Jaipur 303905, Rajasthan, India.",
+      "keywords": "address campus location postal",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-112",
+      "source_id": "campus",
+      "title": "Campus area",
+      "summary": "University campus profile reports 32 acres.",
+      "keywords": "campus size land area",
+      "session": null,
+      "status": "reported",
+      "value": {
+        "acres": 32
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-113",
+      "source_id": "campus",
+      "title": "Campus planning",
+      "summary": "Academic, residential and administrative blocks are separate zones.",
+      "keywords": "campus buildings blocks layout",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-114",
+      "source_id": "facilities",
+      "title": "Campus food court",
+      "summary": "University describes an 18,000 sq ft air-conditioned cafeteria.",
+      "keywords": "food cafeteria dining",
+      "session": null,
+      "status": "reported",
+      "value": {
+        "square_feet": 18000
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-115",
+      "source_id": "facilities",
+      "title": "Food court listed brands",
+      "summary": "Domino’s, Burger Singh, Moti Mahal, Chai Garam and Divine Dosa are listed; outlets may change.",
+      "keywords": "food restaurants campus cafeteria",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-116",
+      "source_id": "facilities",
+      "title": "Campus health support",
+      "summary": "University advertises round-the-clock medical assistance and counselling with Aditya Birla Education Trust.",
+      "keywords": "medical health emergency counselling",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-117",
+      "source_id": "sport",
+      "title": "Sports facilities",
+      "summary": "Listed sports include football, basketball, volleyball, cricket, badminton, table tennis, kabaddi, chess and American football.",
+      "keywords": "sports games facilities",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-118",
+      "source_id": "sport",
+      "title": "JU VERVE",
+      "summary": "Inter-university sports festival described as a three-day event; current dates not confirmed.",
+      "keywords": "sports fest verve competition",
+      "session": null,
+      "status": "reported",
+      "value": {
+        "days": 3
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-119",
+      "source_id": "iaeste",
+      "title": "International internship pathway",
+      "summary": "IAESTE local committee facilitates paid technical internships abroad; contact campus office.",
+      "keywords": "iaeste exchange international internship",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-120",
+      "source_id": "iaeste",
+      "title": "IAESTE selection",
+      "summary": "Academic record, technical ability and English proficiency are stated eligibility considerations; no guarantee of selection.",
+      "keywords": "iaeste eligibility skills english",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-121",
+      "source_id": "iaeste",
+      "title": "IAESTE preparation",
+      "summary": "Selected students receive pre-departure orientation and process support.",
+      "keywords": "iaeste travel orientation internship",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-122",
+      "source_id": "research",
+      "title": "Central Research Lab – Life Sciences",
+      "summary": "Nyay Bhawan; molecular biology and biochemistry instrumentation.",
+      "keywords": "research biology lab",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-123",
+      "source_id": "research",
+      "title": "Central Research Lab – Simulation",
+      "summary": "Vikram Sarabhai Bhawan; computational modelling.",
+      "keywords": "research simulation computational lab",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-124",
+      "source_id": "research",
+      "title": "Central Research Lab – Makerspace",
+      "summary": "Vikram Sarabhai Bhawan; robotics and hardware prototypes.",
+      "keywords": "research robotics makerspace lab",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-125",
+      "source_id": "research",
+      "title": "Patent support",
+      "summary": "University describes funding patent filing and sharing commercialization royalties; confirm current scheme eligibility.",
+      "keywords": "patent intellectual property funding",
+      "session": null,
+      "status": "reported",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-126",
+      "source_id": "research",
+      "title": "TIDE research grant",
+      "summary": "Reported MeitY Technology Incubation and Development of Entrepreneurs grant: ₹3.1 crore.",
+      "keywords": "tide meity incubation funding",
+      "session": null,
+      "status": "historical",
+      "value": {
+        "inr": 31000000
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-127",
+      "source_id": "research",
+      "title": "Genesis G1 grant",
+      "summary": "Reported MeitY grant of ₹12 crore to the incubation centre for tech startups.",
+      "keywords": "genesis startup incubation meity",
+      "session": null,
+      "status": "historical",
+      "value": {
+        "inr": 120000000
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-128",
+      "source_id": "research",
+      "title": "DST-DAAD collaboration",
+      "summary": "Reported Indo-German polymer research grant of ₹10 lakh.",
+      "keywords": "dst daad germany research collaboration",
+      "session": "2019",
+      "status": "historical",
+      "value": {
+        "inr": 1000000
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-129",
+      "source_id": "placements",
+      "title": "2025–26 on-campus offers",
+      "summary": "University reports 2,104+ offers; page also calls this students placed, so unique count is unclear.",
+      "keywords": "placement package offer recruiter CRT training",
+      "session": "2025-26",
+      "status": "historical",
+      "value": {
+        "minimum_offers": 2104
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-130",
+      "source_id": "placements",
+      "title": "2025–26 highest package",
+      "summary": "University-reported ₹33 lakh per annum.",
+      "keywords": "placement package offer recruiter CRT training",
+      "session": "2025-26",
+      "status": "historical",
+      "value": {
+        "inr_per_year": 3300000
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-131",
+      "source_id": "placements",
+      "title": "2025–26 average package",
+      "summary": "University-reported ₹6 lakh per annum.",
+      "keywords": "placement package offer recruiter CRT training",
+      "session": "2025-26",
+      "status": "historical",
+      "value": {
+        "inr_per_year": 600000
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-132",
+      "source_id": "placements",
+      "title": "2025–26 top 30% offer average",
+      "summary": "University-reported ₹10.70 lakh per annum.",
+      "keywords": "placement package offer recruiter CRT training",
+      "session": "2025-26",
+      "status": "historical",
+      "value": {
+        "inr_per_year": 1070000
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-133",
+      "source_id": "placements",
+      "title": "2025–26 Fortune 500 offers",
+      "summary": "University reports 856 offers.",
+      "keywords": "placement package offer recruiter CRT training",
+      "session": "2025-26",
+      "status": "historical",
+      "value": {
+        "offers": 856
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-134",
+      "source_id": "placements",
+      "title": "Campus recruitment training",
+      "summary": "Advertised 500+ hours covering aptitude, coding, communication and interview preparation.",
+      "keywords": "placement package offer recruiter CRT training",
+      "session": "2025-26",
+      "status": "historical",
+      "value": {
+        "minimum_hours": 500
+      },
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-135",
+      "source_id": "downloads",
+      "title": "Examination policy resources",
+      "summary": "Download index lists revised exam fees, CGPA formula and student examination instructions. Contents not yet extracted.",
+      "keywords": "exam fee reappear cgpa rules",
+      "session": null,
+      "status": "directory",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-136",
+      "source_id": "downloads",
+      "title": "Degree verification resources",
+      "summary": "Index includes degree and education verification policy and student charter.",
+      "keywords": "degree verification certificate procedure",
+      "session": null,
+      "status": "directory",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "fact-137",
+      "source_id": "downloads",
+      "title": "Sports and doctoral policy resources",
+      "summary": "Index includes 2024 sports policy and PhD scholarship policy; verify active versions.",
+      "keywords": "sports phd research scholarship policy",
+      "session": "2024",
+      "status": "directory",
+      "campus": "Jaipur",
+      "reviewed_on": "2026-12-07"
     }
   ]
 }

@@ -31,7 +31,7 @@ def search(query, category=None, session=None, limit=10):
     if category in (None,"fact"):
         for f in DATA["facts"]:
             if session and f["session"]!=session:continue
-            words=tokens(f["title"]+" "+f["keywords"])
+            words=tokens(f["title"]+" "+f["keywords"]+" "+f["summary"])
             overlap=q & words
             if overlap:rows.append((len(overlap)/len(q)+0.2*len(overlap)/len(words),"fact",f))
     if category in (None,"school") and not session:
