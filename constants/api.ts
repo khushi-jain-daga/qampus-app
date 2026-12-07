@@ -1,8 +1,14 @@
 import Constants from "expo-constants";
 import {Platform} from "react-native";
-const host=Constants.expoConfig?.hostUri?.split(":")[0];
-const inferred=Platform.OS!=="web"&&host&&/^\d{1,3}(\.\d{1,3}){3}$/.test(host)?"http://"+host+":8000":"http://127.0.0.1:8000";
-export let QAMPUS_API_URL=(process.env.EXPO_PUBLIC_QAMPUS_API_URL||inferred).replace(/\/$/,"");
+function metroHost(){
+ const raw=Constants.expoConfig?.hostUri||Constants.expoGoConfig?.debuggerHost||"";
+ try{const hostname=new URL(raw.includes("://")?raw:"http://"+raw).hostname;return /^\d{1,3}(\.\d{1,3}){3}$/.test(hostname)&&!hostname.startsWith("127.")?hostname:""}catch{return ""}
+}
+const host=metroHost();
+const configured=process.env.EXPO_PUBLIC_QAMPUS_API_URL?.trim().replace(/\/$/,"");
+const inferred=Platform.OS!=="web"&&host?"http://"+host+":8000":"http://127.0.0.1:8000";
+const configuredLoopback=!!configured&&/^http:\/\/(?:localhost|127\.0\.0\.1)(?::\d+)?$/i.test(configured);
+export let QAMPUS_API_URL=(Platform.OS!=="web"&&configuredLoopback&&host?inferred:configured||inferred);
 export function setLocalApiUrl(value:string){
  const u=new URL(value.trim());
  const octets=u.hostname.split(".").map(Number);
