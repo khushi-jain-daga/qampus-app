@@ -5,6 +5,7 @@ import argparse, hashlib, hmac, json, secrets, sqlite3, time
 from contextlib import contextmanager
 from datetime import datetime,timezone,timedelta
 from pathlib import Path
+from urllib.parse import urlsplit
 try:
     from .jecrc_knowledge import curriculum
 except ImportError:
@@ -32,6 +33,7 @@ class LearningStore:
             CREATE TABLE IF NOT EXISTS attempts(id INTEGER PRIMARY KEY, student_id INTEGER REFERENCES students(user_id), question_id TEXT NOT NULL, selected INTEGER NOT NULL, correct INTEGER NOT NULL CHECK(correct IN (0,1)), day TEXT NOT NULL, created INTEGER NOT NULL);
             CREATE TABLE IF NOT EXISTS rewards(student_id INTEGER REFERENCES students(user_id), event_key TEXT NOT NULL, xp INTEGER NOT NULL CHECK(xp>0), day TEXT NOT NULL, PRIMARY KEY(student_id,event_key));
             CREATE TABLE IF NOT EXISTS feedback(id INTEGER PRIMARY KEY, student_id INTEGER REFERENCES students(user_id), teacher_id INTEGER REFERENCES users(id), message TEXT NOT NULL, created INTEGER NOT NULL);
+            CREATE TABLE IF NOT EXISTS project_submissions(id INTEGER PRIMARY KEY, student_id INTEGER NOT NULL REFERENCES students(user_id), title TEXT NOT NULL, outcome TEXT NOT NULL, evidence TEXT NOT NULL, status TEXT NOT NULL CHECK(status IN ('pending','reviewed','revision')), teacher_id INTEGER REFERENCES users(id), feedback TEXT, created INTEGER NOT NULL, reviewed INTEGER, UNIQUE(student_id,evidence));
             CREATE INDEX IF NOT EXISTS attempts_student ON attempts(student_id,question_id);
             """)
     @contextmanager
@@ -134,6 +136,44 @@ class LearningStore:
             if not self.allowed(db,user,student_id):raise LearningError("Student not linked")
             if db.execute("SELECT count(*) FROM feedback WHERE student_id=? AND teacher_id=?",(student_id,user["id"])).fetchone()[0]>=100:raise LearningError("Review limit reached")
             db.execute("INSERT INTO feedback(student_id,teacher_id,message,created) VALUES(?,?,?,?)",(student_id,user["id"],message,int(time.time())))
+
+    def projects(self,user,student_id):
+        with self.db() as db:
+            if not self.allowed(db,user,student_id):raise LearningError("Student not linked")
+            return [dict(r) for r in db.execute("SELECT p.id,p.title,p.outcome,p.evidence,p.status,p.feedback,p.created,p.reviewed,u.username AS teacher FROM project_submissions p LEFT JOIN users u ON p.teacher_id=u.id WHERE p.student_id=? ORDER BY p.id DESC",(student_id,))]
+    def submit_project(self,user,title,outcome,evidence):
+        if user["role"]!="student":raise LearningError("Students only")
+        title,outcome,evidence=title.strip(),outcome.strip(),evidence.strip()
+        try:
+            u=urlsplit(evidence)
+            valid=u.scheme=="https" and bool(u.hostname) and not u.username and not u.password and not any(ch.isspace() for ch in evidence)
+        except ValueError:valid=False
+        if not (5<=len(title)<=100 and 20<=len(outcome)<=500 and 8<=len(evidence)<=300 and valid):raise LearningError("A title, meaningful outcome and public HTTPS evidence URL are required")
+        with self.db() as db:
+            db.execute("BEGIN IMMEDIATE")
+            prior=db.execute("SELECT id,status FROM project_submissions WHERE student_id=? AND evidence=?",(user["id"],evidence)).fetchone()
+            if prior:
+                if prior["status"]!="revision":raise LearningError("Evidence already submitted")
+                db.execute("UPDATE project_submissions SET title=?,outcome=?,status='pending',teacher_id=NULL,feedback=NULL,reviewed=NULL,created=? WHERE id=?",(title,outcome,int(time.time()),prior["id"]))
+                return {"id":prior["id"],"status":"pending"}
+            if db.execute("SELECT count(*) FROM project_submissions WHERE student_id=?",(user["id"],)).fetchone()[0]>=50:raise LearningError("Project limit reached")
+            cur=db.execute("INSERT INTO project_submissions(student_id,title,outcome,evidence,status,created) VALUES(?,?,?,?,'pending',?)",(user["id"],title,outcome,evidence,int(time.time())))
+            return {"id":cur.lastrowid,"status":"pending"}
+    def review_project(self,user,project_id,decision,feedback):
+        if user["role"]!="teacher":raise LearningError("Teachers only")
+        feedback=feedback.strip()
+        if decision not in ("reviewed","revision") or not 10<=len(feedback)<=500:raise LearningError("Choose a decision and provide specific feedback")
+        with self.db() as db:
+            db.execute("BEGIN IMMEDIATE")
+            p=db.execute("SELECT student_id,status FROM project_submissions WHERE id=?",(project_id,)).fetchone()
+            if not p or not self.allowed(db,user,p["student_id"]):raise LearningError("Project not linked")
+            if p["status"]!="pending":raise LearningError("Only pending projects can be reviewed")
+            db.execute("UPDATE project_submissions SET status=?,feedback=?,teacher_id=?,reviewed=? WHERE id=?",(decision,feedback,user["id"],int(time.time()),project_id))
+            xp=0
+            if decision=="reviewed":
+                cur=db.execute("INSERT OR IGNORE INTO rewards VALUES(?,?,?,?)",(p["student_id"],"project:"+str(project_id),50,today()))
+                if cur.rowcount:xp=50
+            return {"status":decision,"xp_awarded":xp}
 
 def public_catalog():
     return {"scope":CATALOG["scope"],"roadmap":CATALOG["roadmap"],"topics":[{**{k:v for k,v in t.items() if k!="questions"},"questions":[{k:v for k,v in q.items() if k not in ("correct","explanation")} for q in t["questions"]]} for t in CATALOG["topics"]]}
