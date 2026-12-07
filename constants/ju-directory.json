@@ -1,0 +1,273 @@
+{
+  "reviewed": "2026-12-08",
+  "leaders": [
+    {
+      "id": "op",
+      "name": "Shri O. P. Agrawal",
+      "designation": "Chairperson",
+      "school": "University leadership",
+      "photo": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Shri-O.-P.-Agrawal-scaled.jpg",
+      "url": "https://jecrcuniversity.edu.in/leadership/",
+      "focus": "Institutional vision and values"
+    },
+    {
+      "id": "amit",
+      "name": "Shri Amit Agrawal",
+      "designation": "Vice Chairperson",
+      "school": "University leadership",
+      "photo": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Shri-Amit-Agrawal-scaled.jpeg",
+      "url": "https://jecrcuniversity.edu.in/leadership/",
+      "focus": "Long-term institutional development"
+    },
+    {
+      "id": "arpit",
+      "name": "Shri Arpit Agrawal",
+      "designation": "Vice Chairperson",
+      "school": "University leadership",
+      "photo": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Arpit-Sir-scaled-e1777807993762.jpeg",
+      "url": "https://jecrcuniversity.edu.in/leadership/",
+      "focus": "Academic and industry engagement"
+    },
+    {
+      "id": "dheemant",
+      "name": "Shri Dheemant Agrawal",
+      "designation": "Director – Digital Strategies & Student Affairs",
+      "school": "University leadership",
+      "photo": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Dheemant-Sir-scaled-e1778064090596.jpg",
+      "url": "https://jecrcuniversity.edu.in/leadership/",
+      "focus": "Digital strategy, entrepreneurship and student experience"
+    },
+    {
+      "id": "dhruvi",
+      "name": "Ms. Dhruvi Agrawal",
+      "designation": "Director, People and Culture",
+      "school": "University leadership",
+      "photo": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Ms._Dhruvi_Agrawal.jpg",
+      "url": "https://jecrcuniversity.edu.in/leadership/",
+      "focus": "People development and institutional culture"
+    },
+    {
+      "id": "victor",
+      "name": "Prof. Victor Gambhir",
+      "designation": "President",
+      "school": "University leadership",
+      "photo": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Prof.-Victor-Gambhir.png",
+      "url": "https://jecrcuniversity.edu.in/leadership/",
+      "focus": "Academic direction and outcome-based education"
+    },
+    {
+      "id": "registrar",
+      "name": "Shri S. L. Agrawal",
+      "designation": "Registrar",
+      "school": "Administration",
+      "photo": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Shri-S.-L.-Agrawal-scaled.jpg",
+      "url": "https://jecrcuniversity.edu.in/leadership/",
+      "focus": "University administration"
+    },
+    {
+      "id": "ram",
+      "name": "Prof. (Dr.) Ram Rattan",
+      "designation": "Pro-President & Head, RIPN",
+      "school": "Administration",
+      "photo": "https://jecrcuniversity.edu.in/wp-content/uploads/2023/01/300.jpeg",
+      "url": "https://jecrcuniversity.edu.in/administrative-department/",
+      "focus": "Academic administration"
+    },
+    {
+      "id": "dp",
+      "name": "Prof. (Dr.) D. P. Mishra",
+      "designation": "Senior Academic Advisor",
+      "school": "Administration",
+      "photo": "https://jecrcuniversity.edu.in/wp-content/uploads/2023/01/222.jpg",
+      "url": "https://jecrcuniversity.edu.in/administrative-department/",
+      "focus": "Academic advisory"
+    },
+    {
+      "id": "naveen",
+      "name": "Prof. (Dr.) Naveen Hemrajani",
+      "designation": "Dean",
+      "school": "Engineering & Technology",
+      "photo": "https://jecrcuniversity.edu.in/wp-content/uploads/2023/01/2701.jpg",
+      "url": "https://jecrcuniversity.edu.in/program/school-of-engineering-technology/",
+      "focus": "Computer networks and software engineering"
+    },
+    {
+      "id": "bhavna",
+      "name": "Dr. Bhavna Sharma",
+      "designation": "Associate Professor and HoD, CSE",
+      "school": "Engineering & Technology",
+      "photo": "https://jecrcuniversity.edu.in/wp-content/uploads/2023/01/Dr-Bhavna-Pic.jpeg",
+      "url": "https://jecrcuniversity.edu.in/program/school-of-engineering-technology/",
+      "focus": "Image processing, machine learning and soft computing"
+    },
+    {
+      "id": "vivek",
+      "name": "Prof. Vivek Anand",
+      "designation": "Head of Department, Civil Engineering",
+      "school": "Engineering & Technology",
+      "photo": "https://jecrcuniversity.edu.in/wp-content/uploads/2023/01/vivek-anand.png",
+      "url": "https://jecrcuniversity.edu.in/program/school-of-engineering-technology/",
+      "focus": "Hydrology and environment"
+    },
+    {
+      "id": "dinesh",
+      "name": "Dr. Dinesh Sethi",
+      "designation": "Professor & Head of Department, ECE",
+      "school": "Engineering & Technology",
+      "photo": "https://jecrcuniversity.edu.in/wp-content/uploads/2023/01/Dr.-Dinesh-Sethi.png",
+      "url": "https://jecrcuniversity.edu.in/program/school-of-engineering-technology/",
+      "focus": "Microstrip UWB antennas"
+    },
+    {
+      "id": "kanishk",
+      "name": "Dr. Kanishk Sharma",
+      "designation": "Associate Professor & Head of Department, Mechanical",
+      "school": "Engineering & Technology",
+      "photo": "https://jecrcuniversity.edu.in/wp-content/uploads/2023/01/kanishk-sharma.png",
+      "url": "https://jecrcuniversity.edu.in/program/school-of-engineering-technology/",
+      "focus": "Advanced manufacturing"
+    }
+  ],
+  "schools": [
+    {
+      "id": "engineering",
+      "name": "School of Engineering & Technology",
+      "url": "https://jecrcuniversity.edu.in/program/school-of-engineering-technology/",
+      "dean": "Prof. (Dr.) Naveen Hemrajani",
+      "heads": [
+        "Dr. Bhavna Sharma — CSE",
+        "Prof. Vivek Anand — Civil",
+        "Dr. Dinesh Sethi — ECE",
+        "Dr. Kanishk Sharma — Mechanical"
+      ]
+    },
+    {
+      "id": "ca",
+      "name": "School of Computer Applications",
+      "url": "https://jecrcuniversity.edu.in/program/school-of-computer-applications/",
+      "dean": "Prof. (Dr.) Deepak Dembla",
+      "heads": [
+        "Dr. Shekhar Chander — HoD; Head, Innovation Cell"
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Jaipur School of Business",
+      "url": "https://jecrcuniversity.edu.in/program/jaipur-school-of-business/",
+      "dean": "Prof. (Dr.) Renu Pareek",
+      "heads": [
+        "Prof. Ruchi Goyal — Head, BBA",
+        "Dr. Manish Sharma — Deputy HoD, Commerce",
+        "Dr. Ritu Dixit — HoD, MBA"
+      ]
+    },
+    {
+      "id": "science",
+      "name": "School of Sciences",
+      "url": "https://jecrcuniversity.edu.in/program/school-of-sciences/",
+      "dean": "Prof. (Dr.) Widhi Dubey",
+      "heads": [
+        "Dr. Sonali Pandey — Botany",
+        "Dr. Ekta Menghani — Biotechnology",
+        "Prof. Seema Tinker — Mathematics",
+        "Prof. (Dr.) Sonu Pareek — HoD",
+        "Dr. Rajesh Yadav — HoD",
+        "Ms. Vaishnavi Thakre — Forensic Science",
+        "Prof. (Dr.) Varsha Gupta — HoD",
+        "Dr. Pranav Saxena — Physics"
+      ]
+    },
+    {
+      "id": "humanities",
+      "name": "School of Humanities & Social Sciences",
+      "url": "https://jecrcuniversity.edu.in/program/school-of-humanities-social-sciences/",
+      "dean": "Prof. (Dr.) Shalini Saxena",
+      "heads": [
+        "Dr. Ruchida Barman — English",
+        "Dr. Manisha Tiwari — Psychology",
+        "Dr. Anju Gupta — Liberal Studies & Political Science"
+      ]
+    },
+    {
+      "id": "law",
+      "name": "School of Law",
+      "url": "https://jecrcuniversity.edu.in/program/school-of-law/",
+      "dean": "Dr. Namita Jain (Dean & HoD)",
+      "heads": []
+    },
+    {
+      "id": "media",
+      "name": "Jaipur School of Mass Communication",
+      "url": "https://jecrcuniversity.edu.in/program/jaipur-school-of-mass-communication/",
+      "dean": "Prof. (Dr.) Narendra Kaushik",
+      "heads": [
+        "Dr. Shailendra Pratap Singh Bhati — HoD"
+      ]
+    },
+    {
+      "id": "design",
+      "name": "Jaipur School of Design",
+      "url": "https://jecrcuniversity.edu.in/program/jaipur-school-of-design/",
+      "dean": "Ms. Shivani Kaushik",
+      "heads": [
+        "Dr. Sunita Yadav — HoD"
+      ]
+    },
+    {
+      "id": "economics",
+      "name": "Jaipur School of Economics",
+      "url": "https://jecrcuniversity.edu.in/program/jaipur-school-of-economics/",
+      "dean": "Prof. (Dr.) Shalini Saxena",
+      "heads": [
+        "Dr. Ravinder Kaur — HoD"
+      ]
+    },
+    {
+      "id": "health",
+      "name": "School of Allied Health Sciences",
+      "url": "https://jecrcuniversity.edu.in/program/school-of-allied-health-sciences/",
+      "dean": "Dr. Vishal Jain",
+      "heads": []
+    },
+    {
+      "id": "hospitality",
+      "name": "School of Hospitality",
+      "url": "https://jecrcuniversity.edu.in/program/school-of-hospitality/",
+      "dean": "Prof. (Dr.) Manish Shrivastava",
+      "heads": [
+        "Dr. Anshul Garg — HoD"
+      ]
+    }
+  ],
+  "facilities": [
+    {
+      "id": "sports",
+      "title": "Sports facilities",
+      "photo": "https://jecrcuniversity.edu.in/wp-content/uploads/2023/01/9889.webp",
+      "url": "https://jecrcuniversity.edu.in/sport-facility/",
+      "summary": "Outdoor and indoor sports, coaching and university sports events."
+    },
+    {
+      "id": "gym",
+      "title": "Gymnasium",
+      "photo": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/1-8.jpg",
+      "url": "https://jecrcuniversity.edu.in/gymnasium-cafeteria-medical-facility/",
+      "summary": "University gym facilities. Confirm access with the campus."
+    },
+    {
+      "id": "food",
+      "title": "Food court",
+      "photo": "https://jecrcuniversity.edu.in/wp-content/uploads/2025/06/M3_03028-scaled.jpg",
+      "url": "https://jecrcuniversity.edu.in/gymnasium-cafeteria-medical-facility/",
+      "summary": "Campus food court; outlets and timings may change."
+    },
+    {
+      "id": "civil",
+      "title": "Civil engineering practicals",
+      "photo": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Civil-Lab-scaled.jpg",
+      "url": "https://jecrcuniversity.edu.in/labs-ju/",
+      "summary": "Published photograph of a civil engineering practical, not a live feed."
+    }
+  ],
+  "source": "https://jecrcuniversity.edu.in/public-self-disclosure/"
+}
