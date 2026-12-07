@@ -24,7 +24,13 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
-      - uses: android-actions/setup-android@v3
+      - name: Check installed Android SDK
+        shell: bash
+        run: |
+          echo "SDK: $ANDROID_HOME"
+          test -d "$ANDROID_HOME/platforms"
+          ls "$ANDROID_HOME/platforms"
+          ls "$ANDROID_HOME/build-tools"
       - run: npm ci
       - run: npx tsc --noEmit
       - run: npx expo prebuild --platform android --clean --no-install
