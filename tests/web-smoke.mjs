@@ -30,9 +30,13 @@ try{
   try{
    await page.goto(base,{waitUntil:"domcontentloaded"});
    await visible(page,"I am a Student");await screenshot(page,name+"-welcome");
-   await tap(page,"I am a Student");await visible(page,"Make today count.");
+   await tap(page,"I am a Student");await visible(page,"Your university, beyond the classroom.");
    await screenshot(page,name+"-student");
-   await tap(page,"My planner");await visible(page,"Add a task");await page.getByPlaceholder("Task name").fill("Smoke test campus task");await page.getByPlaceholder("Due date YYYY-MM-DD (optional)").fill("2000-01-01");await tap(page,"Add task");await visible(page,"Smoke test campus task");await tap(page,"Home");await visible(page,"Smoke test campus task");
+   await tap(page,"JU Calendar");await visible(page,"OFFICIAL CALENDAR · 2026–27");await screenshot(page,name+"-calendar");await tap(page,"Home");
+   await tap(page,"Monthly skills");await visible(page,"Monthly skills");await screenshot(page,name+"-monthly");await tap(page,"Home");
+   await tap(page,"Build projects");await visible(page,"Build from scratch");await tap(page,"Explore build guide");await visible(page,"03 · EXPECTED DELIVERABLE");await screenshot(page,name+"-projects");await tap(page,"Home");
+   await tap(page,"Workshops & meetings");await visible(page,"CodeAthon & Quizathon");await screenshot(page,name+"-workshops");await tap(page,"Home");
+   await tap(page,"My planner");await visible(page,"Add a task");await page.getByPlaceholder("Task name").fill("Smoke test campus task");await page.getByPlaceholder("Due date YYYY-MM-DD (optional)").fill("2000-01-01");await tap(page,"Add task");await visible(page,"Smoke test campus task");await tap(page,"Home");await tap(page,"Academics");await visible(page,"My academic agenda");await visible(page,"Smoke test campus task");await tap(page,"Home");
    await tap(page,"JECRC Connect");await visible(page,"Your campus. Your network.");await page.getByPlaceholder("Search leaders, clubs, startups, alumni...").fill("Dheemant");await visible(page,"Dheemant Agrawal Sir");await screenshot(page,name+"-connect");await tap(page,"Home");
    await tap(page,"Learn & practice");await visible(page,"Learning studio");
    await tap(page,"My four-year journey");await visible(page,"Choose your direction");await tap(page,"AI & data");
