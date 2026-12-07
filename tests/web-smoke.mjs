@@ -52,6 +52,7 @@ try{
    await role(page,"Teacher");await visible(page,"Your teaching essentials");assert.equal(await page.getByText("Learn",{exact:true}).count(),0);await screenshot(page,name+"-teacher");
    await tap(page,"Teaching workspace");await visible(page,"Teaching essentials");
    await tap(page,"Curriculum library");await visible(page,"Course library");await tap(page,"Teaching workspace");await visible(page,"Teaching essentials");
+   await tap(page,"Document intelligence");await visible(page,"Review academic notices");await page.getByPlaceholder("Paste public university notice").fill("Submit the academic report by 2026-12-15.");await tap(page,"Analyze notice");await visible(page,"EXTRACTED ACTIONS · REVIEW");assert.equal(await page.getByText("Open personal planner",{exact:true}).count(),0);await tap(page,"Home");await tap(page,"Teaching workspace");
    await tap(page,"Assigned student progress");
    if(credentials){
     await signIn(page,"teacher_demo","teacher");await tap(page,"Projects");
