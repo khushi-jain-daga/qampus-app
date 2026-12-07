@@ -1,4 +1,6 @@
 import type React from "react";
+import {useEffect,useState} from "react";
+import {restoreBackendAddress} from "@/constants/api";
 import {Stack,useRouter,usePathname} from "expo-router";
 import {StatusBar} from "expo-status-bar";
 import {useFonts} from "expo-font";
@@ -8,7 +10,7 @@ import {SafeAreaView} from "react-native-safe-area-context";
 import {LinearGradient} from "expo-linear-gradient";
 import {GrowthProvider} from "@/components/growth-provider";
 import {RoleProvider,useRole,type Role} from "@/components/qampus-role";
-export default function RootLayout(){const [loaded,error]=useFonts(Ionicons.font);if(!loaded&&!error)return <View style={{flex:1,backgroundColor:"#101113",alignItems:"center",justifyContent:"center"}}><ActivityIndicator color="#E6BF68"/></View>;return <RoleProvider><GrowthProvider><WorkspaceNavigator/><WelcomeGate/></GrowthProvider></RoleProvider>}
+export default function RootLayout(){const [loaded,error]=useFonts(Ionicons.font);const [backendReady,setBackendReady]=useState(false);useEffect(()=>{restoreBackendAddress().finally(()=>setBackendReady(true))},[]);if((!loaded&&!error)||!backendReady)return <View style={{flex:1,backgroundColor:"#101113",alignItems:"center",justifyContent:"center"}}><ActivityIndicator color="#E6BF68"/></View>;return <RoleProvider><GrowthProvider><WorkspaceNavigator/><WelcomeGate/></GrowthProvider></RoleProvider>}
 
 function WorkspaceNavigator(){const {role}=useRole();return <><StatusBar style="light"/><Stack screenOptions={{headerShown:false}}><Stack.Screen name="(tabs)"/><Stack.Screen name="chat"/><Stack.Screen name="services"/><Stack.Screen name="learning"/><Stack.Protected guard={role==="Student"}><Stack.Screen name="code-arena"/><Stack.Screen name="missions"/></Stack.Protected><Stack.Screen name="course-library"/><Stack.Screen name="campus-directory" options={{headerShown:true,title:"Campus directory",headerStyle:{backgroundColor:"#101113"},headerTintColor:"#E6BF68"}}/><Stack.Screen name="campus-tour" options={{headerShown:true,title:"Campus visual tour",headerStyle:{backgroundColor:"#101113"},headerTintColor:"#E6BF68"}}/></Stack></>}
 
