@@ -1,5 +1,9 @@
 import os
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
+from . import media_routes
 
 os.environ["QAMPUS_ENABLE_GENERATIVE_AI"] = "false"
 
@@ -17,6 +21,23 @@ class QampusApiTests(unittest.TestCase):
         response = self.client.get("/api/health")
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.json()["status"], "healthy")
+
+    def test_local_campus_media_missing_and_range_requests(self):
+        with TemporaryDirectory() as tmp:
+            media = Path(tmp) / "campus-loop.mp4"
+            with patch.object(media_routes, "MEDIA", media):
+                self.assertFalse(self.client.get("/api/media/campus").json()["available"])
+                self.assertEqual(self.client.get("/api/media/campus-loop.mp4").status_code, 404)
+                media.write_bytes(b"0123456789")
+                self.assertTrue(self.client.get("/api/media/campus").json()["available"])
+                response = self.client.get("/api/media/campus-loop.mp4", headers={"Range": "bytes=2-5"})
+                self.assertEqual(response.status_code, 206)
+                self.assertEqual(response.content, b"2345")
+                self.assertEqual(response.headers["content-type"], "video/mp4")
+                player = self.client.get("/api/media/campus-player")
+                self.assertEqual(player.status_code, 200)
+                self.assertIn("muted autoplay loop", player.text)
+                self.assertNotIn("youtube", player.text)
 
     def test_known_chat_query(self):
         response = self.client.post("/api/chat", json={"query": "Java syllabus"})
