@@ -7,8 +7,8 @@ import {addActivity,localDay,validEvidence} from "@/components/growth-engine";
 import ResponsiveGrid from "@/components/responsive-grid";
 import courses from "@/constants/certification-courses.json";
 const accent=(provider:string)=>provider==="Harvard CS50"?"#A9444E":provider==="freeCodeCamp"?"#507D9B":"#438B77";
-export default function CertificateLibrary(){
- const {state,ready,update}=useGrowth(),[query,setQuery]=useState(""),[tab,setTab]=useState("Explore"),[filter,setFilter]=useState("All"),[selected,setSelected]=useState(""),[proof,setProof]=useState("");
+export default function CertificateLibrary({initialId=""}:{initialId?:string}){
+ const {state,ready,update}=useGrowth(),[query,setQuery]=useState(""),[tab,setTab]=useState("Explore"),[filter,setFilter]=useState("All"),[selected,setSelected]=useState(initialId),[proof,setProof]=useState("");
  const saved=state.certificationPlans||[],done=(id:string)=>state.activities.some(a=>a.id==="certificate:"+id);
  const course=courses.find(c=>c.id===selected);
  const shown=courses.filter(c=>(tab==="Explore"||saved.includes(c.id)||done(c.id))&&(filter==="All"||filter===c.category)&&[c.title,c.provider,c.category,c.topics].join(" ").toLowerCase().includes(query.trim().toLowerCase()));
