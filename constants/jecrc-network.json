@@ -1,0 +1,146 @@
+[
+  {
+    "id": "arpit",
+    "name": "Arpit Agrawal Sir",
+    "category": "Leadership",
+    "description": "University leadership and institutional initiatives",
+    "url": "https://in.linkedin.com/in/arpitjecrc",
+    "tags": "Leadership, university vision",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "dheemant",
+    "name": "Dheemant Agrawal Sir",
+    "category": "Leadership",
+    "description": "Digital strategy and student initiatives",
+    "url": "https://in.linkedin.com/in/dheemantagrawal",
+    "tags": "Innovation, student experience",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "dhruvi",
+    "name": "Dhruvi Agarwal Ma'am",
+    "category": "Leadership",
+    "description": "People, culture and student development",
+    "url": "https://in.linkedin.com/in/dhruvi-agarwal-a08618157",
+    "tags": "People and culture",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "nitin",
+    "name": "Nitin Gupta Sir",
+    "category": "Leadership",
+    "description": "Student affairs and campus involvement",
+    "url": "https://in.linkedin.com/in/nitin-gupta-4544704a",
+    "tags": "Student leadership, events",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "ju",
+    "name": "JECRC University",
+    "category": "University",
+    "description": "University news, student achievements and official updates",
+    "url": "https://www.linkedin.com/school/jecrcuniversity",
+    "tags": "Campus updates",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "makerspace",
+    "name": "JU Makerspace",
+    "category": "Technology",
+    "description": "Hands-on innovation, robotics and hackathons",
+    "url": "https://in.linkedin.com/company/ju-makerspace",
+    "tags": "Coding, hardware, projects",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "jic",
+    "name": "JECRC Incubation Centre",
+    "category": "Career",
+    "description": "Startup ecosystem, incubation and entrepreneurship",
+    "url": "https://in.linkedin.com/company/jic-ju",
+    "tags": "Startups, pitching",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "council",
+    "name": "JU Student Council",
+    "category": "Community",
+    "description": "Student-led initiatives, campus events and leadership",
+    "url": "https://in.linkedin.com/company/student-council-jecrc-university",
+    "tags": "Leadership, events",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "alumni",
+    "name": "JU Alumni Association",
+    "category": "Career",
+    "description": "Alumni engagement and professional networking",
+    "url": "https://in.linkedin.com/in/ju-alumni",
+    "tags": "Career, alumni",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "cdgc",
+    "name": "Career Development & Guidance Cell",
+    "category": "Career",
+    "description": "Career exploration and professional guidance",
+    "url": "https://www.linkedin.com/company/career-development-and-guidance-cell-cdgc-ju",
+    "tags": "Career, counselling",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "iaeste",
+    "name": "IAESTE India LC JECRC",
+    "category": "Career",
+    "description": "International internship and exchange information",
+    "url": "https://in.linkedin.com/company/iaestelcjecrc",
+    "tags": "Internships, international",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "ieee",
+    "name": "IEEE Student Branch JECRC",
+    "category": "Technology",
+    "description": "Technical learning and engineering community across JECRC",
+    "url": "https://www.linkedin.com/company/ieee-jecrc",
+    "tags": "Engineering, research",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "creators",
+    "name": "JU Creators",
+    "category": "Community",
+    "description": "Official university creators community",
+    "url": "https://jecrcuniversity.edu.in/ju-creators/",
+    "tags": "Media, storytelling",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "cle",
+    "name": "Centre for Leadership & Enterprise",
+    "category": "Community",
+    "description": "Leadership and enterprise learning pathways",
+    "url": "https://cle.jecrcuniversity.edu.in/",
+    "tags": "Leadership, entrepreneurship",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "mun",
+    "name": "JECRC MUN Society",
+    "category": "Community",
+    "description": "Diplomacy, public speaking and communication",
+    "url": "https://jecrcuniversity.edu.in/jecrc-mun-society/",
+    "tags": "Debate, communication",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "leadership",
+    "name": "JECRC Leadership Directory",
+    "category": "University",
+    "description": "University's published leadership information",
+    "url": "https://jecrcuniversity.edu.in/leadership/",
+    "tags": "Leadership, official source",
+    "reviewed": "2026-12-08"
+  }
+]
