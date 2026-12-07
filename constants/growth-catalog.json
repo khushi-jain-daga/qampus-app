@@ -276,6 +276,21 @@
         "Write tests for denied access",
         "Document fixes"
       ]
+    },
+    {
+      "id": "python-tool",
+      "title": "Personal study utility",
+      "level": "Beginner",
+      "skillIds": [
+        "python",
+        "git"
+      ],
+      "steps": [
+        "Define inputs, outputs and user needs",
+        "Implement CLI and file storage",
+        "Write and run unit tests",
+        "Publish README and reproducible example"
+      ]
     }
   ],
   "professional": [
