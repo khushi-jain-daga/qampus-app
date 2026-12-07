@@ -1,0 +1,82 @@
+[
+  {
+    "id": "cs50x",
+    "title": "CS50x: Introduction to Computer Science",
+    "provider": "Harvard CS50",
+    "category": "Computer science",
+    "level": "Beginner",
+    "url": "https://cs50.harvard.edu/x/",
+    "source": "https://cs50.harvard.edu/x/certificate/",
+    "credential": "Free CS50 certificate after required work; paid edX verification optional"
+  },
+  {
+    "id": "cs50p",
+    "title": "CS50: Programming with Python",
+    "provider": "Harvard CS50",
+    "category": "Programming",
+    "level": "Beginner",
+    "url": "https://cs50.harvard.edu/python/",
+    "source": "https://cs50.harvard.edu/python/faqs/",
+    "credential": "Free CS50 certificate after meeting completion requirements"
+  },
+  {
+    "id": "cs50w",
+    "title": "CS50: Web Programming",
+    "provider": "Harvard CS50",
+    "category": "Web development",
+    "level": "Intermediate",
+    "url": "https://cs50.harvard.edu/web/",
+    "source": "https://cs50.harvard.edu/web/faqs/",
+    "credential": "Free CS50 certificate after completing required projects"
+  },
+  {
+    "id": "cs50ai",
+    "title": "CS50: Artificial Intelligence with Python",
+    "provider": "Harvard CS50",
+    "category": "AI & data",
+    "level": "Advanced",
+    "url": "https://cs50.harvard.edu/ai/",
+    "source": "https://cs50.harvard.edu/x/courses/",
+    "credential": "Free CS50 certificate route; confirm current course requirements"
+  },
+  {
+    "id": "cs50sql",
+    "title": "CS50: Introduction to Databases with SQL",
+    "provider": "Harvard CS50",
+    "category": "Databases",
+    "level": "Beginner",
+    "url": "https://cs50.harvard.edu/sql/",
+    "source": "https://cs50.harvard.edu/x/courses/",
+    "credential": "Free CS50 certificate route; confirm current course requirements"
+  },
+  {
+    "id": "fcc-web",
+    "title": "Responsive Web Design",
+    "provider": "freeCodeCamp",
+    "category": "Web development",
+    "level": "Beginner",
+    "url": "https://www.freecodecamp.org/learn/",
+    "source": "https://www.freecodecamp.org/news/freecodecamps-new-responsive-web-design-certification-is-now-live",
+    "credential": "Free provider certification; complete required work and exam"
+  },
+  {
+    "id": "fcc-js",
+    "title": "JavaScript",
+    "provider": "freeCodeCamp",
+    "category": "Programming",
+    "level": "Intermediate",
+    "url": "https://www.freecodecamp.org/learn/",
+    "source": "https://www.freecodecamp.org/news/freecodecamps-new-javascript-certification-is-now-live",
+    "credential": "Free provider certification; exam uses desktop app"
+  },
+  {
+    "id": "fcc-db",
+    "title": "Relational Databases",
+    "provider": "freeCodeCamp",
+    "category": "Databases",
+    "level": "Intermediate",
+    "url": "https://www.freecodecamp.org/learn/",
+    "source": "https://www.freecodecamp.org/news/freecodecamps-new-relational-databases-certification-is-now-live",
+    "credential": "Free provider certification; complete required work and exam"
+  }
+]
