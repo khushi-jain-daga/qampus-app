@@ -4,6 +4,14 @@ import re
 from pathlib import Path
 from collections import Counter
 DATA = json.loads(Path(__file__).with_name("jecrc_knowledge_seed.json").read_text(encoding="utf-8"))
+try:
+    from .ecosystem import knowledge_extension
+except ImportError:
+    from ecosystem import knowledge_extension
+_extra_sources,_extra_facts=knowledge_extension()
+DATA["sources"].extend(_extra_sources)
+DATA["facts"].extend(_extra_facts)
+DATA["reviewed_on"]=max(DATA["reviewed_on"],"2026-12-08")
 SOURCES = {s["id"]:s for s in DATA["sources"]}
 STOP = set("what is the a an of for to in on at and or my how much me tell please jecrc university about i can do does which are fees fee".split())
 
