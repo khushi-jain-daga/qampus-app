@@ -42,3 +42,9 @@ try:
 except ImportError:
     from study_scheduler import router as study_router
 router.include_router(study_router)
+
+try:
+    from .ecosystem import router as ecosystem_router
+except ImportError:
+    from ecosystem import router as ecosystem_router
+router.include_router(ecosystem_router)
