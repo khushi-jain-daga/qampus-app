@@ -68,6 +68,12 @@ try:
 except ImportError:
     from learning_routes import router as learning_router
 app.include_router(learning_router)
+try:
+    from .observability import router as observability_router, observe
+except ImportError:
+    from observability import router as observability_router, observe
+app.include_router(observability_router)
+app.middleware("http")(observe)
 
 configured_origins = [
     origin.strip()
