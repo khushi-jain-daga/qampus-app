@@ -1,0 +1,1003 @@
+{
+  "reviewed": "2026-12-08",
+  "sources": {
+    "alumni": {
+      "title": "JECRC Alumni",
+      "url": "https://jecrcuniversity.edu.in/alumni/"
+    },
+    "practice": {
+      "title": "Professors of Practice",
+      "url": "https://jecrcuniversity.edu.in/professor-of-practice/"
+    },
+    "orientation": {
+      "title": "Orientation 2025",
+      "url": "https://jecrcuniversity.edu.in/orient-2025/"
+    },
+    "corporate": {
+      "title": "Training & Placement Cell",
+      "url": "https://jecrcuniversity.edu.in/placements/"
+    },
+    "upscale": {
+      "title": "UpScale",
+      "url": "https://jecrcuniversity.edu.in/upscale/"
+    },
+    "cle": {
+      "title": "Centre for Leadership & Enterprise",
+      "url": "https://cle.jecrcuniversity.edu.in/"
+    },
+    "research": {
+      "title": "Research and Development Cell",
+      "url": "https://research.jecrcuniversity.edu.in/"
+    },
+    "social": {
+      "title": "JU Socialz",
+      "url": "https://jecrcuniversity.edu.in/socialz-social-media-marketing-cell/"
+    }
+  },
+  "records": [
+    {
+      "id": "ecosystem-balkar",
+      "name": "Balkar Singh",
+      "category": "Alumni",
+      "role": "B.Tech CSE; Senior Product Manager",
+      "organization": "Oracle",
+      "tags": [
+        "software",
+        "product",
+        "management"
+      ],
+      "source": "alumni",
+      "reviewed": "2026-12-08",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/qq.jpg",
+      "linkedin": "https://in.linkedin.com/in/balkar024"
+    },
+    {
+      "id": "ecosystem-yash",
+      "name": "Yash Saraswat",
+      "category": "Alumni",
+      "role": "B.Tech CSE; Product Analyst 3",
+      "organization": "Adobe",
+      "tags": [
+        "analytics",
+        "software",
+        "product"
+      ],
+      "source": "alumni",
+      "reviewed": "2026-12-08",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Untitled-design-1-1.jpg",
+      "linkedin": "https://in.linkedin.com/in/yashsaraswat30"
+    },
+    {
+      "id": "ecosystem-tanay",
+      "name": "Tanay Gaur",
+      "category": "Alumni",
+      "role": "B.Tech Mechanical; Founder",
+      "organization": "Gliding Gear Company",
+      "tags": [
+        "entrepreneurship",
+        "mechanical",
+        "product"
+      ],
+      "source": "alumni",
+      "reviewed": "2026-12-08",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Untitled-design-2-1.jpg",
+      "linkedin": ""
+    },
+    {
+      "id": "ecosystem-rakesh",
+      "name": "Rakesh G Sharma",
+      "category": "Alumni",
+      "role": "B.Tech CSE; Manager",
+      "organization": "Morgan Stanley",
+      "tags": [
+        "software",
+        "finance",
+        "management"
+      ],
+      "source": "alumni",
+      "reviewed": "2026-12-08",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Untitled-design-3-1.jpg",
+      "linkedin": ""
+    },
+    {
+      "id": "ecosystem-nishtha",
+      "name": "Nishtha Vaid",
+      "category": "Alumni",
+      "role": "Biotechnology graduate; flight cadet (published profile)",
+      "organization": "Indian Air Force Academy",
+      "tags": [
+        "science",
+        "leadership",
+        "defence"
+      ],
+      "source": "alumni",
+      "reviewed": "2026-12-08",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/1-11.jpg",
+      "linkedin": ""
+    },
+    {
+      "id": "ecosystem-viraj",
+      "name": "Viraj Sandip Kunjir",
+      "category": "Alumni",
+      "role": "Journalism & Mass Communication; recommended for OTA (published profile)",
+      "organization": "Indian Army",
+      "tags": [
+        "media",
+        "leadership",
+        "defence"
+      ],
+      "source": "alumni",
+      "reviewed": "2026-12-08",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Untitled-design-4-1.jpg",
+      "linkedin": ""
+    },
+    {
+      "id": "ecosystem-seema",
+      "name": "Seema Manku",
+      "category": "Industry leaders",
+      "role": "Divisional Counsel TE & Head of Legal Asia",
+      "organization": "Archroma",
+      "tags": [
+        "law",
+        "management"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-vishwas",
+      "name": "Vishwas Anand",
+      "category": "Industry leaders",
+      "role": "Content Strategy & Activation",
+      "organization": "Accenture",
+      "tags": [
+        "media",
+        "strategy"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-mumtaz",
+      "name": "Mumtaz Bhalla",
+      "category": "Industry leaders",
+      "role": "Partner",
+      "organization": "Economic Laws Practice",
+      "tags": [
+        "law"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-sumit",
+      "name": "Sumit Mattey",
+      "category": "Industry leaders",
+      "role": "Vice President",
+      "organization": "Genpact",
+      "tags": [
+        "management",
+        "business"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Sumit-Mattey-.jpeg"
+    },
+    {
+      "id": "ecosystem-gauhar",
+      "name": "Gauhar Mirza",
+      "category": "Industry leaders",
+      "role": "Partner",
+      "organization": "Cyril Amarchand Mangaldas",
+      "tags": [
+        "law"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-swapnil",
+      "name": "Swapnil Tambi",
+      "category": "Industry leaders",
+      "role": "Director",
+      "organization": "BNY",
+      "tags": [
+        "finance",
+        "management"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Swapnil-Tambi-.jpeg"
+    },
+    {
+      "id": "ecosystem-gaurang",
+      "name": "Gaurang Bhatt",
+      "category": "Industry leaders",
+      "role": "Associate Manager, Learning & Knowledge",
+      "organization": "Accenture",
+      "tags": [
+        "learning",
+        "management"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-shweta",
+      "name": "Shweta Malik",
+      "category": "Industry leaders",
+      "role": "Business Head",
+      "organization": "Midealabs",
+      "tags": [
+        "business",
+        "management"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-prashant",
+      "name": "Prashant Stephens",
+      "category": "Industry leaders",
+      "role": "Lead HR",
+      "organization": "Infosys",
+      "tags": [
+        "hr",
+        "management"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-amit",
+      "name": "Amit Katara",
+      "category": "Industry leaders",
+      "role": "Head, Safety EHS",
+      "organization": "DCM Shriram",
+      "tags": [
+        "engineering",
+        "safety"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-pundhir",
+      "name": "Sumit Pundhir",
+      "category": "Industry leaders",
+      "role": "Vice President Sales & Marketing",
+      "organization": "Connectwell Industries",
+      "tags": [
+        "marketing",
+        "engineering"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-zahara",
+      "name": "Zahara Kanchwalla",
+      "category": "Industry leaders",
+      "role": "Co-founder & CEO (university listing)",
+      "organization": "Rite KnowledgeLabs",
+      "tags": [
+        "media",
+        "marketing",
+        "entrepreneurship"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08",
+      "image": "https://jecrcuniversity.edu.in/wp-content/uploads/2026/05/Zahara-Kanchanwalla.jpeg",
+      "linkedin": "https://in.linkedin.com/in/zahara-kanchwalla-60168010"
+    },
+    {
+      "id": "ecosystem-apoorv",
+      "name": "Apoorv Chaturvedi",
+      "category": "Industry leaders",
+      "role": "HR consultant",
+      "organization": "Independent",
+      "tags": [
+        "hr"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-vinod",
+      "name": "Vinod Kumar Sharma",
+      "category": "Industry leaders",
+      "role": "Head of Business",
+      "organization": "V Khanna & Co",
+      "tags": [
+        "business"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-unnat",
+      "name": "Unnat Khetan",
+      "category": "Industry leaders",
+      "role": "Associate Director",
+      "organization": "Deloitte",
+      "tags": [
+        "business",
+        "consulting"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-ankit",
+      "name": "Ankit Sharma",
+      "category": "Industry leaders",
+      "role": "Deputy General Manager (Corp. H)",
+      "organization": "Uniparts India",
+      "tags": [
+        "management"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-ramanan",
+      "name": "Ramanan Ramanathan",
+      "category": "Industry leaders",
+      "role": "Advisory and Governance Committee Member (university listing)",
+      "organization": "Cyril Amar Chand Mangladas",
+      "tags": [
+        "governance",
+        "innovation"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-shilpa",
+      "name": "Shilpa Ohri",
+      "category": "Industry leaders",
+      "role": "Advocate",
+      "organization": "Supreme Court of India / High Court of Delhi",
+      "tags": [
+        "law"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-chouhan",
+      "name": "Justice RS Chouhan",
+      "category": "Industry leaders",
+      "role": "Former Chief Justice, High Court of Uttarakhand",
+      "organization": "Judiciary",
+      "tags": [
+        "law"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-aayush",
+      "name": "Aayush Saraswat",
+      "category": "Industry leaders",
+      "role": "AVP Finance",
+      "organization": "ABP Network",
+      "tags": [
+        "finance",
+        "media"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-muqbil",
+      "name": "Muqbil Ahmar",
+      "category": "Industry leaders",
+      "role": "Executive Editor",
+      "organization": "Economic Times",
+      "tags": [
+        "media",
+        "journalism"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-sandeep",
+      "name": "Sandeep Balani",
+      "category": "Industry leaders",
+      "role": "Vice President",
+      "organization": "Jio Ads",
+      "tags": [
+        "marketing",
+        "media"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-nitin",
+      "name": "Nitin Trivedi",
+      "category": "Industry leaders",
+      "role": "Film production",
+      "organization": "Independent",
+      "tags": [
+        "media"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-prachi",
+      "name": "Prachi Pratap",
+      "category": "Industry leaders",
+      "role": "Advocate",
+      "organization": "Supreme Court of India / High Courts",
+      "tags": [
+        "law"
+      ],
+      "source": "practice",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-vembu",
+      "name": "Sridhar Vembu",
+      "category": "Guest speakers",
+      "role": "Founder; Orientation 2025 guest",
+      "organization": "Zoho Corporation",
+      "tags": [
+        "software",
+        "entrepreneurship",
+        "innovation"
+      ],
+      "source": "orientation",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-sahgal",
+      "name": "Atul Sahgal",
+      "category": "Guest speakers",
+      "role": "Leadership and communication expert; Orientation 2025 guest",
+      "organization": "",
+      "tags": [
+        "leadership",
+        "communication"
+      ],
+      "source": "orientation",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-sanghi",
+      "name": "Ashwin Sanghi",
+      "category": "Guest speakers",
+      "role": "Author; Orientation 2025 guest",
+      "organization": "",
+      "tags": [
+        "writing",
+        "communication"
+      ],
+      "source": "orientation",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-shamani",
+      "name": "Raj Shamani",
+      "category": "Guest speakers",
+      "role": "Entrepreneurship and personal branding session; Orientation 2025",
+      "organization": "",
+      "tags": [
+        "entrepreneurship",
+        "marketing"
+      ],
+      "source": "orientation",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-bisht",
+      "name": "Lucky Bisht",
+      "category": "Guest speakers",
+      "role": "Discipline and self-belief session; Orientation 2025",
+      "organization": "",
+      "tags": [
+        "leadership"
+      ],
+      "source": "orientation",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-sanjay",
+      "name": "Subedar Major Sanjay Kumar",
+      "category": "Guest speakers",
+      "role": "Patriotism and resilience session; Orientation 2025",
+      "organization": "",
+      "tags": [
+        "leadership",
+        "defence"
+      ],
+      "source": "orientation",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-taneja",
+      "name": "Gaurav Taneja",
+      "category": "Guest speakers",
+      "role": "Orientation 2025 guest",
+      "organization": "",
+      "tags": [
+        "media",
+        "communication"
+      ],
+      "source": "orientation",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-google",
+      "name": "Google Cloud",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "cloud",
+        "software"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-microsoft",
+      "name": "Microsoft",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "software",
+        "cloud"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-aws",
+      "name": "Amazon Web Services",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "cloud",
+        "software"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-hpe",
+      "name": "Hewlett Packard Enterprise",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "engineering",
+        "cloud"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-adobe",
+      "name": "Adobe",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "design",
+        "software"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-techm",
+      "name": "Tech Mahindra",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "software",
+        "consulting"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-tcs",
+      "name": "TCS",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "software",
+        "business"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-ibm",
+      "name": "IBM",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "software",
+        "cloud",
+        "analytics"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-cisco",
+      "name": "Cisco",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "networking",
+        "security"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-salesforce",
+      "name": "Salesforce",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "software",
+        "business"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-aa",
+      "name": "Automation Anywhere",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "automation",
+        "software"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-uipath",
+      "name": "UiPath",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "automation",
+        "software"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-alibaba",
+      "name": "Alibaba",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "cloud",
+        "business"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-ecc",
+      "name": "EC-Council",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "security"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-dxc",
+      "name": "DXC Technology",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "software",
+        "analytics"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-isdc",
+      "name": "International Skill Development Corporation",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "learning",
+        "business"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-xebia",
+      "name": "Xebia",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "software",
+        "cloud",
+        "ai"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-samatrix",
+      "name": "Samatrix",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "analytics",
+        "ai"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-sunstone",
+      "name": "Sunstone Eduversity",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "business",
+        "learning"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-ict",
+      "name": "ICT Academy",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "learning",
+        "software"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-bajaj",
+      "name": "Bajaj Finserv",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "finance"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-assocham",
+      "name": "ASSOCHAM",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "business"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-manipal",
+      "name": "Manipal Hospital",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "health"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-narayana",
+      "name": "Narayana Hrudayalaya Hospital",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "health"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-nasscom",
+      "name": "NASSCOM",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "software",
+        "business"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-upgrad",
+      "name": "upGrad Campus",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "learning",
+        "software"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-oppo",
+      "name": "OPPO",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "engineering",
+        "software"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-honeywell",
+      "name": "Honeywell",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "engineering",
+        "automation"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-sherlock",
+      "name": "Sherlock Institute of Forensic Science",
+      "category": "Companies",
+      "role": "Listed corporate collaboration",
+      "organization": "",
+      "tags": [
+        "science",
+        "security"
+      ],
+      "source": "corporate",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-upscale",
+      "name": "UpScale",
+      "category": "Beyond campus",
+      "role": "Student-driven cross-school experiential initiatives",
+      "organization": "JECRC University",
+      "tags": [
+        "leadership",
+        "business",
+        "communication"
+      ],
+      "source": "upscale",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-arogya",
+      "name": "Arogya Health Camp",
+      "category": "Beyond campus",
+      "role": "UpScale health awareness initiative",
+      "organization": "JECRC University",
+      "tags": [
+        "health",
+        "leadership"
+      ],
+      "source": "upscale",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-vyaapar",
+      "name": "Vyaaparotsav",
+      "category": "Beyond campus",
+      "role": "UpScale business festival",
+      "organization": "JECRC University",
+      "tags": [
+        "business",
+        "entrepreneurship"
+      ],
+      "source": "upscale",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-legal",
+      "name": "Legal Route",
+      "category": "Beyond campus",
+      "role": "UpScale practical law initiative",
+      "organization": "JECRC University",
+      "tags": [
+        "law",
+        "communication"
+      ],
+      "source": "upscale",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-cle",
+      "name": "Centre for Leadership & Enterprise",
+      "category": "Beyond campus",
+      "role": "Leadership and entrepreneurship programme",
+      "organization": "JECRC University",
+      "tags": [
+        "leadership",
+        "entrepreneurship"
+      ],
+      "source": "cle",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-rd",
+      "name": "Research and Development Cell",
+      "category": "Beyond campus",
+      "role": "Research collaboration and innovation",
+      "organization": "JECRC University",
+      "tags": [
+        "research",
+        "innovation",
+        "engineering"
+      ],
+      "source": "research",
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "ecosystem-socialz",
+      "name": "JU Socialz",
+      "category": "Beyond campus",
+      "role": "Student media and digital storytelling",
+      "organization": "JECRC University",
+      "tags": [
+        "media",
+        "design",
+        "marketing"
+      ],
+      "source": "social",
+      "reviewed": "2026-12-08"
+    }
+  ],
+  "note": "Roles and relationships are published snapshots, not independently confirmed current employment, hiring, access or mentorship. Companies are university-listed collaborators, not job openings. Guest speakers are not alumni."
+}
