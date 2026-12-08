@@ -13,7 +13,7 @@ except ImportError:
     import selective_retrieval as r
 
 CASES=json.loads(Path(__file__).with_name("evaluation_cases.json").read_text(encoding="utf-8"))
-AS_OF=date(2026,12,7)
+AS_OF=date(2026,12,8)
 
 def baseline(q):
     # Similarity-only top-1, no context, conflict logic or abstention.
