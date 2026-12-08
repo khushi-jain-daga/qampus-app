@@ -115,6 +115,24 @@ class LearningStore:
             if len(completed)>=5:badges.append("Topic explorer")
             if len(solved)==len(QUESTIONS):badges.append("Starter bank complete")
             return {"student":student,"student_id":student_id,"attempts":len(rows),"correct_attempts":sum(r["correct"] for r in rows),"unique_solved":len(solved),"question_count":len(QUESTIONS),"xp":xp,"level":1+xp//100,"badges":badges,"mastery":mastery,"recommended":[{"id":t["id"],"title":t["title"],"reason":"Prerequisites complete; topic not yet mastered"} for t in ready[:3]],"active_days":len({r["day"] for r in rows}),"feedback":feedback,"scope":"Practice results within QAMPUS only; not official grades, attendance, placement readiness or ERP data."}
+    def adaptive_next(self,user):
+        if user["role"]!="student":raise LearningError("Students only")
+        with self.db() as db:
+            rows=db.execute("SELECT question_id,correct FROM attempts WHERE student_id=? ORDER BY id",(user["id"],)).fetchall()
+        latest={r["question_id"]:r["correct"] for r in rows}
+        solved={r["question_id"] for r in rows if r["correct"]}
+        completed={t["id"] for t in CATALOG["topics"] if all(q["id"] in solved for q in t["questions"])}
+        candidates=[]
+        for i,t in enumerate(CATALOG["topics"]):
+            if not set(t["prerequisites"]).issubset(completed):continue
+            score=(1+sum(latest.get(q["id"],0) for q in t["questions"]))/(2+len(t["questions"]))
+            for j,q in enumerate(t["questions"]):
+                # Wrong latest answer first, then unseen; already-correct questions are skipped.
+                if latest.get(q["id"])==1:continue
+                candidates.append((score,0 if q["id"] in latest else 1,i,j,t,q))
+        if not candidates:return {"question":None,"reason":"No eligible unsolved question. Review topics manually.","scope":"Smoothed latest-answer mastery proxy, not validated psychometric ability."}
+        score,kind,_,_,t,q=min(candidates,key=lambda a:a[:4])
+        return {"question":{"id":q["id"],"prompt":q["prompt"],"options":q["options"]},"topic":t["title"],"topic_id":t["id"],"mastery":round(score,3),"reason":"Retry a recent error in an eligible low-mastery topic" if kind==0 else "Practice an unseen question in an eligible low-mastery topic","scope":"Smoothed latest-answer mastery proxy; prerequisite eligibility uses previously solved questions."}
     def submit(self,user,question_id,selected):
         if user["role"]!="student":raise LearningError("Only students submit answers")
         if question_id not in QUESTIONS or type(selected) is not int:raise LearningError("Unknown question or answer")
