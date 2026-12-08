@@ -111,3 +111,8 @@ def review_project(project_id:int,req:ProjectReview,user=Depends(auth)):
     if user[0]["role"]!="teacher":raise HTTPException(403,"Teachers only")
     try:return store().review_project(user[0],project_id,req.decision,req.feedback)
     except LearningError as e:raise HTTPException(403,str(e))
+
+@router.get("/adaptive-next")
+def adaptive_next(user=Depends(auth)):
+    if user[0]["role"]!="student":raise HTTPException(403,"Students only")
+    return store().adaptive_next(user[0])
