@@ -7,6 +7,7 @@ import json
 import sqlite3
 from pathlib import Path
 from collections import Counter
+from hashlib import sha256
 try:
     from .jecrc_knowledge import DATA
 except ImportError:
@@ -38,6 +39,16 @@ def build_graph(data):
     for f in data["facts"]:
         node(f["id"],"fact",f["title"])
         edge(f["id"],f["source_id"],"supported_by")
+    # Connect public ecosystem records only through explicitly listed organization names.
+    # Exact normalization, no fuzzy identity resolution or invented employment.
+    for f in data["facts"]:
+        category=f.get("ecosystem_category")
+        if not category:continue
+        org=f.get("entity_name","") if category=="Companies" else f.get("organization","")
+        if not org or org in ("Independent","JECRC University"):continue
+        oid="organization:"+sha256(org.casefold().strip().encode()).hexdigest()[:20]
+        if oid not in nodes:node(oid,"organization",org)
+        edge(f["id"],oid,"listed_corporate_collaborator" if category=="Companies" else "published_organization")
     schemes={}
     for c in data.get("curriculum",[]):
         key=(c["programme"],c["cohort"])
