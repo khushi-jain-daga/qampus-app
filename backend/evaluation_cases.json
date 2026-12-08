@@ -418,5 +418,77 @@
       "cohort": "2023-2027",
       "semester": 7
     }
+  },
+  {
+    "id": "E34",
+    "category": "ecosystem",
+    "query": "Balkar Singh Oracle product manager",
+    "expected_ids": [
+      "ecosystem-balkar"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E35",
+    "category": "ecosystem",
+    "query": "Tanay Gaur Gliding Gear founder",
+    "expected_ids": [
+      "ecosystem-tanay"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E36",
+    "category": "ecosystem",
+    "query": "Zahara Kanchwalla Rite KnowledgeLabs",
+    "expected_ids": [
+      "ecosystem-zahara"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E37",
+    "category": "ecosystem",
+    "query": "UpScale Vyaaparotsav business festival",
+    "expected_ids": [
+      "ecosystem-vyaapar"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E38",
+    "category": "ecosystem",
+    "query": "Sumit Mattey Genpact vice president",
+    "expected_ids": [
+      "ecosystem-sumit"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
+  },
+  {
+    "id": "E39",
+    "category": "ecosystem",
+    "query": "Rakesh G Sharma Morgan Stanley",
+    "expected_ids": [
+      "ecosystem-rakesh"
+    ],
+    "actions": [
+      "answer"
+    ],
+    "context": {}
   }
 ]
