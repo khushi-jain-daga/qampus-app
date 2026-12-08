@@ -48,3 +48,9 @@ try:
 except ImportError:
     from ecosystem import router as ecosystem_router
 router.include_router(ecosystem_router)
+
+try:
+    from .intelligence import router as intelligence_router
+except ImportError:
+    from intelligence import router as intelligence_router
+router.include_router(intelligence_router)
