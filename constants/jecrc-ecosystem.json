@@ -541,7 +541,8 @@
         "software"
       ],
       "source": "corporate",
-      "reviewed": "2026-12-08"
+      "reviewed": "2026-12-08",
+      "linkedin": "https://www.linkedin.com/showcase/google-cloud/"
     },
     {
       "id": "ecosystem-microsoft",
@@ -567,7 +568,8 @@
         "software"
       ],
       "source": "corporate",
-      "reviewed": "2026-12-08"
+      "reviewed": "2026-12-08",
+      "linkedin": "https://in.linkedin.com/company/amazon-web-services"
     },
     {
       "id": "ecosystem-hpe",
@@ -593,7 +595,8 @@
         "software"
       ],
       "source": "corporate",
-      "reviewed": "2026-12-08"
+      "reviewed": "2026-12-08",
+      "linkedin": "https://www.linkedin.com/company/adobe/"
     },
     {
       "id": "ecosystem-techm",
@@ -619,7 +622,8 @@
         "business"
       ],
       "source": "corporate",
-      "reviewed": "2026-12-08"
+      "reviewed": "2026-12-08",
+      "linkedin": "https://www.linkedin.com/company/tata-consultancy-services/"
     },
     {
       "id": "ecosystem-ibm",
@@ -750,7 +754,8 @@
         "ai"
       ],
       "source": "corporate",
-      "reviewed": "2026-12-08"
+      "reviewed": "2026-12-08",
+      "linkedin": "https://www.linkedin.com/company/xebia/"
     },
     {
       "id": "ecosystem-samatrix",
